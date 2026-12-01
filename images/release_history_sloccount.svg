@@ -6,7 +6,7 @@
 >
 
 <title>Gnuplot</title>
-<desc>Produced by GNUPLOT 6.0.3 patchlevel 3 </desc>
+<desc>Produced by GNUPLOT 6.0 patchlevel 4 </desc>
 
 <g id="gnuplot_canvas">
 
@@ -46,77 +46,77 @@
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M79.70,326.39 L88.70,326.39 M774.82,326.39 L765.82,326.39  '/>	<g transform="translate(71.31,330.29)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+	<path stroke='black'  d='M79.70,327.96 L88.70,327.96 M774.82,327.96 L765.82,327.96  '/>	<g transform="translate(71.31,331.86)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
 		<text><tspan font-family="Arial" > 100000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M79.70,288.78 L88.70,288.78 M774.82,288.78 L765.82,288.78  '/>	<g transform="translate(71.31,292.68)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+	<path stroke='black'  d='M79.70,291.92 L88.70,291.92 M774.82,291.92 L765.82,291.92  '/>	<g transform="translate(71.31,295.82)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
 		<text><tspan font-family="Arial" > 200000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M79.70,251.18 L88.70,251.18 M774.82,251.18 L765.82,251.18  '/>	<g transform="translate(71.31,255.08)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+	<path stroke='black'  d='M79.70,255.88 L88.70,255.88 M774.82,255.88 L765.82,255.88  '/>	<g transform="translate(71.31,259.78)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
 		<text><tspan font-family="Arial" > 300000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M79.70,213.57 L88.70,213.57 M774.82,213.57 L765.82,213.57  '/>	<g transform="translate(71.31,217.47)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+	<path stroke='black'  d='M79.70,219.84 L88.70,219.84 M774.82,219.84 L765.82,219.84  '/>	<g transform="translate(71.31,223.74)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
 		<text><tspan font-family="Arial" > 400000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M79.70,175.96 L88.70,175.96 M774.82,175.96 L765.82,175.96  '/>	<g transform="translate(71.31,179.86)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+	<path stroke='black'  d='M79.70,183.80 L88.70,183.80 M774.82,183.80 L765.82,183.80  '/>	<g transform="translate(71.31,187.70)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
 		<text><tspan font-family="Arial" > 500000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M79.70,138.35 L88.70,138.35 M774.82,138.35 L765.82,138.35  '/>	<g transform="translate(71.31,142.25)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+	<path stroke='black'  d='M79.70,147.76 L88.70,147.76 M774.82,147.76 L765.82,147.76  '/>	<g transform="translate(71.31,151.66)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
 		<text><tspan font-family="Arial" > 600000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M79.70,100.75 L88.70,100.75 M774.82,100.75 L765.82,100.75  '/>	<g transform="translate(71.31,104.65)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+	<path stroke='black'  d='M79.70,111.72 L88.70,111.72 M774.82,111.72 L765.82,111.72  '/>	<g transform="translate(71.31,115.62)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
 		<text><tspan font-family="Arial" > 700000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M79.70,63.14 L88.70,63.14 M774.82,63.14 L765.82,63.14  '/>	<g transform="translate(71.31,67.04)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+	<path stroke='black'  d='M79.70,75.67 L88.70,75.67 M774.82,75.67 L765.82,75.67  '/>	<g transform="translate(71.31,79.57)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
 		<text><tspan font-family="Arial" > 800000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M79.70,25.53 L88.70,25.53 M774.82,25.53 L765.82,25.53  '/>	<g transform="translate(71.31,29.43)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
+	<path stroke='black'  d='M79.70,39.63 L88.70,39.63 M774.82,39.63 L765.82,39.63  '/>	<g transform="translate(71.31,43.53)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="end">
 		<text><tspan font-family="Arial" > 900000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M180.89,364.00 L180.89,355.00 M180.89,18.01 L180.89,27.01  '/>	<g transform="translate(180.89,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<path stroke='black'  d='M179.31,364.00 L179.31,355.00 M179.31,18.01 L179.31,27.01  '/>	<g transform="translate(179.31,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" > 2000</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M290.88,364.00 L290.88,355.00 M290.88,18.01 L290.88,27.01  '/>	<g transform="translate(290.88,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<path stroke='black'  d='M287.59,364.00 L287.59,355.00 M287.59,18.01 L287.59,27.01  '/>	<g transform="translate(287.59,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" > 2005</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M400.86,364.00 L400.86,355.00 M400.86,18.01 L400.86,27.01  '/>	<g transform="translate(400.86,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<path stroke='black'  d='M395.86,364.00 L395.86,355.00 M395.86,18.01 L395.86,27.01  '/>	<g transform="translate(395.86,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" > 2010</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M510.85,364.00 L510.85,355.00 M510.85,18.01 L510.85,27.01  '/>	<g transform="translate(510.85,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<path stroke='black'  d='M504.13,364.00 L504.13,355.00 M504.13,18.01 L504.13,27.01  '/>	<g transform="translate(504.13,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" > 2015</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M620.84,364.00 L620.84,355.00 M620.84,18.01 L620.84,27.01  '/>	<g transform="translate(620.84,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<path stroke='black'  d='M612.41,364.00 L612.41,355.00 M612.41,18.01 L612.41,27.01  '/>	<g transform="translate(612.41,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" > 2020</tspan></text>
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='black'  d='M730.83,364.00 L730.83,355.00 M730.83,18.01 L730.83,27.01  '/>	<g transform="translate(730.83,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<path stroke='black'  d='M720.68,364.00 L720.68,355.00 M720.68,18.01 L720.68,27.01  '/>	<g transform="translate(720.68,385.90)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" > 2025</tspan></text>
 	</g>
 </g>
@@ -128,194 +128,198 @@
 </g>
 	<g id="gnuplot_plot_1"  fill="none"><title>gnuplot_plot_1</title>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<path stroke='rgb(148,   0, 211)'  d='M125.04,343.74 L143.67,334.24 L148.73,331.59 L160.58,327.17 L169.03,326.91 L182.58,308.36 L197.80,299.44 L216.41,284.56
-		L233.35,289.14 L263.80,284.42 L289.18,267.72 L321.34,238.86 L343.34,218.01 L380.56,207.67 L395.78,195.14 L405.94,189.51
-		L417.78,181.54 L429.64,177.87 L438.08,172.17 L449.96,170.71 L460.08,168.37 L471.96,166.63 L482.03,159.56 L493.96,155.16
-		L504.03,149.65 L515.95,142.62 L527.35,126.65 L537.95,124.70 L549.35,123.32 L564.08,111.14 L571.34,104.58 L586.74,106.79
-		L593.34,99.40 L603.94,95.84 L615.34,95.48 L631.84,86.41 L641.96,84.01 L653.83,79.36 L664.83,73.58 L675.83,72.93
-		L697.83,65.72 L719.83,59.02 L741.82,52.87 L761.62,45.02  '/></g>
+	<path stroke='rgb(148,   0, 211)'  d='M124.33,344.59 L142.67,335.48 L147.65,332.94 L159.32,328.71 L167.64,328.46 L180.98,310.68 L195.96,302.13 L214.28,287.87
+		L230.96,292.26 L260.93,287.73 L285.92,271.73 L317.58,244.07 L339.23,224.10 L375.87,214.18 L390.86,202.17 L400.86,196.78
+		L412.51,189.14 L424.19,185.63 L432.50,180.16 L444.19,178.76 L454.16,176.53 L465.85,174.85 L475.77,168.08 L487.50,163.86
+		L497.42,158.58 L509.16,151.84 L520.38,136.54 L530.81,134.67 L542.03,133.34 L556.54,121.67 L563.69,115.39 L578.84,117.51
+		L585.34,110.43 L595.78,107.01 L607.00,106.67 L623.24,97.98 L633.20,95.68 L644.89,91.22 L655.72,85.68 L666.55,85.06
+		L688.20,78.14 L709.86,71.73 L731.51,65.83 L751.00,58.31 L762.33,49.83  '/></g>
 	</g>
 	<g id="gnuplot_plot_2"  fill="none"><title>gnuplot_plot_2</title>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<use xlink:href='#gpPt6' transform='translate(125.04,343.74) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(143.67,334.24) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(148.73,331.59) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(160.58,327.17) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(169.03,326.91) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(182.58,308.36) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(197.80,299.44) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(216.41,284.56) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(233.35,289.14) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(263.80,284.42) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(289.18,267.72) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(321.34,238.86) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(343.34,218.01) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(380.56,207.67) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(395.78,195.14) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(405.94,189.51) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(417.78,181.54) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(429.64,177.87) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(438.08,172.17) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(449.96,170.71) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(460.08,168.37) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(471.96,166.63) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(482.03,159.56) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(493.96,155.16) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(504.03,149.65) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(515.95,142.62) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(527.35,126.65) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(537.95,124.70) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(549.35,123.32) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(564.08,111.14) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(571.34,104.58) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(586.74,106.79) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(593.34,99.40) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(603.94,95.84) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(615.34,95.48) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(631.84,86.41) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(641.96,84.01) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(653.83,79.36) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(664.83,73.58) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(675.83,72.93) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(697.83,65.72) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(719.83,59.02) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(741.82,52.87) scale(4.50)' color='rgb(  0,   0,   0)'/>
-	<use xlink:href='#gpPt6' transform='translate(761.62,45.02) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(124.33,344.59) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(142.67,335.48) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(147.65,332.94) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(159.32,328.71) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(167.64,328.46) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(180.98,310.68) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(195.96,302.13) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(214.28,287.87) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(230.96,292.26) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(260.93,287.73) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(285.92,271.73) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(317.58,244.07) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(339.23,224.10) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(375.87,214.18) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(390.86,202.17) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(400.86,196.78) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(412.51,189.14) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(424.19,185.63) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(432.50,180.16) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(444.19,178.76) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(454.16,176.53) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(465.85,174.85) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(475.77,168.08) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(487.50,163.86) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(497.42,158.58) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(509.16,151.84) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(520.38,136.54) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(530.81,134.67) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(542.03,133.34) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(556.54,121.67) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(563.69,115.39) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(578.84,117.51) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(585.34,110.43) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(595.78,107.01) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(607.00,106.67) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(623.24,97.98) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(633.20,95.68) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(644.89,91.22) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(655.72,85.68) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(666.55,85.06) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(688.20,78.14) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(709.86,71.73) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(731.51,65.83) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(751.00,58.31) scale(4.50)' color='rgb(  0,   0,   0)'/>
+	<use xlink:href='#gpPt6' transform='translate(762.33,49.83) scale(4.50)' color='rgb(  0,   0,   0)'/>
 </g>
 	</g>
 	<g id="gnuplot_plot_3"  fill="none"><title>gnuplot_plot_3</title>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round">
-	<g transform="translate(107.18,330.30) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(106.47,331.15) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >0.9</tspan></text>
 	</g>
-	<g transform="translate(125.81,320.80) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(124.81,322.04) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >1.0</tspan></text>
 	</g>
-	<g transform="translate(130.87,318.15) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(129.79,319.50) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >1.1</tspan></text>
 	</g>
-	<g transform="translate(142.72,313.73) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(141.46,315.27) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >1.2</tspan></text>
 	</g>
-	<g transform="translate(151.17,313.47) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(149.78,315.02) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >2.0</tspan></text>
 	</g>
-	<g transform="translate(164.72,294.92) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(163.12,297.24) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >2.1</tspan></text>
 	</g>
-	<g transform="translate(179.94,286.00) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(178.10,288.69) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >2.2</tspan></text>
 	</g>
-	<g transform="translate(198.55,271.12) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(196.42,274.43) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >2.3</tspan></text>
 	</g>
-	<g transform="translate(215.49,275.70) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(213.10,278.82) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >2.4</tspan></text>
 	</g>
-	<g transform="translate(245.94,270.98) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(243.07,274.29) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.0</tspan></text>
 	</g>
-	<g transform="translate(271.32,254.28) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(268.06,258.29) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.1</tspan></text>
 	</g>
-	<g transform="translate(303.48,225.42) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(299.72,230.63) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.2</tspan></text>
 	</g>
-	<g transform="translate(325.48,204.57) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(321.37,210.66) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.3</tspan></text>
 	</g>
-	<g transform="translate(362.70,194.23) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(358.01,200.74) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.4</tspan></text>
 	</g>
-	<g transform="translate(377.92,181.70) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(373.00,188.73) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.5</tspan></text>
 	</g>
-	<g transform="translate(388.08,176.07) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(383.00,183.34) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.6</tspan></text>
 	</g>
-	<g transform="translate(399.92,168.10) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(394.65,175.70) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.7</tspan></text>
 	</g>
-	<g transform="translate(411.78,164.43) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(406.33,172.19) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.8</tspan></text>
 	</g>
-	<g transform="translate(420.22,158.73) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(414.64,166.72) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >3.9</tspan></text>
 	</g>
-	<g transform="translate(432.10,157.27) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(426.33,165.32) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.0</tspan></text>
 	</g>
-	<g transform="translate(442.22,154.93) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(436.30,163.09) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.1</tspan></text>
 	</g>
-	<g transform="translate(454.10,153.19) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(447.99,161.41) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.2</tspan></text>
 	</g>
-	<g transform="translate(464.17,146.12) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(457.91,154.64) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.3</tspan></text>
 	</g>
-	<g transform="translate(476.10,141.72) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(469.64,150.42) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.4</tspan></text>
 	</g>
-	<g transform="translate(486.17,136.21) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(479.56,145.14) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.5</tspan></text>
 	</g>
-	<g transform="translate(498.09,129.18) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(491.30,138.40) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.6</tspan></text>
 	</g>
-	<g transform="translate(509.49,113.21) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(502.52,123.10) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.7</tspan></text>
 	</g>
-	<g transform="translate(520.09,111.26) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(512.95,121.23) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.8</tspan></text>
 	</g>
-	<g transform="translate(531.49,109.88) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(524.17,119.90) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.9</tspan></text>
 	</g>
-	<g transform="translate(546.22,97.70) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(538.68,108.23) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.10</tspan></text>
 	</g>
-	<g transform="translate(553.48,91.14) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(545.83,101.95) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.11</tspan></text>
 	</g>
-	<g transform="translate(568.88,93.35) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(560.98,104.07) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.12</tspan></text>
 	</g>
-	<g transform="translate(575.48,85.96) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(567.48,96.99) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.13</tspan></text>
 	</g>
-	<g transform="translate(586.08,82.40) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(577.92,93.57) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >4.14</tspan></text>
 	</g>
-	<g transform="translate(597.48,82.04) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(589.14,93.23) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >5.0</tspan></text>
 	</g>
-	<g transform="translate(613.98,72.97) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(605.38,84.54) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >5.1</tspan></text>
 	</g>
-	<g transform="translate(624.10,70.57) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(615.34,82.24) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >5.2</tspan></text>
 	</g>
-	<g transform="translate(635.97,65.92) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(627.03,77.78) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >5.3</tspan></text>
 	</g>
-	<g transform="translate(646.97,60.14) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(637.86,72.24) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >5.4</tspan></text>
 	</g>
-	<g transform="translate(657.97,59.49) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(648.69,71.62) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >5.5</tspan></text>
 	</g>
-	<g transform="translate(679.97,52.28) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(670.34,64.70) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >5.6</tspan></text>
 	</g>
-	<g transform="translate(701.97,45.58) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(692.00,58.29) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >6.0</tspan></text>
 	</g>
-	<g transform="translate(723.96,39.43) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(713.65,52.39) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >6.1</tspan></text>
 	</g>
-	<g transform="translate(743.76,31.58) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+	<g transform="translate(733.14,44.87) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
 		<text><tspan font-family="Arial" >6.2</tspan></text>
+	</g>
+	<g transform="translate(744.47,36.39) rotate(45.00)" stroke="none" fill="black" font-family="Arial" font-size="12.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.3</tspan></text>
 	</g>
 </g>
 	</g>
