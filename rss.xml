@@ -5,128 +5,241 @@
         <description>CGAL is an open source C++ library of robust and efficient geometric algorithms: triangulations, meshing, mesh processing, Boolean operations, arrangements, and more.</description>
         <link>https://www.cgal.org/</link>
         <atom:link href="https://www.cgal.org/rss.xml" rel="self" type="application/rss+xml"/>
-        <lastBuildDate>Fri, 27 Nov 2026 10:02:19 +0000</lastBuildDate>
-        <pubDate>Fri, 27 Nov 2026 10:02:19 +0000</pubDate>
+        <lastBuildDate>Tue, 01 Dec 2026 14:44:07 +0000</lastBuildDate>
+        <pubDate>Tue, 01 Dec 2026 14:44:07 +0000</pubDate>
         <ttl>1800</ttl>
 
 
         <item>
-                <title>New in CGAL 6.3: Tetrahedral Remeshing Is Almost Twice as Fast</title>
+                <title>CGAL 6.3 beta1 released</title>
                 <description>
-&lt;h3&gt;&lt;a href=&quot;https://github.com/IasonManolas&quot;&gt;Iason Manolas (GSoC 2026)&lt;/a&gt;,
-&lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Jane Tournois&lt;/a&gt;
-&lt;/h3&gt;
-&lt;h4&gt;&lt;a href=&quot;https://geometryfactory.com/&quot;&gt;GeometryFactory&lt;/a&gt;&lt;/h4&gt;
-
-&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p&gt;In the upcoming CGAL 6.3, the
-&lt;a href=&quot;https://doc.cgal.org/6.3/Tetrahedral_remeshing/index.html&quot;&gt;Tetrahedral Remeshing&lt;/a&gt; package runs
-&lt;strong&gt;about 1.9× faster&lt;/strong&gt; than in CGAL 6.2.1 (1.6× to 2.4×, depending on the mesh and settings). It
-executes &lt;strong&gt;58% fewer CPU instructions&lt;/strong&gt;, and peak memory drops by about 8% on average. No change in
-user code is needed: existing calls to &lt;code&gt;tetrahedral_isotropic_remeshing()&lt;/code&gt; simply run faster.&lt;/p&gt;
-
-&lt;h3&gt;Tetrahedral Remeshing&lt;/h3&gt;
-
-&lt;p&gt;&lt;code&gt;tetrahedral_isotropic_remeshing()&lt;/code&gt; improves the quality of a multi-material tetrahedral mesh by
-repeatedly applying four local operations: edge split, edge collapse, edge flip and vertex
-smoothing. Each pass improves badly shaped cells and moves the mesh towards a target edge length.
-On meshes with millions of cells, this can take many minutes.&lt;/p&gt;
-
-&lt;h3&gt;Benchmarks&lt;/h3&gt;
-
-&lt;p&gt;We compared CGAL 6.2.1 with the current &lt;code&gt;main&lt;/code&gt; branch on nine volume meshes generated with
-&lt;code&gt;make_mesh_3&lt;/code&gt;, including models from the &lt;a href=&quot;https://ten-thousand-models.appspot.com/&quot;&gt;Thingi10K&lt;/a&gt;
-dataset. Each mesh was remeshed with four combinations of target edge length, relative to the
-input&apos;s average edge length, and number of iterations. These range from coarsening to producing
-meshes of more than 3 million cells.&lt;/p&gt;
-
-&lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;../../../../images/speedup_tet_remeshing_benchmark_meshes.png&quot;&gt;&lt;img src=&quot;../../../../images/speedup_tet_remeshing_benchmark_meshes.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;
-  &lt;br /&gt;&lt;small&gt;The nine input meshes.&lt;/small&gt;
-&lt;/div&gt;
-&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-
-&lt;p&gt;The remeshing time drops by &lt;strong&gt;1.87× on average&lt;/strong&gt; (geometric mean over the 35 runs). The speedup is
-largest when coarsening, 1.98× at 1.5× the average edge length, and still 1.79× when refining to
-0.25×.&lt;/p&gt;
-
-&lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;../../../../images/speedup_tet_remeshing_per_mesh.png&quot;&gt;&lt;img src=&quot;../../../../images/speedup_tet_remeshing_per_mesh.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;
-  &lt;br /&gt;&lt;small&gt;Speedup per mesh and setting. Input cell counts are in parentheses.&lt;/small&gt;
-&lt;/div&gt;
-&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;../../../../images/speedup_tet_remeshing_runtime_before_after.png&quot;&gt;&lt;img src=&quot;../../../../images/speedup_tet_remeshing_runtime_before_after.png&quot; style=&quot;max-width:85%&quot; /&gt;&lt;/a&gt;
-  &lt;br /&gt;&lt;small&gt;Remeshing time at 0.25× edge length and 3 iterations, the most demanding setting (bunny00 not run, see below).
-   The longest run, armadillo, goes from 222 s to 121 s.&lt;/small&gt;
-&lt;/div&gt;
-&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;How this was measured.&lt;/em&gt; CGAL 6.2.1 (&lt;a href=&quot;https://github.com/CGAL/cgal/commit/28811b671a1&quot;&gt;&lt;code&gt;28811b6&lt;/code&gt;&lt;/a&gt;)
-against &lt;code&gt;main&lt;/code&gt; (&lt;a href=&quot;https://github.com/CGAL/cgal/commit/a3c1b86d2b7&quot;&gt;&lt;code&gt;a3c1b86&lt;/code&gt;&lt;/a&gt;, November 2026). Release
-build (Apple clang 21, &lt;code&gt;-O3&lt;/code&gt;), Apple M2, one thread. Each mesh and setting ran twice per version
-in before/after/after/before order, and the charts show the mean. The time covers only the call to
-&lt;code&gt;tetrahedral_isotropic_remeshing()&lt;/code&gt;. Results will differ on other hardware and compilers, and
-bunny00 was not run at 0.25× because of this machine&apos;s memory.&lt;/p&gt;
-
-&lt;h3&gt;Where the speedup comes from&lt;/h3&gt;
-
-&lt;p&gt;Nearly all of the reduction comes from seven pull requests, found by profiling with Intel VTune and
-&lt;code&gt;perf&lt;/code&gt;; other changes since 6.2.1 move the instruction count by less than 1%. Most of the savings
-come from not doing work whose answer was already known. Each pull request&apos;s description has the
-details and its own measurements.&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/CGAL/cgal/pull/9587&quot;&gt;#9587&lt;/a&gt;: decide most collapse candidates with a direct
-dihedral-angle test, before copying their star into a scratch triangulation.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/CGAL/cgal/pull/9591&quot;&gt;#9591&lt;/a&gt;: replace repeated point-location, star and
-sizing-field queries with information already at hand.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/CGAL/cgal/pull/9590&quot;&gt;#9590&lt;/a&gt;: collect the stars of a collapsed edge&apos;s endpoints
-once, instead of up to four times.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/CGAL/cgal/pull/9594&quot;&gt;#9594&lt;/a&gt;: replace hash containers that hold about 20
-elements at most with small inline vectors.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/CGAL/cgal/pull/9592&quot;&gt;#9592&lt;/a&gt;: stop evaluating a flip as soon as its angles can
-no longer improve on the current ones.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/CGAL/cgal/pull/9588&quot;&gt;#9588&lt;/a&gt;: run a flip&apos;s cheap checks before its expensive
-star walks.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/CGAL/cgal/pull/9676&quot;&gt;#9676&lt;/a&gt;: judge a flip&apos;s facets as they are visited, and
-run its most expensive test only on candidates whose angles pass.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;Mesh quality&lt;/h3&gt;
-
-&lt;p&gt;These optimizations do not change the remesher&apos;s decisions. On the nine meshes we compared at 1×
-edge length and 10 iterations, the output is byte-identical with and without these pull requests.&lt;/p&gt;
-
-&lt;p&gt;Other changes merged since 6.2.1 do change the output slightly, so 6.2.1 and 6.3 do not produce
-identical files. The quality is equivalent: across the 35 runs, the mean dihedral angle differs by
-at most 0.08°, and the number of output cells by at most 2.2% (in 26 of the 35 runs, by less than
-0.1%). The minimum dihedral angle stays the same in most runs and moves by up to 2° in either
-direction in the others.&lt;/p&gt;
-
-&lt;h3&gt;Status&lt;/h3&gt;
-&lt;p&gt;All these improvements are already integrated in CGAL&apos;s main branch on the
-&lt;a href=&quot;https://github.com/CGAL/cgal/&quot;&gt;CGAL GitHub repository&lt;/a&gt;, and will be officially released in
-CGAL 6.3.&lt;/p&gt;
-
-&lt;p&gt;This work was done by &lt;a href=&quot;https://github.com/IasonManolas&quot;&gt;Iason Manolas&lt;/a&gt; during
-&lt;a href=&quot;https://summerofcode.withgoogle.com/programs/2026/projects/LDQLCNLF&quot;&gt;Google Summer of Code 2026&lt;/a&gt;,
-mentored by &lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Sébastien Loriot&lt;/a&gt;,
-&lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Mael Rouxel-Labbé&lt;/a&gt; and
-&lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Jane Tournois&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;i class=&quot;bi bi-arrow-down-circle&quot;&gt;&lt;/i&gt;
+&lt;a href=&quot;https://github.com/CGAL/cgal/releases/tag/v6.3-beta1&quot;&gt;Download CGAL-6.3-beta1&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;i class=&quot;bi bi-book&quot;&gt;&lt;/i&gt;
-&lt;a href=&quot;https://doc.cgal.org/6.3/Tetrahedral_remeshing/index.html&quot;&gt;Documentation about Tetrahedral Remeshing&lt;/a&gt;
-&lt;br /&gt;
-&lt;i class=&quot;bi bi-arrow-down-circle&quot;&gt;&lt;/i&gt;
-&lt;a href=&quot;https://github.com/CGAL/cgal/&quot;&gt;CGAL GitHub repository&lt;/a&gt;
-&lt;br /&gt;
-&lt;i class=&quot;bi bi-file-earmark-text&quot;&gt;&lt;/i&gt;
-&lt;a href=&quot;https://github.com/IasonManolas/gsoc2026/blob/main/final_report.md&quot;&gt;GSoC 2026 final report&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/index.html&quot;&gt;CGAL-6.3-beta1 documentation&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;CGAL 6.3 offers the following improvements and new functionality over
+&lt;a href=&quot;/cgal-web/2026/06/11/cgal62/&quot;&gt;CGAL 6.2&lt;/a&gt;:&lt;/p&gt;
+
+&lt;div class=&quot;product-detail-info&quot;&gt;
+
+  &lt;h2 id=&quot;changelog&quot;&gt;Changelog&lt;/h2&gt;
+
+  &lt;h3 id=&quot;general-changes&quot;&gt;General Changes&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;The new list of supported compilers is:
+      &lt;ul&gt;
+        &lt;li&gt;Visual C++ 15.9, 16.10, 17.14, 18.0 (from Visual Studio 2017, 2019, 2022, and 2026) or later&lt;/li&gt;
+        &lt;li&gt;Gnu g++ 14.2.0 or later (on Linux)&lt;/li&gt;
+        &lt;li&gt;LLVM Clang version 22.1.8 or later (on Linux)&lt;/li&gt;
+        &lt;li&gt;Apple Clang compiler versions 14.0.0 or later (on macOS)&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;The minimal supported version of Boost is version 1.79.0 or later.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;d-mesh-volume-smoothing-new-package&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgMeshSmoothing3&quot;&gt;3D Mesh Volume Smoothing&lt;/a&gt; (new package)&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;
+      &lt;p&gt;Poorly shaped elements can affect the robustness and accuracy of numerical computations. This new package iteratively moves the vertices of 3D volumetric meshes so as to improve element quality while conforming to geometric targets such as surfaces, curves, and constrained points. Element quality is measured using a conformal distortion energy, designed to favor well-shaped tetrahedra and improve their dihedral angles. The geometric targets are defined through an oracle which returns for each “boundary” element the tangent space that elements should align with, ensuring genericity of the method. Given a valid input, the final result is guaranteed to remain free of inverted elements. Starting from an invalid mesh, the algorithm will attempt to untangle it and recover a valid mesh. The API is compatible with the &lt;a href=&quot;https://doc.cgal.org/6.3/SMDS_3/classCGAL_1_1Mesh__complex__3__in__triangulation__3.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Mesh_complex_3_in_triangulation_3&lt;/code&gt;&lt;/a&gt; data structure, and can be applied on the output of the &lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgMesh3&quot;&gt;3D Mesh Generation Package&lt;/a&gt;.&lt;/p&gt;
+
+      &lt;p&gt;See also the associated &lt;a href=&quot;https://www.cgal.org/2026/10/01/mesh_smoothing_3/&quot;&gt;news entry&lt;/a&gt;.&lt;/p&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;polygon-mesh-processing---boolean-operations-on-meshes-major-changes&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgPMPBooleanOperations&quot;&gt;Polygon Mesh Processing - Boolean Operations on Meshes&lt;/a&gt; (major changes)&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Added parallel versions for all corefinement-based operations (including Boolean operations):
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga54baccf4fbd1b1ada67465ec1d4bddc1&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::corefine()&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga95f618914f8d54d840065204b029492f&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::corefine_and_compute_union()&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga02fa6ed9116a759ecfb87063392f5455&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::corefine_and_compute_difference()&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga3ff96d36cad8f37efcdada916c46fbbe&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::corefine_and_compute_intersection()&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga7c9ebe739f9b4eb2961ff4a9733258d0&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::corefine_and_compute_boolean_operations()&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+
+      &lt;p&gt;A named parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;concurrency_tag&lt;/code&gt; is used to control whether the task should be performed using a single or multiple threads.&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li&gt;All functions above have had their runtime significantly improved.&lt;/li&gt;
+    &lt;li&gt;Corefinement-based operations (including Boolean operations) have been optimized to better handle configurations where some identical faces are shared between the input meshes, leading to a significant speed-up in those cases.&lt;/li&gt;
+    &lt;li&gt;Added new functions operating directly on triangle soups, enabling the handling of non-manifold input and output volumes. These functions are compatible with multithreading:
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__soup__grp.html#gaba4ca69504579964c53b11222416a91b&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::compute_union_of_triangle_soups()&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__soup__grp.html#ga1cd9f060faac08f2b5b9528444b1532c&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::compute_intersection_of_triangle_soups()&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__soup__grp.html#ga570e1882afe964725f62a8809ca6b6b3&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::compute_difference_of_triangle_soups()&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Added a new named parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;edge_is_constrained_map&lt;/code&gt; to the &lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__clip__grp.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::clip()&lt;/code&gt;&lt;/a&gt; functions, which can be used to preserve constrained edges when clipping a mesh.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: Added a new named parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;edge_is_marked_map&lt;/code&gt; to the corefinement-based functions, which specifically collects new intersection edges. Previously, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;edge_is_constrained_map&lt;/code&gt; was storing both input constrained edges (updated when split) as well as new intersection edges. The previous behavior can be reproduced by passing the same property map to both named parameters.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;d-snap-rounding-major-changes&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgSnapRounding2&quot;&gt;2D Snap Rounding&lt;/a&gt; (major changes)&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Added the function &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__vertical__slab__grp.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::vertical_slab_snap_rounding_2()&lt;/code&gt;&lt;/a&gt;, a new snap rounding algorithm that offers better performance and supports a wider range of rounding schemes, including floating-point coordinate representations. Users should use the new traits classes &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/structCGAL_1_1Double__grid__snap__rounding__traits__2.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Double_grid_snap_rounding_traits_2&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/structCGAL_1_1Float__grid__snap__rounding__traits__2.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Float_grid_snap_rounding_traits_2&lt;/code&gt;&lt;/a&gt;, or &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/structCGAL_1_1Integer__grid__snap__rounding__traits__2.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Integer_grid_snap_rounding_traits_2&lt;/code&gt;&lt;/a&gt; to operate on double-precision floating-point, single-precision floating-point, and integer coordinates, respectively.&lt;/li&gt;
+    &lt;li&gt;Added the function &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__hot__pixel__grp.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::hot_pixel_snap_rounding_2()&lt;/code&gt;&lt;/a&gt;, a new API exposing the original snap rounding algorithm based on hot pixels.&lt;/li&gt;
+    &lt;li&gt;The existing function &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__common.html#ga60458d146635cba09559cbc342a6e25d&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::snap_rounding_2()&lt;/code&gt;&lt;/a&gt; has been deprecated, and replaced by a new overload, &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__common.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::snap_rounding_2()&lt;/code&gt;&lt;/a&gt;, that automatically dispatches to either &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__vertical__slab__grp.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::vertical_slab_snap_rounding_2()&lt;/code&gt;&lt;/a&gt; or &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__hot__pixel__grp.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::hot_pixel_snap_rounding_2()&lt;/code&gt;&lt;/a&gt;, depending on the provided traits class.&lt;/li&gt;
+    &lt;li&gt;The traits class &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Snap_rounding_traits_2&lt;/code&gt; has been deprecated and renamed &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/classCGAL_1_1Hot__pixel__snap__rounding__traits__2.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Hot_pixel_snap_rounding_traits_2&lt;/code&gt;&lt;/a&gt;. Similarly, the concept &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;SnapRoundingTraits_2&lt;/code&gt; has been renamed &lt;a href=&quot;https://doc.cgal.org/6.3/Snap_rounding_2/classHotPixelSnapRoundingTraits__2.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;HotPixelSnapRoundingTraits_2&lt;/code&gt;&lt;/a&gt;.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;kinetic-space-partition-major-changes&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgKineticSpacePartition&quot;&gt;Kinetic Space Partition&lt;/a&gt; (major changes)&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: The concept &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;KineticLCCFaceAttribute&lt;/code&gt; requires a new member &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;input_plane_index&lt;/code&gt;.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Kinetic_space_partition_3::input_planes()&lt;/code&gt; now contains each plane only once; use the new function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;input_plane_indices()&lt;/code&gt; to map each input polygon to its plane.&lt;/li&gt;
+    &lt;li&gt;Reimplemented the kinetic propagation as a vertex-based propagation, which improves robustness, handles singular configurations and creates lower complexity partitions in concave areas. The parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;k&lt;/code&gt; now limits the number of intersections per polygon vertex.&lt;/li&gt;
+    &lt;li&gt;Added support for coplanar input polygons: polygons that are coplanar up to a small tolerance share a common support plane and expand separately. Degenerate input polygons are dropped.&lt;/li&gt;
+    &lt;li&gt;Added the function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;insert_exact()&lt;/code&gt; to provide exact support planes.&lt;/li&gt;
+    &lt;li&gt;Added the function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;init_and_partition()&lt;/code&gt;, which needs much less memory than &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;initialize()&lt;/code&gt; followed by &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;partition()&lt;/code&gt;.&lt;/li&gt;
+    &lt;li&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;initialize()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;partition()&lt;/code&gt; and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;init_and_partition()&lt;/code&gt; have a template parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;ConcurrencyTag&lt;/code&gt;, which defaults to &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Parallel_if_available_tag&lt;/code&gt;, to compute the partitions of the octree nodes in parallel.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;kinetic-surface-reconstruction-major-changes&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgKineticSurfaceReconstruction&quot;&gt;Kinetic Surface Reconstruction&lt;/a&gt; (major changes)&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;detect_planar_shapes()&lt;/code&gt; no longer regularizes. Use the new function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;regularize_planar_shapes()&lt;/code&gt; for that.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;detected_planar_shapes()&lt;/code&gt; and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;detected_planar_shape_indices()&lt;/code&gt; have been replaced by &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;planar_shapes()&lt;/code&gt;, which provides the support plane and the inlier indices of each shape.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;initialize_partition()&lt;/code&gt; has been removed. &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;partition()&lt;/code&gt; now takes the partition named parameters.&lt;/li&gt;
+    &lt;li&gt;Added the functions &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;insert_planar_shapes()&lt;/code&gt; and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;insert_planar_shapes_and_linear_cell_complex()&lt;/code&gt; to skip shape detection or partitioning.&lt;/li&gt;
+    &lt;li&gt;Added the function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;get_linear_cell_complex()&lt;/code&gt; to access the kinetic partition as a linear cell complex.&lt;/li&gt;
+    &lt;li&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Kinetic_surface_reconstruction_3::partition()&lt;/code&gt; has a template parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;ConcurrencyTag&lt;/code&gt;, which defaults to &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Parallel_if_available_tag&lt;/code&gt;. It also applies to the mapping of the inlier points onto the partition faces during the reconstruction.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;d-and-3d-linear-geometry-kernel&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgKernel23&quot;&gt;2D and 3D Linear Geometry Kernel&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;The concept &lt;a href=&quot;https://doc.cgal.org/6.3/Kernel_23/classKernel.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Kernel&lt;/code&gt;&lt;/a&gt; now requires an additional overload for the functor &lt;a href=&quot;https://doc.cgal.org/6.3/Kernel_23/classKernel_1_1Orientation__3.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Orientation_3&lt;/code&gt;&lt;/a&gt; that takes 5 points as arguments, with the last two points getting tested against the first three points.&lt;/li&gt;
+    &lt;li&gt;Added the function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;pad(double offset)&lt;/code&gt; to the classes &lt;a href=&quot;https://doc.cgal.org/6.3/Kernel_23/classCGAL_1_1Bbox__2.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Bbox_2&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://doc.cgal.org/6.3/Kernel_23/classCGAL_1_1Bbox__3.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Bbox_3&lt;/code&gt;&lt;/a&gt;.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;dd-geometry-kernel&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgKernelD&quot;&gt;dD Geometry Kernel&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Added the function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;pad(double offset)&lt;/code&gt; to the class &lt;a href=&quot;https://doc.cgal.org/6.3/Kernel_d/classCGAL_1_1Bbox__d.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Bbox_d&lt;/code&gt;&lt;/a&gt;.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;d-and-3d-fast-intersection-and-distance-computation-aabb-tree&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgAABBTree&quot;&gt;2D and 3D Fast Intersection and Distance Computation (AABB Tree)&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/AABB_tree/classCGAL_1_1AABB__tree.html#a845a63ea276d53beb3d0b178fb7907ac&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::AABB_tree::build()&lt;/code&gt;&lt;/a&gt; now accepts an optional &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;ConcurrencyTag&lt;/code&gt; template parameter (&lt;a href=&quot;https://doc.cgal.org/6.3/STL_Extension/structCGAL_1_1Sequential__tag.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Sequential_tag&lt;/code&gt;&lt;/a&gt; by default). When &lt;a href=&quot;https://doc.cgal.org/6.3/STL_Extension/structCGAL_1_1Parallel__tag.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Parallel_tag&lt;/code&gt;&lt;/a&gt; is specified, the tree construction is performed in parallel.&lt;/li&gt;
+    &lt;li&gt;Added the functions &lt;a href=&quot;https://doc.cgal.org/6.3/AABB_tree/group__PkgAABBTreeRef.html#ga7434a520645c7a8cc2be71cf33d14a85&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::AABB_trees::do_intersect()&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://doc.cgal.org/6.3/AABB_tree/group__PkgAABBTreeRef.html#gac1f3e1538c56bcb0fe80dc20d2ced376&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::AABB_trees::all_pairs_of_intersecting_primitives()&lt;/code&gt;&lt;/a&gt;. These functions respectively determine whether two AABB trees intersect and compute all pairs of intersecting primitives between two AABB trees.&lt;/li&gt;
+    &lt;li&gt;Added a new primitive type, &lt;a href=&quot;https://doc.cgal.org/6.3/AABB_tree/classCGAL_1_1AABB__indexed__triangle__primitive__3.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::AABB_indexed_triangle_primitive_3&lt;/code&gt;&lt;/a&gt;, which uses as identifier an index into a range of triplets of indices.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;linear-cell-complex&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgLinearCellComplex&quot;&gt;Linear Cell Complex&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Added the function &lt;a href=&quot;https://doc.cgal.org/6.3/Linear_cell_complex/group__PkgLinearCellComplexConstructions.html#ga4d5630211084f44718cee09b989b5377&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::generate_hexahedral_mesh_using_two_refinement()&lt;/code&gt;&lt;/a&gt;, which can be used to generate a pure hexahedral mesh from a surface triangle mesh using the two-refinement algorithm described in the paper “A template-based approach for parallel hexahedral two-refinement” by Steven J. Owen, Ryan M. Shih, and Corey D. Ernst.&lt;/li&gt;
+    &lt;li&gt;Added &lt;a href=&quot;https://doc.cgal.org/6.3/Linear_cell_complex/group__PkgLinearCellComplexConstructions.html#gab3809ed3822b039266a9a3605648e640&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::tetrahedron_soup_to_lcc()&lt;/code&gt;&lt;/a&gt; to import a tetrahedron soup into a linear cell complex.&lt;/li&gt;
+    &lt;li&gt;Added the function &lt;a href=&quot;https://doc.cgal.org/6.3/Linear_cell_complex/group__PkgLinearCellComplexConstructions.html#gaa730fcb44abae9d4492355e1cdff9eee&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::import_face_graph_to_lcc()&lt;/code&gt;&lt;/a&gt; (header &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL/import_face_graph_to_lcc.h&lt;/code&gt;), which imports any model of &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;FaceListGraph&lt;/code&gt; into a linear cell complex.&lt;/li&gt;
+    &lt;li&gt;The following function and header have been deprecated for better naming clarity and consistency:
+      &lt;ul&gt;
+        &lt;li&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::polyhedron_3_to_lcc()&lt;/code&gt; → &lt;a href=&quot;https://doc.cgal.org/6.3/Linear_cell_complex/group__PkgLinearCellComplexConstructions.html#gaa730fcb44abae9d4492355e1cdff9eee&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::import_face_graph_to_lcc()&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL/Polyhedron_3_to_lcc.h&lt;/code&gt; → &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL/import_face_graph_to_lcc.h&lt;/code&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;d-arrangements&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgArrangementOnSurface2&quot;&gt;2D Arrangements&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: Enhanced the metadata traits-class decorators &lt;a href=&quot;https://doc.cgal.org/6.3/Arrangement_on_surface_2/classCGAL_1_1Arr__counting__traits__2.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Arr_counting_traits_2&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://doc.cgal.org/6.3/Arrangement_on_surface_2/classCGAL_1_1Arr__tracing__traits__2.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Arr_tracing_traits_2&lt;/code&gt;&lt;/a&gt;. Each is (still) parameterized with another traits class being decorated, but it does not inherit from it. In addition, one can get and set a smart pointer to the class being decorated.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;d-triangulations&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgTriangulation3&quot;&gt;3D Triangulations&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: Removed the class template &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Regular_triangulation_euclidean_traits_3&lt;/code&gt;, which was deprecated since CGAL-4.10.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: Removed the concept &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;WeightedPoint&lt;/code&gt;, which was deprecated since CGAL-4.9.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: Removed the member function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;vertices_in_conflict()&lt;/code&gt; of the classes &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Delaunay_triangulation_3&lt;/code&gt; and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Regular_triangulation_3&lt;/code&gt;, which was deprecated since CGAL-3.8. The function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;vertices_on_conflict_zone_boundary()&lt;/code&gt; should be used instead.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;d-simplicial-mesh-data-structure&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgSMDS3&quot;&gt;3D Simplicial Mesh Data Structure&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Added the function &lt;a href=&quot;https://doc.cgal.org/6.3/SMDS_3/group__PkgSMDS3Functions.html#ga51228a9e912aaa5160355f1c74201eb2&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::is_tetrahedron_soup_a_triangulation()&lt;/code&gt;&lt;/a&gt;, which can be used to check if a soup of tetrahedra defines a valid 3D triangulation that can be handled by &lt;a href=&quot;https://doc.cgal.org/6.3/SMDS_3/group__PkgSMDS3Functions.html#gad2f0b256c958cea9aff7fb4f855b53eb&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::tetrahedron_soup_to_triangulation_3()&lt;/code&gt;&lt;/a&gt;.&lt;/li&gt;
+    &lt;li&gt;Added an overload of the function &lt;a href=&quot;https://doc.cgal.org/6.3/SMDS_3/group__PkgSMDS3IOFunctions.html#ga1596bc2182c49fa941313bf69f60d64c&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::read_MEDIT()&lt;/code&gt;&lt;/a&gt;, which enables reading &lt;a href=&quot;https://doc.cgal.org/6.3/SMDS_3/classCGAL_1_1Mesh__complex__3__in__triangulation__3.html&quot;&gt;CGAL 3D mesh complexes&lt;/a&gt;.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;d-mesh-generation&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgMesh3&quot;&gt;3D Mesh Generation&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: The &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;operator()&lt;/code&gt; of the concepts &lt;a href=&quot;https://doc.cgal.org/6.3/Mesh_3/classMeshCellCriteria__3.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;MeshCellCriteria_3&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://doc.cgal.org/6.3/Mesh_3/classMeshFacetCriteria__3.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;MeshFacetCriteria_3&lt;/code&gt;&lt;/a&gt; now takes the mesh complex &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;c3t3&lt;/code&gt; as first argument, instead of its triangulation.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: The template parameter of &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Mesh_cell_criteria_3&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Mesh_edge_criteria_3&lt;/code&gt;, and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Mesh_facet_criteria_3&lt;/code&gt; is now the mesh complex type &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;C3T3&lt;/code&gt;, rather than its triangulation type. Code that explicitly instantiates these criteria classes must be updated accordingly. &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Mesh_criteria_3&lt;/code&gt; also uses &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;C3T3&lt;/code&gt; as its template parameter, but continues to accept the triangulation type for backward compatibility.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;polygon-mesh-processing&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgPolygonMeshProcessing&quot;&gt;Polygon Mesh Processing&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;The &lt;a href=&quot;https://doc.cgal.org/6.3/Polygon_mesh_processing/group__PMP__intersection__grp.html&quot;&gt;intersection functions&lt;/a&gt; &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::do_intersect()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::intersections()&lt;/code&gt;, and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::intersecting_meshes()&lt;/code&gt; now have a named parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;concurrency_tag&lt;/code&gt;, specifying whether the task should be performed using a single or multiple threads.&lt;/li&gt;
+    &lt;li&gt;The running times of the functions above have been improved.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;polygon-mesh-processing---meshing-and-remeshing-of-polygon-meshes&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgPMPRemeshing&quot;&gt;Polygon Mesh Processing - Meshing and Remeshing of Polygon Meshes&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Added a new named parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;edge_is_protected_map&lt;/code&gt; to &lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__local__remeshing__grp.html#ga412f696ec3009074bf957f1bba638248&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::isotropic_remeshing()&lt;/code&gt;&lt;/a&gt;, to distinguish between “constrained” edges that can be resampled while the constrained edges polyline graph remains topologically unchanged, and “protected” edges that may not be modified at all by remeshing.&lt;/li&gt;
+    &lt;li&gt;The function &lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__planar__remeshing__grp.html#ga64ac0f94b930b207c02ca486f32f5a45&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::remesh_planar_patches()&lt;/code&gt;&lt;/a&gt; now returns a Boolean to indicate if all patches could be triangulated (same behavior as the function &lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__planar__remeshing__grp.html#ga0e6da479548199a5d82c3cf0ed36e8a0&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::remesh_almost_planar_patches()&lt;/code&gt;&lt;/a&gt;). Failure to triangulate can happen when coplanarity/collinearity criteria are too relaxed.&lt;/li&gt;
+    &lt;li&gt;The functions &lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__planar__remeshing__grp.html#ga64ac0f94b930b207c02ca486f32f5a45&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::remesh_planar_patches()&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__planar__remeshing__grp.html#ga0e6da479548199a5d82c3cf0ed36e8a0&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::remesh_almost_planar_patches()&lt;/code&gt;&lt;/a&gt; now produce a (self-intersecting) mesh in case the output is non-manifold, rather than returning an empty result. Non-manifold occurrences are internally handled using the function &lt;a href=&quot;https://doc.cgal.org/6.3/PMP_Mesh_repair/group__PMP__orientation__grp.html#gad380465ee62d858d27fab4cfda6c1764&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::orient_polygon_soup()&lt;/code&gt;&lt;/a&gt;, which duplicates elements so as to achieve a combinatorially manifold structure. The new named parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;number_of_corners&lt;/code&gt; can be used to check if duplication happened by comparing its value to the number of vertices of the output mesh.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;polygon-mesh-processing---mesh-repair&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgPMPMeshRepair&quot;&gt;Polygon Mesh Processing - Mesh Repair&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: Removed the function &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::smooth_mesh()&lt;/code&gt;, which was deprecated since CGAL-5.5.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: Removed the overload of the functions &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::triangulate_hole()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::triangulate_and_refine_hole()&lt;/code&gt;, and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Polygon_mesh_processing::triangulate_refine_and_fair_hole()&lt;/code&gt; using output iterators for vertices and faces as parameters, which were deprecated since CGAL-6.0.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;surface-mesh-simplification&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgSurfaceMeshSimplification&quot;&gt;Surface Mesh Simplification&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Two examples have been added to illustrate how to perform parallel mesh simplification using &lt;a href=&quot;https://github.com/KarypisLab/METIS&quot;&gt;METIS&lt;/a&gt; for mesh partitioning:
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Surface_mesh_simplification/Surface_mesh_simplification_2collapse_small_edges_in_parallel_8cpp-example.html&quot;&gt;collapse_small_edges_in_parallel.cpp&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Surface_mesh_simplification/Surface_mesh_simplification_2edge_collapse_gh_edge_count_parallel_8cpp-example.html&quot;&gt;edge_collapse_gh_edge_count_parallel.cpp&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;The constructors of the classes &lt;a href=&quot;https://doc.cgal.org/6.3/Surface_mesh_simplification/classCGAL_1_1Surface__mesh__simplification_1_1GarlandHeckbert__probabilistic__plane__policies.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Surface_mesh_simplification::GarlandHeckbert_probabilistic_plane_policies&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://doc.cgal.org/6.3/Surface_mesh_simplification/classCGAL_1_1Surface__mesh__simplification_1_1GarlandHeckbert__probabilistic__triangle__policies.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Surface_mesh_simplification::GarlandHeckbert_probabilistic_triangle_policies&lt;/code&gt;&lt;/a&gt; now accept an optional vertex point map.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;d-polygon-partitioning&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgPartition2&quot;&gt;2D Polygon Partitioning&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Added a template parameter to the class &lt;a href=&quot;https://doc.cgal.org/6.3/Partition_2/classCGAL_1_1Partition__traits__2.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Partition_traits_2&lt;/code&gt;&lt;/a&gt; to specify the container type used to store the vertices of output polygons (&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;std::list&lt;/code&gt; by default).&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;basic-viewer&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgBasicViewer&quot;&gt;Basic Viewer&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Added the possibility to color the faces by a value mapped to a color palette: the distance to the clipping plane, the cell size, or a scalar value provided by the drawer. A drawer can attach a value to each face through the new members &lt;a href=&quot;https://doc.cgal.org/6.3/Basic_viewer/classGraphicsSceneOptions.html#ab94a58b95253b03c5324cf0af157efed&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;is_face_valued&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://doc.cgal.org/6.3/Basic_viewer/classGraphicsSceneOptions.html#ac6e4b96a9771ac42a8e81f479498cc9e&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;face_value&lt;/code&gt;&lt;/a&gt; (with &lt;a href=&quot;https://doc.cgal.org/6.3/Basic_viewer/classGraphicsSceneOptions.html#ae820ecec5a8508f091a25676ed80b407&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;face_value_name&lt;/code&gt;&lt;/a&gt; for the legend) of the concept &lt;a href=&quot;https://doc.cgal.org/6.3/Basic_viewer/classGraphicsSceneOptions.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;GraphicsSceneOptions&lt;/code&gt;&lt;/a&gt;, which are provided by the class &lt;a href=&quot;https://doc.cgal.org/6.3/Basic_viewer/structCGAL_1_1Graphics__scene__options.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::Graphics_scene_options&lt;/code&gt;&lt;/a&gt;. As an example, the surface mesh drawer exposes the aspect ratio of each face.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;stream-support&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgStreamSupport&quot;&gt;Stream Support&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;Added the functions &lt;a href=&quot;https://doc.cgal.org/6.3/Stream_support/group__PkgStreamSupportIoFuncsMEDIT.html#ga8199d9d204c43965ed843603d0ea301b&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::read_MEDIT()&lt;/code&gt;&lt;/a&gt; and &lt;a href=&quot;https://doc.cgal.org/6.3/Stream_support/group__PkgStreamSupportIoFuncsMEDIT.html#gacd14cb4e6edf8d92f2e52c7d678e4be1&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::write_MEDIT()&lt;/code&gt;&lt;/a&gt;, which enable reading and writing soups of indexed elements (edges, triangles, quadrilaterals, tetrahedra, and hexahedra) from and to the MEDIT file format.&lt;/li&gt;
+    &lt;li&gt;The functions &lt;a href=&quot;https://doc.cgal.org/6.3/Stream_support/group__PkgStreamSupportIoFuncsGOCAD.html&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::read_GOCAD()&lt;/code&gt;&lt;/a&gt; (and their &lt;a href=&quot;https://doc.cgal.org/6.3/BGL/group__PkgBGLIoFuncsGOCAD.html&quot;&gt;BGL counterparts&lt;/a&gt;) can now read files containing several GOCAD objects. The new named parameter &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;read_only_one_object&lt;/code&gt; can be used to read a single object and leave the stream ready for reading the next one.&lt;/li&gt;
+    &lt;li&gt;Reading numbers in most I/O functions is now significantly faster, using &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;std::from_chars()&lt;/code&gt;, or &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;fast_float::from_chars()&lt;/code&gt; if the &lt;a href=&quot;https://doc.cgal.org/6.3/Manual/thirdparty.html#thirdpartyFastFloat&quot;&gt;fast_float&lt;/a&gt; library is available. This can be disabled by defining the macro &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL_DISABLE_FROM_CHARS&lt;/code&gt;.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: The type of the file name parameter of I/O functions, as well as the return type of &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::data_file_path()&lt;/code&gt;, has been changed from &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;std::string&lt;/code&gt; to &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;std::filesystem::path&lt;/code&gt;, which enables the use of non-Latin characters (e.g., Chinese) in directory and file names.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: The deprecated &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::Color&lt;/code&gt; and the predefined colors (&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::black()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::red()&lt;/code&gt;, etc.) are no longer imported into &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;namespace CGAL&lt;/code&gt;.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: The deprecated stream mode functions (&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::oformat()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::iformat()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::get_mode()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::set_ascii_mode()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::set_binary_mode()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::set_pretty_mode()&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;CGAL::IO::is_ascii()&lt;/code&gt;, etc.) are no longer imported into &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;namespace CGAL&lt;/code&gt;.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3 id=&quot;stl-extension&quot;&gt;&lt;a href=&quot;https://doc.cgal.org/6.3/Manual/packages.html#PkgSTLExtension&quot;&gt;STL Extension&lt;/a&gt;&lt;/h3&gt;
+
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Breaking change&lt;/strong&gt;: Removed the class templates &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Twotuple&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Threetuple&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Fourtuple&lt;/code&gt;, and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Sixtuple&lt;/code&gt;, which were deprecated since CGAL-3.4.&lt;/li&gt;
+  &lt;/ul&gt;
+
+&lt;/div&gt;
 </description>
-                <link>https://www.cgal.org/2026/11/16/Tetrahedral_remeshing_speedup/</link>
-                <guid>https://www.cgal.org/2026/11/16/Tetrahedral_remeshing_speedup</guid>
-                <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+                <link>https://www.cgal.org/2026/12/01/cgal63-beta1/</link>
+                <guid>https://www.cgal.org/2026/12/01/cgal63-beta1</guid>
+                <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
         </item>
 
         <item>

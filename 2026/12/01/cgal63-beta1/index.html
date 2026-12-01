@@ -1,0 +1,513 @@
+
+
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+    <title>CGAL 6.3 beta1 released</title>
+    <meta name="description" content="Download CGAL-6.3-beta1 CGAL-6.3-beta1 documentation CGAL 6.3 offers the following improvements and new functionality over CGAL 6.2: Changelog General Change...">
+    <link rel="canonical" href="https://www.cgal.org/2026/12/01/cgal63-beta1/">
+    <meta property="og:site_name" content="CGAL">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="CGAL 6.3 beta1 released">
+    <meta property="og:description" content="Download CGAL-6.3-beta1 CGAL-6.3-beta1 documentation CGAL 6.3 offers the following improvements and new functionality over CGAL 6.2: Changelog General Change...">
+    <meta property="og:url" content="https://www.cgal.org/2026/12/01/cgal63-beta1/">
+    <meta property="og:image" content="https://www.cgal.org/images/social/cgal-social-card.png">
+    <meta property="og:image:alt" content="The CGAL logo">
+    <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2026-12-01T00:00:00+00:00">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@TheCGALProject">
+    <meta name="twitter:title" content="CGAL 6.3 beta1 released">
+    <meta name="twitter:description" content="Download CGAL-6.3-beta1 CGAL-6.3-beta1 documentation CGAL 6.3 offers the following improvements and new functionality over CGAL 6.2: Changelog General Change...">
+    <meta name="twitter:image" content="https://www.cgal.org/images/social/cgal-social-card.png">
+    <meta name="twitter:image:alt" content="The CGAL logo">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "CGAL 6.3 beta1 released",
+      "description": "Download CGAL-6.3-beta1 CGAL-6.3-beta1 documentation CGAL 6.3 offers the following improvements and new functionality over CGAL 6.2: Changelog General Change...",
+      "datePublished": "2026-12-01T00:00:00+00:00",
+      "dateModified": "2026-12-01T00:00:00+00:00",
+      "url": "https://www.cgal.org/2026/12/01/cgal63-beta1/",
+      "mainEntityOfPage": "https://www.cgal.org/2026/12/01/cgal63-beta1/",
+      "image": "https://www.cgal.org/images/social/cgal-social-card.png",
+      "author": { "@type": "Organization", "name": "The CGAL Project", "url": "https://www.cgal.org/" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The CGAL Project",
+        "url": "https://www.cgal.org/",
+        "logo": { "@type": "ImageObject", "url": "https://www.cgal.org/images/cgal_logo/g-196x196-y.png" }
+      }
+    }
+    </script>
+
+    <meta name="viewport" content="width=device-width">
+    <meta name="author" content="CGAL Editorial Board">
+
+    <link rel="icon" type="image/png" href="/cgal-web/images/cgal_logo/g-196x196-y.png">
+    <link rel="stylesheet" href="/cgal-web/node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/cgal-web/node_modules/bootstrap-icons/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/cgal-web/node_modules/bxslider/dist/jquery.bxslider.css">
+    <link rel="stylesheet" href="/cgal-web/style.css">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700,600,800" rel="stylesheet" type="text/css">
+
+    <link rel="stylesheet" href="/cgal-web/assets/themes/cgal/main.css">
+
+    <!-- atom & rss feed -->
+    <link href="/cgal-web/atom.xml" type="application/atom+xml" rel="alternate" title="Sitewide ATOM Feed">
+    <link href="/cgal-web/rss.xml" type="application/rss+xml" rel="alternate" title="Sitewide RSS Feed">
+
+  </head>
+  <body>
+
+
+    <!-- Navigation & Logo-->
+    <div class="mainmenu-wrapper">
+    <div class="container">
+    <div class="mobile-header">
+      <a href="/cgal-web/index.html" class="mobile-logo">
+        <img src="/cgal-web/images/cgal_front_page_2013.png" alt="CGAL Logo" height="30">
+      </a>
+      <button type="button" class="menu-toggle" aria-label="Menu">
+        Menu
+      </button>
+    </div>
+    <nav id="mainmenu" class="mainmenu">
+    <ul>
+    <li class="logo-wrapper hidden-xs hidden-sm hidden-md">
+    <a href="/cgal-web/index.html">
+    <img src="/cgal-web/images/cgal_front_page_2013.png" alt="CGAL Logo" width="250">
+    </a>
+    </li>
+
+    <li class="hidden-lg">
+    <a href="/cgal-web/index.html">
+    <img src="/cgal-web/images/cgal_front_page_2013.png" alt="CGAL Logo" height="20">
+    </a>
+    </li>
+
+    <li>
+    <a href="/cgal-web/project.html">Project</a>
+    </li>
+
+    <li>
+    <a href="/cgal-web/download.html">Download</a>
+    </li>
+
+    <li class="dropdown">
+    <a href="#" class="dropdown-toggle" data-toggle="dropdown" data-hover="dropdown">Packages</a>
+        <ul class="dropdown-menu">
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartAlgebraicFoundations" target="_blank">Arithmetic and Algebra</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartCombinatorialAlgorithms" target="_blank">Combinatorial Algorithms</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartKernels" target="_blank">Geometry Kernels</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartConvexHullAlgorithms" target="_blank">Convex Hull Algorithms</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartPolygons" target="_blank">Polygons</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartPolyhedra" target="_blank">Cell Complexes and Polyhedra</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartArrangements" target="_blank">Arrangements</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartTriangulationsAndDelaunayTriangulations" target="_blank">Triangulations</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartVoronoiDiagrams" target="_blank">Voronoi Diagrams</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartMeshing" target="_blank">Mesh Generation</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartReconstruction" target="_blank">Shape Reconstruction</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartPolygonMeshProcessing" target="_blank">Polygon Mesh Processing</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartPointSetProcessing" target="_blank">Point Set Processing</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartSearchStructures" target="_blank">Spatial Searching and Sorting</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartGeometricOptimization" target="_blank">Geometric Optimization</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartInterpolation" target="_blank">Interpolation</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartSupportLibrary" target="_blank">Support Library</a></li>
+          <li role="none"><a role="menuitem" tabindex="-1" href="https://doc.cgal.org/latest/Manual/packages.html#PartVisualization" target="_blank">Visualization</a></li>
+        </ul>
+    </li>
+
+    <li>
+    <a href="/cgal-web/documentation.html">Documentation</a>
+    </li>
+
+    <li>
+    <a href="/cgal-web/news.html">News</a>
+    </li>
+
+    <li>
+    <a href="/cgal-web/media.html">Media</a>
+    </li>
+
+    <li>
+    <a href="/cgal-web/support.html">Support</a>
+    </li>
+
+    </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div class="section section-breadcrumbs">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12 home-title">
+            <h1>CGAL 6.3 beta1 released </h1>
+            <a style="text-align: right;" href="https://github.com/cgal/cgal" alt="The CGAL Project's github">
+              <span class="btn-dark-orange github-link fs-5">CGAL/cgal <i class="bi bi-github"></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+
+<div class="section">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-sm-9">
+        <div class="blog-post blog-single-post">
+          <div class="single-post-title">
+            <h3>CGAL 6.3 beta1 released</h3>
+          </div>
+          <br>
+          <div class="single-post-info">
+            <i class="bi bi-clock"></i>
+            01 December 2026
+          </div>
+          <div class="single-post-content">
+            
+<p><i class="bi bi-arrow-down-circle"></i>
+<a href="https://github.com/CGAL/cgal/releases/tag/v6.3-beta1">Download CGAL-6.3-beta1</a></p>
+
+<p><i class="bi bi-book"></i>
+<a href="https://doc.cgal.org/6.3/Manual/index.html">CGAL-6.3-beta1 documentation</a></p>
+
+<p>CGAL 6.3 offers the following improvements and new functionality over
+<a href="/cgal-web/2026/06/11/cgal62/">CGAL 6.2</a>:</p>
+
+<div class="product-detail-info">
+
+  <h2 id="changelog">Changelog</h2>
+
+  <h3 id="general-changes">General Changes</h3>
+
+  <ul>
+    <li>The new list of supported compilers is:
+      <ul>
+        <li>Visual C++ 15.9, 16.10, 17.14, 18.0 (from Visual Studio 2017, 2019, 2022, and 2026) or later</li>
+        <li>Gnu g++ 14.2.0 or later (on Linux)</li>
+        <li>LLVM Clang version 22.1.8 or later (on Linux)</li>
+        <li>Apple Clang compiler versions 14.0.0 or later (on macOS)</li>
+      </ul>
+    </li>
+    <li>The minimal supported version of Boost is version 1.79.0 or later.</li>
+  </ul>
+
+  <h3 id="d-mesh-volume-smoothing-new-package"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgMeshSmoothing3">3D Mesh Volume Smoothing</a> (new package)</h3>
+
+  <ul>
+    <li>
+      <p>Poorly shaped elements can affect the robustness and accuracy of numerical computations. This new package iteratively moves the vertices of 3D volumetric meshes so as to improve element quality while conforming to geometric targets such as surfaces, curves, and constrained points. Element quality is measured using a conformal distortion energy, designed to favor well-shaped tetrahedra and improve their dihedral angles. The geometric targets are defined through an oracle which returns for each “boundary” element the tangent space that elements should align with, ensuring genericity of the method. Given a valid input, the final result is guaranteed to remain free of inverted elements. Starting from an invalid mesh, the algorithm will attempt to untangle it and recover a valid mesh. The API is compatible with the <a href="https://doc.cgal.org/6.3/SMDS_3/classCGAL_1_1Mesh__complex__3__in__triangulation__3.html"><code class="language-plaintext highlighter-rouge">CGAL::Mesh_complex_3_in_triangulation_3</code></a> data structure, and can be applied on the output of the <a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgMesh3">3D Mesh Generation Package</a>.</p>
+
+      <p>See also the associated <a href="https://www.cgal.org/2026/10/01/mesh_smoothing_3/">news entry</a>.</p>
+    </li>
+  </ul>
+
+  <h3 id="polygon-mesh-processing---boolean-operations-on-meshes-major-changes"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgPMPBooleanOperations">Polygon Mesh Processing - Boolean Operations on Meshes</a> (major changes)</h3>
+
+  <ul>
+    <li>Added parallel versions for all corefinement-based operations (including Boolean operations):
+      <ul>
+        <li><a href="https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga54baccf4fbd1b1ada67465ec1d4bddc1"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::corefine()</code></a></li>
+        <li><a href="https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga95f618914f8d54d840065204b029492f"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::corefine_and_compute_union()</code></a></li>
+        <li><a href="https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga02fa6ed9116a759ecfb87063392f5455"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::corefine_and_compute_difference()</code></a></li>
+        <li><a href="https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga3ff96d36cad8f37efcdada916c46fbbe"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::corefine_and_compute_intersection()</code></a></li>
+        <li><a href="https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__grp.html#ga7c9ebe739f9b4eb2961ff4a9733258d0"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::corefine_and_compute_boolean_operations()</code></a></li>
+      </ul>
+
+      <p>A named parameter <code class="language-plaintext highlighter-rouge">concurrency_tag</code> is used to control whether the task should be performed using a single or multiple threads.</p>
+    </li>
+    <li>All functions above have had their runtime significantly improved.</li>
+    <li>Corefinement-based operations (including Boolean operations) have been optimized to better handle configurations where some identical faces are shared between the input meshes, leading to a significant speed-up in those cases.</li>
+    <li>Added new functions operating directly on triangle soups, enabling the handling of non-manifold input and output volumes. These functions are compatible with multithreading:
+      <ul>
+        <li><a href="https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__soup__grp.html#gaba4ca69504579964c53b11222416a91b"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::compute_union_of_triangle_soups()</code></a></li>
+        <li><a href="https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__soup__grp.html#ga1cd9f060faac08f2b5b9528444b1532c"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::compute_intersection_of_triangle_soups()</code></a></li>
+        <li><a href="https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__boolop__soup__grp.html#ga570e1882afe964725f62a8809ca6b6b3"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::compute_difference_of_triangle_soups()</code></a></li>
+      </ul>
+    </li>
+    <li>Added a new named parameter <code class="language-plaintext highlighter-rouge">edge_is_constrained_map</code> to the <a href="https://doc.cgal.org/6.3/PMP_Boolean_operations/group__PMP__clip__grp.html"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::clip()</code></a> functions, which can be used to preserve constrained edges when clipping a mesh.</li>
+    <li><strong>Breaking change</strong>: Added a new named parameter <code class="language-plaintext highlighter-rouge">edge_is_marked_map</code> to the corefinement-based functions, which specifically collects new intersection edges. Previously, <code class="language-plaintext highlighter-rouge">edge_is_constrained_map</code> was storing both input constrained edges (updated when split) as well as new intersection edges. The previous behavior can be reproduced by passing the same property map to both named parameters.</li>
+  </ul>
+
+  <h3 id="d-snap-rounding-major-changes"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgSnapRounding2">2D Snap Rounding</a> (major changes)</h3>
+
+  <ul>
+    <li>Added the function <a href="https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__vertical__slab__grp.html"><code class="language-plaintext highlighter-rouge">CGAL::vertical_slab_snap_rounding_2()</code></a>, a new snap rounding algorithm that offers better performance and supports a wider range of rounding schemes, including floating-point coordinate representations. Users should use the new traits classes <a href="https://doc.cgal.org/6.3/Snap_rounding_2/structCGAL_1_1Double__grid__snap__rounding__traits__2.html"><code class="language-plaintext highlighter-rouge">CGAL::Double_grid_snap_rounding_traits_2</code></a>, <a href="https://doc.cgal.org/6.3/Snap_rounding_2/structCGAL_1_1Float__grid__snap__rounding__traits__2.html"><code class="language-plaintext highlighter-rouge">CGAL::Float_grid_snap_rounding_traits_2</code></a>, or <a href="https://doc.cgal.org/6.3/Snap_rounding_2/structCGAL_1_1Integer__grid__snap__rounding__traits__2.html"><code class="language-plaintext highlighter-rouge">CGAL::Integer_grid_snap_rounding_traits_2</code></a> to operate on double-precision floating-point, single-precision floating-point, and integer coordinates, respectively.</li>
+    <li>Added the function <a href="https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__hot__pixel__grp.html"><code class="language-plaintext highlighter-rouge">CGAL::hot_pixel_snap_rounding_2()</code></a>, a new API exposing the original snap rounding algorithm based on hot pixels.</li>
+    <li>The existing function <a href="https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__common.html#ga60458d146635cba09559cbc342a6e25d"><code class="language-plaintext highlighter-rouge">CGAL::snap_rounding_2()</code></a> has been deprecated, and replaced by a new overload, <a href="https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__common.html"><code class="language-plaintext highlighter-rouge">CGAL::snap_rounding_2()</code></a>, that automatically dispatches to either <a href="https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__vertical__slab__grp.html"><code class="language-plaintext highlighter-rouge">CGAL::vertical_slab_snap_rounding_2()</code></a> or <a href="https://doc.cgal.org/6.3/Snap_rounding_2/group__Snap__rounding__hot__pixel__grp.html"><code class="language-plaintext highlighter-rouge">CGAL::hot_pixel_snap_rounding_2()</code></a>, depending on the provided traits class.</li>
+    <li>The traits class <code class="language-plaintext highlighter-rouge">CGAL::Snap_rounding_traits_2</code> has been deprecated and renamed <a href="https://doc.cgal.org/6.3/Snap_rounding_2/classCGAL_1_1Hot__pixel__snap__rounding__traits__2.html"><code class="language-plaintext highlighter-rouge">CGAL::Hot_pixel_snap_rounding_traits_2</code></a>. Similarly, the concept <code class="language-plaintext highlighter-rouge">SnapRoundingTraits_2</code> has been renamed <a href="https://doc.cgal.org/6.3/Snap_rounding_2/classHotPixelSnapRoundingTraits__2.html"><code class="language-plaintext highlighter-rouge">HotPixelSnapRoundingTraits_2</code></a>.</li>
+  </ul>
+
+  <h3 id="kinetic-space-partition-major-changes"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgKineticSpacePartition">Kinetic Space Partition</a> (major changes)</h3>
+
+  <ul>
+    <li><strong>Breaking change</strong>: The concept <code class="language-plaintext highlighter-rouge">KineticLCCFaceAttribute</code> requires a new member <code class="language-plaintext highlighter-rouge">input_plane_index</code>.</li>
+    <li><strong>Breaking change</strong>: <code class="language-plaintext highlighter-rouge">CGAL::Kinetic_space_partition_3::input_planes()</code> now contains each plane only once; use the new function <code class="language-plaintext highlighter-rouge">input_plane_indices()</code> to map each input polygon to its plane.</li>
+    <li>Reimplemented the kinetic propagation as a vertex-based propagation, which improves robustness, handles singular configurations and creates lower complexity partitions in concave areas. The parameter <code class="language-plaintext highlighter-rouge">k</code> now limits the number of intersections per polygon vertex.</li>
+    <li>Added support for coplanar input polygons: polygons that are coplanar up to a small tolerance share a common support plane and expand separately. Degenerate input polygons are dropped.</li>
+    <li>Added the function <code class="language-plaintext highlighter-rouge">insert_exact()</code> to provide exact support planes.</li>
+    <li>Added the function <code class="language-plaintext highlighter-rouge">init_and_partition()</code>, which needs much less memory than <code class="language-plaintext highlighter-rouge">initialize()</code> followed by <code class="language-plaintext highlighter-rouge">partition()</code>.</li>
+    <li><code class="language-plaintext highlighter-rouge">initialize()</code>, <code class="language-plaintext highlighter-rouge">partition()</code> and <code class="language-plaintext highlighter-rouge">init_and_partition()</code> have a template parameter <code class="language-plaintext highlighter-rouge">ConcurrencyTag</code>, which defaults to <code class="language-plaintext highlighter-rouge">CGAL::Parallel_if_available_tag</code>, to compute the partitions of the octree nodes in parallel.</li>
+  </ul>
+
+  <h3 id="kinetic-surface-reconstruction-major-changes"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgKineticSurfaceReconstruction">Kinetic Surface Reconstruction</a> (major changes)</h3>
+
+  <ul>
+    <li><strong>Breaking change</strong>: <code class="language-plaintext highlighter-rouge">detect_planar_shapes()</code> no longer regularizes. Use the new function <code class="language-plaintext highlighter-rouge">regularize_planar_shapes()</code> for that.</li>
+    <li><strong>Breaking change</strong>: <code class="language-plaintext highlighter-rouge">detected_planar_shapes()</code> and <code class="language-plaintext highlighter-rouge">detected_planar_shape_indices()</code> have been replaced by <code class="language-plaintext highlighter-rouge">planar_shapes()</code>, which provides the support plane and the inlier indices of each shape.</li>
+    <li><strong>Breaking change</strong>: <code class="language-plaintext highlighter-rouge">initialize_partition()</code> has been removed. <code class="language-plaintext highlighter-rouge">partition()</code> now takes the partition named parameters.</li>
+    <li>Added the functions <code class="language-plaintext highlighter-rouge">insert_planar_shapes()</code> and <code class="language-plaintext highlighter-rouge">insert_planar_shapes_and_linear_cell_complex()</code> to skip shape detection or partitioning.</li>
+    <li>Added the function <code class="language-plaintext highlighter-rouge">get_linear_cell_complex()</code> to access the kinetic partition as a linear cell complex.</li>
+    <li><code class="language-plaintext highlighter-rouge">CGAL::Kinetic_surface_reconstruction_3::partition()</code> has a template parameter <code class="language-plaintext highlighter-rouge">ConcurrencyTag</code>, which defaults to <code class="language-plaintext highlighter-rouge">CGAL::Parallel_if_available_tag</code>. It also applies to the mapping of the inlier points onto the partition faces during the reconstruction.</li>
+  </ul>
+
+  <h3 id="d-and-3d-linear-geometry-kernel"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgKernel23">2D and 3D Linear Geometry Kernel</a></h3>
+
+  <ul>
+    <li>The concept <a href="https://doc.cgal.org/6.3/Kernel_23/classKernel.html"><code class="language-plaintext highlighter-rouge">Kernel</code></a> now requires an additional overload for the functor <a href="https://doc.cgal.org/6.3/Kernel_23/classKernel_1_1Orientation__3.html"><code class="language-plaintext highlighter-rouge">Orientation_3</code></a> that takes 5 points as arguments, with the last two points getting tested against the first three points.</li>
+    <li>Added the function <code class="language-plaintext highlighter-rouge">pad(double offset)</code> to the classes <a href="https://doc.cgal.org/6.3/Kernel_23/classCGAL_1_1Bbox__2.html"><code class="language-plaintext highlighter-rouge">CGAL::Bbox_2</code></a> and <a href="https://doc.cgal.org/6.3/Kernel_23/classCGAL_1_1Bbox__3.html"><code class="language-plaintext highlighter-rouge">CGAL::Bbox_3</code></a>.</li>
+  </ul>
+
+  <h3 id="dd-geometry-kernel"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgKernelD">dD Geometry Kernel</a></h3>
+
+  <ul>
+    <li>Added the function <code class="language-plaintext highlighter-rouge">pad(double offset)</code> to the class <a href="https://doc.cgal.org/6.3/Kernel_d/classCGAL_1_1Bbox__d.html"><code class="language-plaintext highlighter-rouge">CGAL::Bbox_d</code></a>.</li>
+  </ul>
+
+  <h3 id="d-and-3d-fast-intersection-and-distance-computation-aabb-tree"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgAABBTree">2D and 3D Fast Intersection and Distance Computation (AABB Tree)</a></h3>
+
+  <ul>
+    <li><a href="https://doc.cgal.org/6.3/AABB_tree/classCGAL_1_1AABB__tree.html#a845a63ea276d53beb3d0b178fb7907ac"><code class="language-plaintext highlighter-rouge">CGAL::AABB_tree::build()</code></a> now accepts an optional <code class="language-plaintext highlighter-rouge">ConcurrencyTag</code> template parameter (<a href="https://doc.cgal.org/6.3/STL_Extension/structCGAL_1_1Sequential__tag.html"><code class="language-plaintext highlighter-rouge">CGAL::Sequential_tag</code></a> by default). When <a href="https://doc.cgal.org/6.3/STL_Extension/structCGAL_1_1Parallel__tag.html"><code class="language-plaintext highlighter-rouge">CGAL::Parallel_tag</code></a> is specified, the tree construction is performed in parallel.</li>
+    <li>Added the functions <a href="https://doc.cgal.org/6.3/AABB_tree/group__PkgAABBTreeRef.html#ga7434a520645c7a8cc2be71cf33d14a85"><code class="language-plaintext highlighter-rouge">CGAL::AABB_trees::do_intersect()</code></a> and <a href="https://doc.cgal.org/6.3/AABB_tree/group__PkgAABBTreeRef.html#gac1f3e1538c56bcb0fe80dc20d2ced376"><code class="language-plaintext highlighter-rouge">CGAL::AABB_trees::all_pairs_of_intersecting_primitives()</code></a>. These functions respectively determine whether two AABB trees intersect and compute all pairs of intersecting primitives between two AABB trees.</li>
+    <li>Added a new primitive type, <a href="https://doc.cgal.org/6.3/AABB_tree/classCGAL_1_1AABB__indexed__triangle__primitive__3.html"><code class="language-plaintext highlighter-rouge">CGAL::AABB_indexed_triangle_primitive_3</code></a>, which uses as identifier an index into a range of triplets of indices.</li>
+  </ul>
+
+  <h3 id="linear-cell-complex"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgLinearCellComplex">Linear Cell Complex</a></h3>
+
+  <ul>
+    <li>Added the function <a href="https://doc.cgal.org/6.3/Linear_cell_complex/group__PkgLinearCellComplexConstructions.html#ga4d5630211084f44718cee09b989b5377"><code class="language-plaintext highlighter-rouge">CGAL::generate_hexahedral_mesh_using_two_refinement()</code></a>, which can be used to generate a pure hexahedral mesh from a surface triangle mesh using the two-refinement algorithm described in the paper “A template-based approach for parallel hexahedral two-refinement” by Steven J. Owen, Ryan M. Shih, and Corey D. Ernst.</li>
+    <li>Added <a href="https://doc.cgal.org/6.3/Linear_cell_complex/group__PkgLinearCellComplexConstructions.html#gab3809ed3822b039266a9a3605648e640"><code class="language-plaintext highlighter-rouge">CGAL::tetrahedron_soup_to_lcc()</code></a> to import a tetrahedron soup into a linear cell complex.</li>
+    <li>Added the function <a href="https://doc.cgal.org/6.3/Linear_cell_complex/group__PkgLinearCellComplexConstructions.html#gaa730fcb44abae9d4492355e1cdff9eee"><code class="language-plaintext highlighter-rouge">CGAL::import_face_graph_to_lcc()</code></a> (header <code class="language-plaintext highlighter-rouge">CGAL/import_face_graph_to_lcc.h</code>), which imports any model of <code class="language-plaintext highlighter-rouge">FaceListGraph</code> into a linear cell complex.</li>
+    <li>The following function and header have been deprecated for better naming clarity and consistency:
+      <ul>
+        <li><code class="language-plaintext highlighter-rouge">CGAL::polyhedron_3_to_lcc()</code> → <a href="https://doc.cgal.org/6.3/Linear_cell_complex/group__PkgLinearCellComplexConstructions.html#gaa730fcb44abae9d4492355e1cdff9eee"><code class="language-plaintext highlighter-rouge">CGAL::import_face_graph_to_lcc()</code></a></li>
+        <li><code class="language-plaintext highlighter-rouge">CGAL/Polyhedron_3_to_lcc.h</code> → <code class="language-plaintext highlighter-rouge">CGAL/import_face_graph_to_lcc.h</code></li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3 id="d-arrangements"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgArrangementOnSurface2">2D Arrangements</a></h3>
+
+  <ul>
+    <li><strong>Breaking change</strong>: Enhanced the metadata traits-class decorators <a href="https://doc.cgal.org/6.3/Arrangement_on_surface_2/classCGAL_1_1Arr__counting__traits__2.html"><code class="language-plaintext highlighter-rouge">CGAL::Arr_counting_traits_2</code></a> and <a href="https://doc.cgal.org/6.3/Arrangement_on_surface_2/classCGAL_1_1Arr__tracing__traits__2.html"><code class="language-plaintext highlighter-rouge">CGAL::Arr_tracing_traits_2</code></a>. Each is (still) parameterized with another traits class being decorated, but it does not inherit from it. In addition, one can get and set a smart pointer to the class being decorated.</li>
+  </ul>
+
+  <h3 id="d-triangulations"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgTriangulation3">3D Triangulations</a></h3>
+
+  <ul>
+    <li><strong>Breaking change</strong>: Removed the class template <code class="language-plaintext highlighter-rouge">Regular_triangulation_euclidean_traits_3</code>, which was deprecated since CGAL-4.10.</li>
+    <li><strong>Breaking change</strong>: Removed the concept <code class="language-plaintext highlighter-rouge">WeightedPoint</code>, which was deprecated since CGAL-4.9.</li>
+    <li><strong>Breaking change</strong>: Removed the member function <code class="language-plaintext highlighter-rouge">vertices_in_conflict()</code> of the classes <code class="language-plaintext highlighter-rouge">CGAL::Delaunay_triangulation_3</code> and <code class="language-plaintext highlighter-rouge">CGAL::Regular_triangulation_3</code>, which was deprecated since CGAL-3.8. The function <code class="language-plaintext highlighter-rouge">vertices_on_conflict_zone_boundary()</code> should be used instead.</li>
+  </ul>
+
+  <h3 id="d-simplicial-mesh-data-structure"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgSMDS3">3D Simplicial Mesh Data Structure</a></h3>
+
+  <ul>
+    <li>Added the function <a href="https://doc.cgal.org/6.3/SMDS_3/group__PkgSMDS3Functions.html#ga51228a9e912aaa5160355f1c74201eb2"><code class="language-plaintext highlighter-rouge">CGAL::is_tetrahedron_soup_a_triangulation()</code></a>, which can be used to check if a soup of tetrahedra defines a valid 3D triangulation that can be handled by <a href="https://doc.cgal.org/6.3/SMDS_3/group__PkgSMDS3Functions.html#gad2f0b256c958cea9aff7fb4f855b53eb"><code class="language-plaintext highlighter-rouge">CGAL::tetrahedron_soup_to_triangulation_3()</code></a>.</li>
+    <li>Added an overload of the function <a href="https://doc.cgal.org/6.3/SMDS_3/group__PkgSMDS3IOFunctions.html#ga1596bc2182c49fa941313bf69f60d64c"><code class="language-plaintext highlighter-rouge">CGAL::IO::read_MEDIT()</code></a>, which enables reading <a href="https://doc.cgal.org/6.3/SMDS_3/classCGAL_1_1Mesh__complex__3__in__triangulation__3.html">CGAL 3D mesh complexes</a>.</li>
+  </ul>
+
+  <h3 id="d-mesh-generation"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgMesh3">3D Mesh Generation</a></h3>
+
+  <ul>
+    <li><strong>Breaking change</strong>: The <code class="language-plaintext highlighter-rouge">operator()</code> of the concepts <a href="https://doc.cgal.org/6.3/Mesh_3/classMeshCellCriteria__3.html"><code class="language-plaintext highlighter-rouge">MeshCellCriteria_3</code></a> and <a href="https://doc.cgal.org/6.3/Mesh_3/classMeshFacetCriteria__3.html"><code class="language-plaintext highlighter-rouge">MeshFacetCriteria_3</code></a> now takes the mesh complex <code class="language-plaintext highlighter-rouge">c3t3</code> as first argument, instead of its triangulation.</li>
+    <li><strong>Breaking change</strong>: The template parameter of <code class="language-plaintext highlighter-rouge">CGAL::Mesh_cell_criteria_3</code>, <code class="language-plaintext highlighter-rouge">CGAL::Mesh_edge_criteria_3</code>, and <code class="language-plaintext highlighter-rouge">CGAL::Mesh_facet_criteria_3</code> is now the mesh complex type <code class="language-plaintext highlighter-rouge">C3T3</code>, rather than its triangulation type. Code that explicitly instantiates these criteria classes must be updated accordingly. <code class="language-plaintext highlighter-rouge">CGAL::Mesh_criteria_3</code> also uses <code class="language-plaintext highlighter-rouge">C3T3</code> as its template parameter, but continues to accept the triangulation type for backward compatibility.</li>
+  </ul>
+
+  <h3 id="polygon-mesh-processing"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgPolygonMeshProcessing">Polygon Mesh Processing</a></h3>
+
+  <ul>
+    <li>The <a href="https://doc.cgal.org/6.3/Polygon_mesh_processing/group__PMP__intersection__grp.html">intersection functions</a> <code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::do_intersect()</code>, <code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::intersections()</code>, and <code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::intersecting_meshes()</code> now have a named parameter <code class="language-plaintext highlighter-rouge">concurrency_tag</code>, specifying whether the task should be performed using a single or multiple threads.</li>
+    <li>The running times of the functions above have been improved.</li>
+  </ul>
+
+  <h3 id="polygon-mesh-processing---meshing-and-remeshing-of-polygon-meshes"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgPMPRemeshing">Polygon Mesh Processing - Meshing and Remeshing of Polygon Meshes</a></h3>
+
+  <ul>
+    <li>Added a new named parameter <code class="language-plaintext highlighter-rouge">edge_is_protected_map</code> to <a href="https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__local__remeshing__grp.html#ga412f696ec3009074bf957f1bba638248"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::isotropic_remeshing()</code></a>, to distinguish between “constrained” edges that can be resampled while the constrained edges polyline graph remains topologically unchanged, and “protected” edges that may not be modified at all by remeshing.</li>
+    <li>The function <a href="https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__planar__remeshing__grp.html#ga64ac0f94b930b207c02ca486f32f5a45"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::remesh_planar_patches()</code></a> now returns a Boolean to indicate if all patches could be triangulated (same behavior as the function <a href="https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__planar__remeshing__grp.html#ga0e6da479548199a5d82c3cf0ed36e8a0"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::remesh_almost_planar_patches()</code></a>). Failure to triangulate can happen when coplanarity/collinearity criteria are too relaxed.</li>
+    <li>The functions <a href="https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__planar__remeshing__grp.html#ga64ac0f94b930b207c02ca486f32f5a45"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::remesh_planar_patches()</code></a> and <a href="https://doc.cgal.org/6.3/PMP_Remeshing/group__PMP__planar__remeshing__grp.html#ga0e6da479548199a5d82c3cf0ed36e8a0"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::remesh_almost_planar_patches()</code></a> now produce a (self-intersecting) mesh in case the output is non-manifold, rather than returning an empty result. Non-manifold occurrences are internally handled using the function <a href="https://doc.cgal.org/6.3/PMP_Mesh_repair/group__PMP__orientation__grp.html#gad380465ee62d858d27fab4cfda6c1764"><code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::orient_polygon_soup()</code></a>, which duplicates elements so as to achieve a combinatorially manifold structure. The new named parameter <code class="language-plaintext highlighter-rouge">number_of_corners</code> can be used to check if duplication happened by comparing its value to the number of vertices of the output mesh.</li>
+  </ul>
+
+  <h3 id="polygon-mesh-processing---mesh-repair"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgPMPMeshRepair">Polygon Mesh Processing - Mesh Repair</a></h3>
+
+  <ul>
+    <li><strong>Breaking change</strong>: Removed the function <code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::smooth_mesh()</code>, which was deprecated since CGAL-5.5.</li>
+    <li><strong>Breaking change</strong>: Removed the overload of the functions <code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::triangulate_hole()</code>, <code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::triangulate_and_refine_hole()</code>, and <code class="language-plaintext highlighter-rouge">CGAL::Polygon_mesh_processing::triangulate_refine_and_fair_hole()</code> using output iterators for vertices and faces as parameters, which were deprecated since CGAL-6.0.</li>
+  </ul>
+
+  <h3 id="surface-mesh-simplification"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgSurfaceMeshSimplification">Surface Mesh Simplification</a></h3>
+
+  <ul>
+    <li>Two examples have been added to illustrate how to perform parallel mesh simplification using <a href="https://github.com/KarypisLab/METIS">METIS</a> for mesh partitioning:
+      <ul>
+        <li><a href="https://doc.cgal.org/6.3/Surface_mesh_simplification/Surface_mesh_simplification_2collapse_small_edges_in_parallel_8cpp-example.html">collapse_small_edges_in_parallel.cpp</a></li>
+        <li><a href="https://doc.cgal.org/6.3/Surface_mesh_simplification/Surface_mesh_simplification_2edge_collapse_gh_edge_count_parallel_8cpp-example.html">edge_collapse_gh_edge_count_parallel.cpp</a></li>
+      </ul>
+    </li>
+    <li>The constructors of the classes <a href="https://doc.cgal.org/6.3/Surface_mesh_simplification/classCGAL_1_1Surface__mesh__simplification_1_1GarlandHeckbert__probabilistic__plane__policies.html"><code class="language-plaintext highlighter-rouge">CGAL::Surface_mesh_simplification::GarlandHeckbert_probabilistic_plane_policies</code></a> and <a href="https://doc.cgal.org/6.3/Surface_mesh_simplification/classCGAL_1_1Surface__mesh__simplification_1_1GarlandHeckbert__probabilistic__triangle__policies.html"><code class="language-plaintext highlighter-rouge">CGAL::Surface_mesh_simplification::GarlandHeckbert_probabilistic_triangle_policies</code></a> now accept an optional vertex point map.</li>
+  </ul>
+
+  <h3 id="d-polygon-partitioning"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgPartition2">2D Polygon Partitioning</a></h3>
+
+  <ul>
+    <li>Added a template parameter to the class <a href="https://doc.cgal.org/6.3/Partition_2/classCGAL_1_1Partition__traits__2.html"><code class="language-plaintext highlighter-rouge">CGAL::Partition_traits_2</code></a> to specify the container type used to store the vertices of output polygons (<code class="language-plaintext highlighter-rouge">std::list</code> by default).</li>
+  </ul>
+
+  <h3 id="basic-viewer"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgBasicViewer">Basic Viewer</a></h3>
+
+  <ul>
+    <li>Added the possibility to color the faces by a value mapped to a color palette: the distance to the clipping plane, the cell size, or a scalar value provided by the drawer. A drawer can attach a value to each face through the new members <a href="https://doc.cgal.org/6.3/Basic_viewer/classGraphicsSceneOptions.html#ab94a58b95253b03c5324cf0af157efed"><code class="language-plaintext highlighter-rouge">is_face_valued</code></a> and <a href="https://doc.cgal.org/6.3/Basic_viewer/classGraphicsSceneOptions.html#ac6e4b96a9771ac42a8e81f479498cc9e"><code class="language-plaintext highlighter-rouge">face_value</code></a> (with <a href="https://doc.cgal.org/6.3/Basic_viewer/classGraphicsSceneOptions.html#ae820ecec5a8508f091a25676ed80b407"><code class="language-plaintext highlighter-rouge">face_value_name</code></a> for the legend) of the concept <a href="https://doc.cgal.org/6.3/Basic_viewer/classGraphicsSceneOptions.html"><code class="language-plaintext highlighter-rouge">GraphicsSceneOptions</code></a>, which are provided by the class <a href="https://doc.cgal.org/6.3/Basic_viewer/structCGAL_1_1Graphics__scene__options.html"><code class="language-plaintext highlighter-rouge">CGAL::Graphics_scene_options</code></a>. As an example, the surface mesh drawer exposes the aspect ratio of each face.</li>
+  </ul>
+
+  <h3 id="stream-support"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgStreamSupport">Stream Support</a></h3>
+
+  <ul>
+    <li>Added the functions <a href="https://doc.cgal.org/6.3/Stream_support/group__PkgStreamSupportIoFuncsMEDIT.html#ga8199d9d204c43965ed843603d0ea301b"><code class="language-plaintext highlighter-rouge">CGAL::IO::read_MEDIT()</code></a> and <a href="https://doc.cgal.org/6.3/Stream_support/group__PkgStreamSupportIoFuncsMEDIT.html#gacd14cb4e6edf8d92f2e52c7d678e4be1"><code class="language-plaintext highlighter-rouge">CGAL::IO::write_MEDIT()</code></a>, which enable reading and writing soups of indexed elements (edges, triangles, quadrilaterals, tetrahedra, and hexahedra) from and to the MEDIT file format.</li>
+    <li>The functions <a href="https://doc.cgal.org/6.3/Stream_support/group__PkgStreamSupportIoFuncsGOCAD.html"><code class="language-plaintext highlighter-rouge">CGAL::IO::read_GOCAD()</code></a> (and their <a href="https://doc.cgal.org/6.3/BGL/group__PkgBGLIoFuncsGOCAD.html">BGL counterparts</a>) can now read files containing several GOCAD objects. The new named parameter <code class="language-plaintext highlighter-rouge">read_only_one_object</code> can be used to read a single object and leave the stream ready for reading the next one.</li>
+    <li>Reading numbers in most I/O functions is now significantly faster, using <code class="language-plaintext highlighter-rouge">std::from_chars()</code>, or <code class="language-plaintext highlighter-rouge">fast_float::from_chars()</code> if the <a href="https://doc.cgal.org/6.3/Manual/thirdparty.html#thirdpartyFastFloat">fast_float</a> library is available. This can be disabled by defining the macro <code class="language-plaintext highlighter-rouge">CGAL_DISABLE_FROM_CHARS</code>.</li>
+    <li><strong>Breaking change</strong>: The type of the file name parameter of I/O functions, as well as the return type of <code class="language-plaintext highlighter-rouge">CGAL::data_file_path()</code>, has been changed from <code class="language-plaintext highlighter-rouge">std::string</code> to <code class="language-plaintext highlighter-rouge">std::filesystem::path</code>, which enables the use of non-Latin characters (e.g., Chinese) in directory and file names.</li>
+    <li><strong>Breaking change</strong>: The deprecated <code class="language-plaintext highlighter-rouge">CGAL::IO::Color</code> and the predefined colors (<code class="language-plaintext highlighter-rouge">CGAL::IO::black()</code>, <code class="language-plaintext highlighter-rouge">CGAL::IO::red()</code>, etc.) are no longer imported into <code class="language-plaintext highlighter-rouge">namespace CGAL</code>.</li>
+    <li><strong>Breaking change</strong>: The deprecated stream mode functions (<code class="language-plaintext highlighter-rouge">CGAL::IO::oformat()</code>, <code class="language-plaintext highlighter-rouge">CGAL::IO::iformat()</code>, <code class="language-plaintext highlighter-rouge">CGAL::IO::get_mode()</code>, <code class="language-plaintext highlighter-rouge">CGAL::IO::set_ascii_mode()</code>, <code class="language-plaintext highlighter-rouge">CGAL::IO::set_binary_mode()</code>, <code class="language-plaintext highlighter-rouge">CGAL::IO::set_pretty_mode()</code>, <code class="language-plaintext highlighter-rouge">CGAL::IO::is_ascii()</code>, etc.) are no longer imported into <code class="language-plaintext highlighter-rouge">namespace CGAL</code>.</li>
+  </ul>
+
+  <h3 id="stl-extension"><a href="https://doc.cgal.org/6.3/Manual/packages.html#PkgSTLExtension">STL Extension</a></h3>
+
+  <ul>
+    <li><strong>Breaking change</strong>: Removed the class templates <code class="language-plaintext highlighter-rouge">Twotuple</code>, <code class="language-plaintext highlighter-rouge">Threetuple</code>, <code class="language-plaintext highlighter-rouge">Fourtuple</code>, and <code class="language-plaintext highlighter-rouge">Sixtuple</code>, which were deprecated since CGAL-3.4.</li>
+  </ul>
+
+</div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-3 blog-sidebar">
+        <h4>Recent Posts</h4>
+        <ul class="recent-posts">
+          
+            
+            
+            <li class="active"><a href="/cgal-web/2026/12/01/cgal63-beta1/" class="active">CGAL 6.3 beta1 released</a>
+            <br><div style="font-size:12px">December 2026</div></li>
+          
+            
+            
+            <li class="active"><a href="/cgal-web/2026/10/01/mesh_smoothing_3/" class="active">New in CGAL: 3D Mesh Volume Smoothing</a>
+            <br><div style="font-size:12px">October 2026</div></li>
+          
+            
+            
+            <li class="active"><a href="/cgal-web/2026/09/04/cgal621/" class="active">CGAL 6.2.1 released</a>
+            <br><div style="font-size:12px">September 2026</div></li>
+          
+            
+            
+            <li class="active"><a href="/cgal-web/2026/09/04/cgal613/" class="active">CGAL 6.1.3 released</a>
+            <br><div style="font-size:12px">September 2026</div></li>
+          
+        </ul>
+        <a href="/cgal-web/news.html" class="btn">Older posts...</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="container">
+        <div class="col-md-12">
+          <div class="footer-copyright">
+            <div style="float: left;">
+              <a href="https://bsky.app/profile/thecgalproject.bsky.social" alt="The CGAL Project on Bluesky">
+                <img src="/cgal-web/images/icons/bluesky.svg" class="center-block btn-dark-orange" alt="Bluesky" height="16"></img>
+              </a>
+            </div>
+            <div style="float: left; width: 10px;">&nbsp;</div>
+            <div style="float: left;">
+              <a href="https://twitter.com/TheCGALProject" alt="The CGAL Project's Twitter">
+                <img src="/cgal-web/images/icons/twitter.svg" class="center-block btn-dark-orange" alt="Twitter" height="16"></img>
+              </a>
+            </div>
+            &copy; 1995-2026 The CGAL Project. All rights reserved.
+            <div style="float: right;">
+              <a href="https://cgal.geometryfactory.com/CGAL/Members/wiki/Main_Page" alt="Password protected access to the Developer Wiki">
+                <i class="bi bi-file-lock fs-5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Javascripts -->
+    <script src="/cgal-web/node_modules/jquery/dist/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="/cgal-web/node_modules/jquery/dist/jquery.min.js"><\/script>')</script>
+      <script src="/cgal-web/node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+      <script src="/cgal-web/node_modules/bxslider/dist/jquery.bxslider.min.js"></script>
+      <script>
+        $(function () {
+          $('.bxslider').bxSlider({
+            auto: true,
+            autoHover: true,
+            speed: 0,
+            pause: 5000,
+            infiniteLoop: true,
+            touchEnabled: false,
+            pager: true,
+            pagerCustom: '.custom-pager',
+            stopAutoOnClick: true,
+            controls: true,
+            keyboardEnabled: true,
+            onSliderLoad: function (currentIndex) {
+              $('.bxslider li').find('.slideTitle, .slideSubTitle').css({
+                transform: 'translate(0)',
+                opacity: 1
+              });
+              $('.bxslider li').eq(currentIndex).find('.slideTitle, .slideSubTitle').addClass('animatedTitle');
+            },
+            onSlideBefore: function ($slideElement, oldIndex, newIndex) {
+              $($slideElement).siblings().find('.slideTitle, .slideSubTitle').removeClass('animatedTitle');
+              $($slideElement).find('.slideTitle, .slideSubTitle').addClass('animatedTitle');
+              $($slideElement).siblings().find('.slide').removeClass('slideInFromRight');
+              $($slideElement).find('.slide').addClass('slideInFromRight');
+            }
+          });
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+          const menuToggle = document.querySelector('.menu-toggle');
+          const mainMenu = document.getElementById('mainmenu');
+
+          menuToggle.addEventListener('click', function() {
+              mainMenu.classList.toggle('active');
+              menuToggle.classList.toggle('active');
+          });
+      });
+      </script>
+      <script src="/cgal-web/node_modules/bootstrap-hover-dropdown/bootstrap-hover-dropdown.min.js"></script>
+    </body>
+</html>
+
