@@ -5,6 +5,8 @@ AddOutputFilter INCLUDES .html
 
 AddType application/pdf .pdf
 
+ErrorDocument 404 /404.html
+
 RewriteEngine on
 
 # Enforce https
