@@ -5,7 +5,7 @@
  <subtitle>CGAL is an open source C++ library of robust and efficient geometric algorithms: triangulations, meshing, mesh processing, Boolean operations, arrangements, and more.</subtitle>
  <link href="https://www.cgal.org/atom.xml" rel="self"/>
  <link href="https://www.cgal.org"/>
- <updated>2026-12-03T10:01:48+00:00</updated>
+ <updated>2026-12-03T11:42:17+00:00</updated>
  <id>https://www.cgal.org/</id>
  <icon>https://www.cgal.org/images/cgal_logo/g-196x196-y.png</icon>
  <author>
@@ -1133,7 +1133,7 @@ for ANSI color support in terminal output.&lt;/li&gt;
   &lt;br /&gt;&lt;small&gt;A camel mesh decomposed into 4, 8 and 12 convex volumes.&lt;/small&gt;
 &lt;/div&gt;
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p&gt;The upcoming CGAL release 6.2, will introduce the method &lt;a href=&quot;https://cgal.geometryfactory.com/CGAL/doc/main/Convex_decomposition_3/index.html#title4&quot;&gt;Approximate Convex Decomposition&lt;/a&gt;. Convex decomposition of 3D objects have applications ranging from collision detection and rigid body simulation to motion planning and geometric approximation. While exact convex decomposition algorithms provide strong guarantees, they can produce a large number of components and can be NP-hard if the minimal number of components is required.&lt;/p&gt;
+&lt;p&gt;The upcoming CGAL release 6.2, will introduce the method &lt;a href=&quot;https://doc.cgal.org/latest/Convex_decomposition_3/index.html#title4&quot;&gt;Approximate Convex Decomposition&lt;/a&gt;. Convex decomposition of 3D objects have applications ranging from collision detection and rigid body simulation to motion planning and geometric approximation. While exact convex decomposition algorithms provide strong guarantees, they can produce a large number of components and can be NP-hard if the minimal number of components is required.&lt;/p&gt;
 
 &lt;p&gt;The approximate convex decomposition addresses these limitations by partitioning closed triangle meshes into a set of convex components while providing direct control over the approximation quality and the number of components. Instead of enforcing exact convexity, the algorithm iteratively detects highly concave regions and introduces cuts that reduce the overall concavity of the shape. The decomposition output is represented as a collection of submeshes that can easily be reused in applications relying on Surface_mesh or Polygon Mesh Processing.&lt;/p&gt;
 
@@ -1153,7 +1153,7 @@ on the &lt;a href=&quot;https://github.com/CGAL/cgal/&quot;&gt;CGAL GitHub repos
 officially released in the upcoming version of CGAL, CGAL 6.2, scheduled for June 2026.&lt;/p&gt;
 
 &lt;p&gt;&lt;i class=&quot;bi bi-book&quot;&gt;&lt;/i&gt;
-&lt;a href=&quot;https://cgal.geometryfactory.com/CGAL/doc/main/Convex_decomposition_3/index.html#title4&quot;&gt;Documentation of the Approximate Convex Decomposition&lt;/a&gt;
+&lt;a href=&quot;https://doc.cgal.org/latest/Convex_decomposition_3/index.html#title4&quot;&gt;Documentation of the Approximate Convex Decomposition&lt;/a&gt;
 &lt;br /&gt;
 &lt;i class=&quot;bi bi-arrow-down-circle&quot;&gt;&lt;/i&gt;
 &lt;a href=&quot;https://github.com/CGAL/cgal/tree/main&quot;&gt;CGAL “main” branch on GitHub&lt;/a&gt;&lt;/p&gt;
@@ -1173,7 +1173,7 @@ officially released in the upcoming version of CGAL, CGAL 6.2, scheduled for Jun
 &lt;a href=&quot;https://www.linkedin.com/in/dmitry-anisimov/&quot;&gt;Dmitry Anisimov&lt;/a&gt;&lt;/h3&gt;
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p&gt;The upcoming CGAL release 6.2, will introduce the package &lt;a href=&quot;https://cgal.geometryfactory.com/CGAL/doc/main/Barycentric_coordinates_3/index.html&quot;&gt;3D Generalized Barycentric Coordinates&lt;/a&gt;. A first version was implemented during &lt;a href=&quot;https://summerofcode.withgoogle.com/&quot;&gt;Google Summer of Code&lt;/a&gt;. The 3D package complements the existing &lt;a href=&quot;https://doc.cgal.org/latest/Barycentric_coordinates_2/index.html&quot;&gt;2D package&lt;/a&gt;. Barycentric coordinates are a fundamental tool in geometry processing, interpolation, and deformation. While classical barycentric coordinates are defined with respect to simplices, many modern applications require coordinates over more general polyhedral shapes. This package implements several widely used closed-form formulations, including Wachspress, discrete harmonic, and mean value coordinates, all adapted to convex 3D polyhedra with triangular faces.&lt;/p&gt;
+&lt;p&gt;The upcoming CGAL release 6.2, will introduce the package &lt;a href=&quot;https://doc.cgal.org/latest/Barycentric_coordinates_3/index.html&quot;&gt;3D Generalized Barycentric Coordinates&lt;/a&gt;. A first version was implemented during &lt;a href=&quot;https://summerofcode.withgoogle.com/&quot;&gt;Google Summer of Code&lt;/a&gt;. The 3D package complements the existing &lt;a href=&quot;https://doc.cgal.org/latest/Barycentric_coordinates_2/index.html&quot;&gt;2D package&lt;/a&gt;. Barycentric coordinates are a fundamental tool in geometry processing, interpolation, and deformation. While classical barycentric coordinates are defined with respect to simplices, many modern applications require coordinates over more general polyhedral shapes. This package implements several widely used closed-form formulations, including Wachspress, discrete harmonic, and mean value coordinates, all adapted to convex 3D polyhedra with triangular faces.&lt;/p&gt;
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
@@ -1193,7 +1193,7 @@ officially released in the upcoming version of CGAL, CGAL 6.2, scheduled for Jun
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;h3&gt;Status&lt;/h3&gt;
 
-&lt;p&gt;The package &lt;a href=&quot;https://cgal.geometryfactory.com/CGAL/doc/main/Barycentric_coordinates_3/index.html&quot;&gt;3D Generalized Barycentric Coordinates&lt;/a&gt; is already integrated in CGAL&apos;s &quot;main&quot; branch
+&lt;p&gt;The package &lt;a href=&quot;https://doc.cgal.org/latest/Barycentric_coordinates_3/index.html&quot;&gt;3D Generalized Barycentric Coordinates&lt;/a&gt; is already integrated in CGAL&apos;s &quot;main&quot; branch
 on the &lt;a href=&quot;https://github.com/CGAL/cgal/&quot;&gt;CGAL GitHub repository&lt;/a&gt;, and will be
 officially released in the upcoming version of CGAL, CGAL 6.2, scheduled for June 2026.&lt;/p&gt;
 
@@ -1354,7 +1354,7 @@ The April fools joke came with a &lt;a href=&quot;https://www.cgal.org/April26/i
     &lt;a href=&quot;https://www-sop.inria.fr/members/David.Cohen-Steiner/&quot;&gt;David Cohen-Steiner&lt;/a&gt;&amp;#42;,
     &lt;a href=&quot;https://team.inria.fr/titane/pierre-alliez/&quot;&gt;Pierre Alliez&lt;/a&gt;&amp;#42;&lt;/h3&gt;
 &lt;h4&gt;&amp;#42;&lt;a href=&quot;https://www.inria.fr&quot;&gt;INRIA Sophia Antipolis&lt;/a&gt;,
-    &amp;deg;&lt;a href=&quot;https://www.geometryfactory.com&quot; target=&quot;_blank&quot;&gt;GeometryFactory&lt;/a&gt;&lt;/h4&gt;
+    &amp;deg;&lt;a href=&quot;https://geometryfactory.com&quot; target=&quot;_blank&quot;&gt;GeometryFactory&lt;/a&gt;&lt;/h4&gt;
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p&gt;In 2022, the package &lt;a href=&quot;https://doc.cgal.org/latest/Manual/packages.html#PkgAlphaWrap3&quot;&gt;3D Alpha Wrapping&lt;/a&gt;
@@ -1639,7 +1639,7 @@ the remaining ~30% are not failures, but generally projects that explored a new 
           &lt;a href=&quot;/cgal-web/2025/06/06/new_clip/&quot;&gt;Full post&lt;/a&gt;
           &lt;br /&gt;
           &lt;i class=&quot;bi bi-book&quot;&gt;&lt;/i&gt;
-          &lt;a href=&quot;https://cgal.geometryfactory.com/CGAL/doc/master/Polygon_mesh_processing/group__PMP__corefinement__grp.html#ga5dc9e7acf8433235adc7b91ac93a7d42&quot;&gt;Documentation&lt;/a&gt;
+          &lt;a href=&quot;https://doc.cgal.org/latest/PMP_Boolean_operations/group__PMP__clip__grp.html&quot;&gt;Documentation&lt;/a&gt;
         &lt;/p&gt;
     &lt;/div&gt;
   &lt;/li&gt;
@@ -1658,7 +1658,7 @@ symmetric hyperbolic surface of genus 2&lt;/p&gt;
           &lt;a href=&quot;/cgal-web/2025/06/24/triangulations-on-hyperbolic-surfaces/&quot;&gt;Full post&lt;/a&gt;
           &lt;br /&gt;
           &lt;i class=&quot;bi bi-book&quot;&gt;&lt;/i&gt;
-          &lt;a href=&quot;https://cgal.geometryfactory.com/CGAL/doc/master/Triangulation_on_hyperbolic_surface_2/index.html&quot;&gt;Documentation&lt;/a&gt;
+          &lt;a href=&quot;https://doc.cgal.org/latest/Triangulation_on_hyperbolic_surface_2/index.html&quot;&gt;Documentation&lt;/a&gt;
         &lt;/p&gt;
     &lt;/div&gt;
   &lt;/li&gt;
