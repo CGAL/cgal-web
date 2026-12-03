@@ -14,7 +14,7 @@ tags: [""]
 <br>
 <p>Digitizing large objects or scenes often is often performed by scanning from several points of view and merging the scans together afterwards. If the sensors used for acquisition do not have a way to spatially organize these scans, a registration algorithm should be applied in order to produce a unified point cloud that is spatially consistent; even if the sensors used do produce localization and orientation information, these might still suffer from noise and imprecision and require a registration processing.</p>
 
-<p>CGAL now offers wrappers for two registration libraries: <em><a href="https://storm-irit.github.io/OpenGR/">OpenGR</a></em> and <em><a href="https://github.com/ethz-asl/libpointmatcher">Pointmatcher</a></em>, enabling the combination of these tools with the diverse algorithms of CGAL (<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Point_set_processing_3/index.html">Point set processing</a>, <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Manual/packages.html#PartReconstruction">Shape Reconstruction</a>, <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Shape_detection/index.html#Chapter_Shape_Detection">Shape Detection</a>, <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Classification/index.html#Chapter_Classification">Classification</a>, ...) in a seamless and efficient manner.</p>
+<p>CGAL now offers wrappers for two registration libraries: <em><a href="https://storm-irit.github.io/OpenGR/">OpenGR</a></em> and <em><a href="https://github.com/ethz-asl/libpointmatcher">Pointmatcher</a></em>, enabling the combination of these tools with the diverse algorithms of CGAL (<a href="https://doc.cgal.org/latest/Point_set_processing_3/index.html">Point set processing</a>, <a href="https://doc.cgal.org/latest/Manual/packages.html#PartReconstruction">Shape Reconstruction</a>, <a href="https://doc.cgal.org/latest/Shape_detection/index.html#Chapter_Shape_Detection">Shape Detection</a>, <a href="https://doc.cgal.org/latest/Classification/index.html#Chapter_Classification">Classification</a>, ...) in a seamless and efficient manner.</p>
 
 <br>
 <h3>OpenGR</h3>
@@ -37,10 +37,10 @@ tags: [""]
 </div>
 <br>
 
-Both wrappers are part of the <b>Point set processing</b> package; two new examples (<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Point_set_processing_3/Point_set_processing_3_2registration_with_OpenGR_8cpp-example.html">one for OpenGR</a>, and <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Point_set_processing_3/Point_set_processing_3_2registration_with_pointmatcher_8cpp-example.html">one for Pointmatcher</a>) have been added to get you quickly started.
+Both wrappers are part of the <b>Point set processing</b> package; two new examples (<a href="https://doc.cgal.org/latest/Point_set_processing_3/Point_set_processing_3_2registration_with_OpenGR_8cpp-example.html">one for OpenGR</a>, and <a href="https://doc.cgal.org/latest/Point_set_processing_3/Point_set_processing_3_2registration_with_pointmatcher_8cpp-example.html">one for Pointmatcher</a>) have been added to get you quickly started.
 
 <i class="bi bi-book"></i>
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Point_set_processing_3/index.html">Documentation of the package Point_set_processing_3</a> <br>
+<a href="https://doc.cgal.org/latest/Point_set_processing_3/index.html">Documentation of the package Point_set_processing_3</a> <br>
 
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>

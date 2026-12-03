@@ -64,7 +64,7 @@ uniformly sample a surface and thus ease the computation of distances. </p>
 
 
 <i class="bi bi-book"></i>
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Triangulation_on_hyperbolic_surface_2/index.html">Documentation of the package 2D Triangulations on Hyperbolic Surfaces</a> <br>
+<a href="https://doc.cgal.org/latest/Triangulation_on_hyperbolic_surface_2/index.html">Documentation of the package 2D Triangulations on Hyperbolic Surfaces</a> <br>
 
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>

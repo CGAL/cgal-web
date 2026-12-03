@@ -13,7 +13,7 @@ tags: [""]
     <a href="https://geometryfactory.com/who-we-are/">Simon Giraudot</a>&deg;,
     <a href="https://www-sop.inria.fr/members/Jean-Philippe.Bauchet/">Jean-Philippe Bauchet</a>&#42;,
     <a href="https://www-sop.inria.fr/members/Florent.Lafarge/">Florent Lafarge</a>&#42;</h3>
-<h4>&deg;<a href="https://www.geometryfactory.com" target="_blank">GeometryFactory</a>,
+<h4>&deg;<a href="https://geometryfactory.com" target="_blank">GeometryFactory</a>,
     &#42;<a href="https://www.inria.fr">INRIA Sophia Antipolis</a></h4>
 
 <br>
@@ -43,7 +43,7 @@ With the next CGAL release, a new package will add one more step towards a robus
 and a set of planes in 3D such that all input objects are rotated and aligned with respect
 to user-specified conditions. In addition, it provides a global regularization framework
 that can be adjusted to user needs and for any type of geometric objects.
-This package can also be used in conjunction with the <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Shape_detection/index.html">Shape Detection</a> package.</p>
+This package can also be used in conjunction with the <a href="https://doc.cgal.org/latest/Shape_detection/index.html">Shape Detection</a> package.</p>
 
 <br>
 <h4>Segments</h4>
@@ -147,7 +147,7 @@ int main()
 <h4>Planes</h4>
 
 <p>An old hierarchical plane regularization algorithm that has been a part of CGAL
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Shape_detection/index.html">Shape Detection</a>
+<a href="https://doc.cgal.org/latest/Shape_detection/index.html">Shape Detection</a>
 component is refactored and its API is improved. The algorithm enables to regularize a set of planes in 3D.</p>
 
 <br>
@@ -155,7 +155,7 @@ component is refactored and its API is improved. The algorithm enables to regula
 
 <p>The performance of the shape regularization for segments based on the global QP regularization framework
 mostly depends on the used QP solver. The plot below shows how the computation time depends on the number
-of input segments when using the external <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Manual/thirdparty.html#thirdpartyOSQP">OSQP</a>) solver.</p>
+of input segments when using the external <a href="https://doc.cgal.org/latest/Manual/thirdparty.html#thirdpartyOSQP">OSQP</a>) solver.</p>
 
 <br>
 <div style="text-align:center;">

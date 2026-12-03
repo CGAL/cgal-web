@@ -13,9 +13,9 @@ tags: [""]
 
 <br>
 <p>Reconstructing 3D models of piecewise planar objects from sampled points has been a major problem in both computer vision and computer graphics. Although it has been extensively researched in the past few decades, obtaining faithful reconstructions of real-world objects from unavoidably noisy and possibly incomplete point clouds remains an open problem. CGAL already offers a few surface reconstruction methods, such as
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Poisson_surface_reconstruction_3/index.html#Chapter_Poisson_Surface_Reconstruction">Poisson Surface Reconstruction</a>,
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Advancing_front_surface_reconstruction/index.html#Chapter_Advancing_Front_Surface_Reconstruction">Advancing Front Surface Reconstruction</a>, and
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Scale_space_reconstruction_3/index.html#Chapter_Scale_space_reconstruction">Scale-Space Surface Reconstruction</a>.</p>
+<a href="https://doc.cgal.org/latest/Poisson_surface_reconstruction_3/index.html#Chapter_Poisson_Surface_Reconstruction">Poisson Surface Reconstruction</a>,
+<a href="https://doc.cgal.org/latest/Advancing_front_surface_reconstruction/index.html#Chapter_Advancing_Front_Surface_Reconstruction">Advancing Front Surface Reconstruction</a>, and
+<a href="https://doc.cgal.org/latest/Scale_space_reconstruction_3/index.html#Chapter_Scale_space_reconstruction">Scale-Space Surface Reconstruction</a>.</p>
 
 <p>These methods are particularly suitable for point sets representing objects described by smooth surfaces. However, for man-made objects such as buildings, the results might not be satisfactory due to the imperfections and complexity of the reconstructed models (for example, gigantic meshes, missing regions, noises, and undesired structures). This is mainly because these methods tend to closely follow the surface details.</p>
 
@@ -40,7 +40,7 @@ on the <a href="https://github.com/CGAL/cgal/">CGAL GitHub repository</a>,
 and will be officially released in the upcoming version of CGAL, 5.0, scheduled for Autumn 2019.</p>
 
 <i class="bi bi-book"></i>
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Polygonal_surface_reconstruction/index.html#Chapter_PolygonalSurfaceReconstruction">Documentation of the package Polygonal_surface_reconstruction</a> <br>
+<a href="https://doc.cgal.org/latest/Polygonal_surface_reconstruction/index.html#Chapter_PolygonalSurfaceReconstruction">Documentation of the package Polygonal_surface_reconstruction</a> <br>
 
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>

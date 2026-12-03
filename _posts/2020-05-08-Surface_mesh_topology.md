@@ -29,13 +29,13 @@ if two given curves on a combinatorial surface can be continuously deformed one 
 <p>Four algorithms are implemented in the first version of this package:
 <ul>
 <li>computing a shortest non-contractible cycle going through a vertex
-(see <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a10cf61303431fd08fd6b79fb37d2756e">this function</a>),</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a10cf61303431fd08fd6b79fb37d2756e">this function</a>),</li>
 <li>computing a shortest non-contractible cycle through every vertex and returns the shortest cycle among them, possibly with weights associated with edges
-(see <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#ab4a3ec02fe8bcfad6bb45a2b11046e95">this function</a>),</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#ab4a3ec02fe8bcfad6bb45a2b11046e95">this function</a>),</li>
 <li>computing the edge width of the mesh, i.e. a shortest non-contractible cycle with unit weights
-(see <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#ab3f9842e89ec2fa60efa90586ba8f75a">this function</a>),</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#ab3f9842e89ec2fa60efa90586ba8f75a">this function</a>),</li>
 <li>computing a shortest non-contractible topological curve described as a circular sequence of traversed faces alternating with the vertices it passes through
-(see <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#afc5fc6cdd80c7fb053cb959e9c534cc1">this function</a>).</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#afc5fc6cdd80c7fb053cb959e9c534cc1">this function</a>).</li>
 </ul>
 </p>
 
@@ -53,11 +53,11 @@ if two given curves on a combinatorial surface can be continuously deformed one 
 <p>The following homotopy tests are available:</p>
 <ul>
 <li>test if a closed curve is contractible
-(see <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a816ad97901765d303ee5fa50fc8a0d0b">this function</a>),</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a816ad97901765d303ee5fa50fc8a0d0b">this function</a>),</li>
 <li>test if two closed curves are freely homotopic
-(see <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a85fc4a1f20c84073814251af6912539d">this function</a>),</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a85fc4a1f20c84073814251af6912539d">this function</a>),</li>
 <li>test if two paths are homotopic with fixed endpoints
-(see <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a05dba41f3012ec7747aa215e2af2f152">this function</a>).</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a05dba41f3012ec7747aa215e2af2f152">this function</a>).</li>
 </ul>
 
 <br>
@@ -74,7 +74,7 @@ on the <a href="https://github.com/CGAL/cgal/">CGAL GitHub repository</a>, and w
 officially released in the upcoming version of CGAL, CGAL 5.1, scheduled for July 2020.</p>
 
 <i class="bi bi-book"></i>
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Surface_mesh_topology/index.html">Documentation of the package Surface Mesh Topology</a> <br>
+<a href="https://doc.cgal.org/latest/Surface_mesh_topology/index.html">Documentation of the package Surface Mesh Topology</a> <br>
 
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>

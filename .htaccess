@@ -38,7 +38,7 @@ RedirectMatch permanent ^/other_languages.html /
 RedirectMatch permanent ^/publications_frame.html /bibliography.html
 RedirectMatch permanent ^/([^/]+)_frame.html /$1.html
 RedirectMatch permanent ^/upcoming http://upcoming.cgal.org
-RedirectMatch permanent ^/packages /Manual/latest/doc_html/cgal_manual/packages.html
+RedirectMatch permanent ^/packages https://doc.cgal.org/latest/Manual/packages.html
 
 # link to the latest release
 Redirect /download/last https://github.com/CGAL/cgal/releases
