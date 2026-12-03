@@ -16,7 +16,7 @@ tags: [""]
 
 <div style="text-align:center;">
   <a href="{{ '/images/mesh_smoothing_3_implicit.png'  | relative_url }}">
-    <img src="{{ '/images/mesh_smoothing_3_implicit.png'  | relative_url }}"
+    <img alt="Mesh of an implicit domain, before and after smoothing and feature recovery" src="{{ '/images/mesh_smoothing_3_implicit.png'  | relative_url }}"
          style="max-width:95%"/>
   </a>
   <br>
@@ -107,7 +107,7 @@ geometry.
 
 <div style="text-align:center;">
   <a href="{{ '/images/mesh_smoothing_3_hybrid.png'  | relative_url }}">
-    <img src="{{ '/images/mesh_smoothing_3_hybrid.png'  | relative_url }}"
+    <img alt="Smoothing of a mesh whose domain combines polyhedral and implicit boundaries, with close-ups" src="{{ '/images/mesh_smoothing_3_hybrid.png'  | relative_url }}"
          style="max-width:95%"/>
   </a>
   <br>

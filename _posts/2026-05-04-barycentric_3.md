@@ -17,7 +17,7 @@ tags: [""]
 
 <br>
 <div style="text-align:center;">
-  <a href="{{ '/images/barycentric_overview.svg'  | relative_url }}"><img src="{{ '/images/barycentric_overview.svg'  | relative_url }}" style="max-width:95%"/></a><br>
+  <a href="{{ '/images/barycentric_overview.svg'  | relative_url }}"><img alt="Wachspress, discrete harmonic, mean value and harmonic coordinate functions plotted over a convex polygon" src="{{ '/images/barycentric_overview.svg'  | relative_url }}" style="max-width:95%"/></a><br>
   <br><small>Wachspress, discrete harmonic, mean value, and harmonic coordinate functions for a convex polygon plotted with respect to the marked vertex.</small>
 </div>
 <br>
@@ -26,7 +26,7 @@ tags: [""]
 
 <br>
 <div style="text-align:center;">
-  <a href="{{ '/images/barycentric_shape_deform.png'  | relative_url }}"><img src="{{ '/images/barycentric_shape_deform.png'  | relative_url }}" style="max-width:95%"/></a><br>
+  <a href="{{ '/images/barycentric_shape_deform.png'  | relative_url }}"><img alt="A sphere deformed through a deformed bounding box" src="{{ '/images/barycentric_shape_deform.png'  | relative_url }}" style="max-width:95%"/></a><br>
   <br><small>A sphere deformed by using a deformed bounding box as reference.</small>
 </div>
 

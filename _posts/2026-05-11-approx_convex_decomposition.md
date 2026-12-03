@@ -14,7 +14,7 @@ tags: [""]
 <br>
 
 <div style="text-align:center;">
-  <a href="{{ '/images/acd_results.jpg'  | relative_url }}"><img src="{{ '/images/acd_results.jpg'  | relative_url }}" style="max-width:95%"/></a><br>
+  <a href="{{ '/images/acd_results.jpg'  | relative_url }}"><img alt="A camel mesh decomposed into 4, 8 and 12 convex volumes" src="{{ '/images/acd_results.jpg'  | relative_url }}" style="max-width:95%"/></a><br>
   <br><small>A camel mesh decomposed into 4, 8 and 12 convex volumes.</small>
 </div>
 <br>
@@ -26,7 +26,7 @@ tags: [""]
 
 <br>
 <div style="text-align:center;">
-  <a href="{{ '/images/acd_pipeline.jpg'  | relative_url }}"><img src="{{ '/images/acd_pipeline.jpg'  | relative_url }}" style="max-width:95%"/></a><br>
+  <a href="{{ '/images/acd_pipeline.jpg'  | relative_url }}"><img alt="Approximate convex decomposition: input mesh, voxelization, convex volumes after splitting, and the final 10 convex volumes" src="{{ '/images/acd_pipeline.jpg'  | relative_url }}" style="max-width:95%"/></a><br>
   <br><small>From left to right: 1) Input mesh, 2) Voxelization, 3) Convex volumes after splitting phase, 4) Final 10 convex volumes.</small>
 </div>
 
