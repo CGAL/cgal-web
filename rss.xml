@@ -5,8 +5,8 @@
         <description>CGAL is an open source C++ library of robust and efficient geometric algorithms: triangulations, meshing, mesh processing, Boolean operations, arrangements, and more.</description>
         <link>https://www.cgal.org/</link>
         <atom:link href="https://www.cgal.org/rss.xml" rel="self" type="application/rss+xml"/>
-        <lastBuildDate>Thu, 03 Dec 2026 14:03:28 +0000</lastBuildDate>
-        <pubDate>Thu, 03 Dec 2026 14:03:28 +0000</pubDate>
+        <lastBuildDate>Thu, 03 Dec 2026 14:57:38 +0000</lastBuildDate>
+        <pubDate>Thu, 03 Dec 2026 14:57:38 +0000</pubDate>
         <ttl>1800</ttl>
 
 
@@ -252,7 +252,7 @@
 
 &lt;div style=&quot;text-align:center;&quot;&gt;
   &lt;a href=&quot;/cgal-web/images/mesh_smoothing_3_implicit.png&quot;&gt;
-    &lt;img src=&quot;/cgal-web/images/mesh_smoothing_3_implicit.png&quot; style=&quot;max-width:95%&quot; /&gt;
+    &lt;img alt=&quot;Mesh of an implicit domain, before and after smoothing and feature recovery&quot; src=&quot;/cgal-web/images/mesh_smoothing_3_implicit.png&quot; style=&quot;max-width:95%&quot; /&gt;
   &lt;/a&gt;
   &lt;br /&gt;
   &lt;small&gt;
@@ -340,7 +340,7 @@ geometry.&lt;/p&gt;
 
 &lt;div style=&quot;text-align:center;&quot;&gt;
   &lt;a href=&quot;/cgal-web/images/mesh_smoothing_3_hybrid.png&quot;&gt;
-    &lt;img src=&quot;/cgal-web/images/mesh_smoothing_3_hybrid.png&quot; style=&quot;max-width:95%&quot; /&gt;
+    &lt;img alt=&quot;Smoothing of a mesh whose domain combines polyhedral and implicit boundaries, with close-ups&quot; src=&quot;/cgal-web/images/mesh_smoothing_3_hybrid.png&quot; style=&quot;max-width:95%&quot; /&gt;
   &lt;/a&gt;
   &lt;br /&gt;
   &lt;small&gt;
@@ -1114,7 +1114,7 @@ for ANSI color support in terminal output.&lt;/li&gt;
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/acd_results.jpg&quot;&gt;&lt;img src=&quot;/cgal-web/images/acd_results.jpg&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
+  &lt;a href=&quot;/cgal-web/images/acd_results.jpg&quot;&gt;&lt;img alt=&quot;A camel mesh decomposed into 4, 8 and 12 convex volumes&quot; src=&quot;/cgal-web/images/acd_results.jpg&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
   &lt;br /&gt;&lt;small&gt;A camel mesh decomposed into 4, 8 and 12 convex volumes.&lt;/small&gt;
 &lt;/div&gt;
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
@@ -1126,7 +1126,7 @@ for ANSI color support in terminal output.&lt;/li&gt;
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/acd_pipeline.jpg&quot;&gt;&lt;img src=&quot;/cgal-web/images/acd_pipeline.jpg&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
+  &lt;a href=&quot;/cgal-web/images/acd_pipeline.jpg&quot;&gt;&lt;img alt=&quot;Approximate convex decomposition: input mesh, voxelization, convex volumes after splitting, and the final 10 convex volumes&quot; src=&quot;/cgal-web/images/acd_pipeline.jpg&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
   &lt;br /&gt;&lt;small&gt;From left to right: 1) Input mesh, 2) Voxelization, 3) Convex volumes after splitting phase, 4) Final 10 convex volumes.&lt;/small&gt;
 &lt;/div&gt;
 
@@ -1161,7 +1161,7 @@ officially released in the upcoming version of CGAL, CGAL 6.2, scheduled for Jun
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/barycentric_overview.svg&quot;&gt;&lt;img src=&quot;/cgal-web/images/barycentric_overview.svg&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
+  &lt;a href=&quot;/cgal-web/images/barycentric_overview.svg&quot;&gt;&lt;img alt=&quot;Wachspress, discrete harmonic, mean value and harmonic coordinate functions plotted over a convex polygon&quot; src=&quot;/cgal-web/images/barycentric_overview.svg&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
   &lt;br /&gt;&lt;small&gt;Wachspress, discrete harmonic, mean value, and harmonic coordinate functions for a convex polygon plotted with respect to the marked vertex.&lt;/small&gt;
 &lt;/div&gt;
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
@@ -1170,7 +1170,7 @@ officially released in the upcoming version of CGAL, CGAL 6.2, scheduled for Jun
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/barycentric_shape_deform.png&quot;&gt;&lt;img src=&quot;/cgal-web/images/barycentric_shape_deform.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
+  &lt;a href=&quot;/cgal-web/images/barycentric_shape_deform.png&quot;&gt;&lt;img alt=&quot;A sphere deformed through a deformed bounding box&quot; src=&quot;/cgal-web/images/barycentric_shape_deform.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
   &lt;br /&gt;&lt;small&gt;A sphere deformed by using a deformed bounding box as reference.&lt;/small&gt;
 &lt;/div&gt;
 
@@ -1200,7 +1200,7 @@ officially released in the upcoming version of CGAL, CGAL 6.2, scheduled for Jun
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/anniversary_2026_event.png&quot;&gt;&lt;img src=&quot;/cgal-web/images/anniversary_2026_event.png&quot; style=&quot;max-width:80%&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;/cgal-web/images/anniversary_2026_event.png&quot;&gt;&lt;img alt=&quot;Poster: Open-Source, More Than Just a License. Technical showcases and panel discussion, April 23rd, 2026, Inria Center at Université Côte d&apos;Azur, with photos of the seven panelists&quot; src=&quot;/cgal-web/images/anniversary_2026_event.png&quot; style=&quot;max-width:80%&quot; /&gt;&lt;/a&gt;
 &lt;/div&gt;
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
@@ -1360,7 +1360,7 @@ triangulation.&lt;/p&gt;
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/aw2_alpha_croc.png&quot;&gt;&lt;img src=&quot;/cgal-web/images/aw2_alpha_croc.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
+  &lt;a href=&quot;/cgal-web/images/aw2_alpha_croc.png&quot;&gt;&lt;img alt=&quot;An input made of many overlapping polylines (purple and blue) and its 2D alpha wraps (black)&quot; src=&quot;/cgal-web/images/aw2_alpha_croc.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
   &lt;br /&gt;&lt;small&gt;An input (purple and blue) and wrapping results (black).
   The input is composed of many overlapping polylines, as shown in the head zoom (leftmost).&lt;/small&gt;
 &lt;/div&gt;
@@ -1387,7 +1387,7 @@ can be chosen independently and arbitrarily large or small, but must be strictly
 
 &lt;p&gt;&lt;br /&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/aw2_alpha_offset_bike.jpg&quot;&gt;&lt;img src=&quot;/cgal-web/images/aw2_alpha_offset_bike.jpg&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
+  &lt;a href=&quot;/cgal-web/images/aw2_alpha_offset_bike.jpg&quot;&gt;&lt;img alt=&quot;2D alpha wraps (black) of a racers model (blue) for several combinations of alpha and offset&quot; src=&quot;/cgal-web/images/aw2_alpha_offset_bike.jpg&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
   &lt;br /&gt;&lt;small&gt;Multiple wrappings (black) of the racers model (blue) for various combinations of alpha and offset (click to enlarge).&lt;br /&gt;
              Alpha and offset impact the complexity-fidelity tradeoff.&lt;/small&gt;
 &lt;/div&gt;
@@ -1699,7 +1699,7 @@ considers the polylines as continuous objects and takes into account the orderin
 &lt;/p&gt;
 
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/frechet_teaser.png&quot;&gt;&lt;img src=&quot;/cgal-web/images/frechet_teaser.png&quot; style=&quot;max-width:50%&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;/cgal-web/images/frechet_teaser.png&quot;&gt;&lt;img alt=&quot;Clusters of polylines computed with the Fréchet distance&quot; src=&quot;/cgal-web/images/frechet_teaser.png&quot; style=&quot;max-width:50%&quot; /&gt;&lt;/a&gt;
   &lt;br /&gt;&lt;small&gt;Frechet distance is a powerful tool to compute clusters of given polylines [1, Fig. 1]&lt;/small&gt;
 &lt;/div&gt;
 
@@ -1723,7 +1723,7 @@ two polylines, with a maximal additive error of 0.000001 to the exact distance:&
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/frechet_distance.png&quot;&gt;&lt;img src=&quot;/cgal-web/images/frechet_distance.png&quot; style=&quot;max-width:50%&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;/cgal-web/images/frechet_distance.png&quot;&gt;&lt;img alt=&quot;Two polylines, in blue and red, and their Fréchet distance, in green&quot; src=&quot;/cgal-web/images/frechet_distance.png&quot; style=&quot;max-width:50%&quot; /&gt;&lt;/a&gt;
   &lt;br /&gt;&lt;small&gt;The two polylines (blue and red), and the a visualization of the distance (green).&lt;/small&gt;
 &lt;/div&gt;
 
@@ -1780,7 +1780,7 @@ Conference on Advances in Geographic Information Systems 2020 Nov 3 (pp. 99-110)
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/isosurfacing_teaser.png&quot;&gt;&lt;img src=&quot;/cgal-web/images/isosurfacing_teaser.png&quot; style=&quot;max-width:50%&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;/cgal-web/images/isosurfacing_teaser.png&quot;&gt;&lt;img alt=&quot;Isosurface extracted with the 3D Isosurfacing package&quot; src=&quot;/cgal-web/images/isosurfacing_teaser.png&quot; style=&quot;max-width:50%&quot; /&gt;&lt;/a&gt;
 &lt;/div&gt;
 
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
@@ -1823,7 +1823,7 @@ for Dual Contouring.&lt;/p&gt;
 
 &lt;br /&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/isosurfacing_MC_DC.png&quot;&gt;&lt;img src=&quot;/cgal-web/images/isosurfacing_MC_DC.png&quot; style=&quot;max-width:75%&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;/cgal-web/images/isosurfacing_MC_DC.png&quot;&gt;&lt;img alt=&quot;A simple implicit function contoured with Marching Cubes and with Dual Contouring&quot; src=&quot;/cgal-web/images/isosurfacing_MC_DC.png&quot; style=&quot;max-width:75%&quot; /&gt;&lt;/a&gt;
   &lt;br /&gt;&lt;small&gt;Contouring a simple implicit function with Marching Cubes (left) and Dual Contouring (DC).&lt;/small&gt;
 &lt;/div&gt;
 
@@ -1840,7 +1840,7 @@ to be 2-manifold and watertight, as long as the isosurface does not intersect th
 
 &lt;br /&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
-  &lt;a href=&quot;/cgal-web/images/isosurfacing_MC_TMC.png&quot;&gt;&lt;img src=&quot;/cgal-web/images/isosurfacing_MC_TMC.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;/cgal-web/images/isosurfacing_MC_TMC.png&quot;&gt;&lt;img alt=&quot;Trilinearly interpolated surface, Marching Cubes, and Topologically Correct Marching Cubes, which recovers its topology&quot; src=&quot;/cgal-web/images/isosurfacing_MC_TMC.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;
   &lt;br /&gt;&lt;small&gt;Trilinearly interpolated surface (left), Marching Cubes (middle), and
   Topologically Correct Marching Cubes (right). The latter correctly recovers the topology of the surface.&lt;/small&gt;
 &lt;/div&gt;
