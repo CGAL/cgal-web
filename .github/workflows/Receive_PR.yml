@@ -4,6 +4,10 @@ name: Receive_PR
 # no access to secrets
 on: [push,pull_request,workflow_dispatch]
 
+permissions:
+  contents: read # to fetch code (actions/checkout)
+  pages: read    # to read the site configuration (actions/configure-pages)
+
 jobs:
   build:
     runs-on: ubuntu-latest
