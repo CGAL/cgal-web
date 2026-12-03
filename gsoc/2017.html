@@ -125,7 +125,7 @@
         <div class="row">
           <div class="col-md-12 home-title">
             <h1>CGAL - Project Ideas  for the Google Summer of Code 2017 </h1>
-            <a style="text-align: right;" href="https://github.com/cgal/cgal" aria-label="The CGAL Project on GitHub">
+            <a style="text-align: right;" href="https://github.com/cgal/cgal" alt="The CGAL Project's github">
               <span class="btn-dark-orange github-link fs-5">CGAL/cgal <i class="bi bi-github"></i></span>
             </a>
           </div>
@@ -187,7 +187,7 @@ First section to read: <a href="#information">Information Candidates Should Supp
 <h3 id="p1">Adding a Parallel Version of the Edge Simplification Algorithm</h3>
 <p><b>Mentor(s):</b> Sebastien Loriot  (GeometryFactory) and Clement Jamin (INRIA)
 </p><p><b>Project description:</b><br />
-CGAL has a triangulated surface mesh edge simplification <a rel="nofollow" class="external text" href="https://doc.cgal.org/latest/Surface_mesh_simplification/index.html">package</a>
+CGAL has a triangulated surface mesh edge simplification <a rel="nofollow" class="external text" href="http://doc.cgal.org/latest/Surface_mesh_simplification/index.html">package</a>
 based on the paper <i>Peter Lindstrom and Greg Turk. Fast and memory efficient polygonal simplification. In IEEE Visualization, pages 279-286, 1998.</i>
 The goal of this project is to be able to run the edge simplification algorithm in parallel.
 There are several ways to achieve it:
@@ -267,7 +267,7 @@ The sphere can model atoms (biology) as well as the earth (geography) and the ce
 <h3 id="p7">Improving Poisson Surface Reconstruction</h3>
 <p><b>Mentor(s):</b> Pierre Alliez (Inria), Gael Guennebaud (Inria) and Simon Giraudot (GeometryFactory)
 </p><p><b>Project description:</b><br />
-The current implementation from CGAL: <a rel="nofollow" class="external free" href="https://doc.cgal.org/latest/Poisson_surface_reconstruction_3">http://doc.cgal.org/latest/Poisson_surface_reconstruction_3</a> can be improved along two axes: scalability and smoothness of the reconstructed surfaces.
+The current implementation from CGAL: <a rel="nofollow" class="external free" href="http://doc.cgal.org/latest/Poisson_surface_reconstruction_3">http://doc.cgal.org/latest/Poisson_surface_reconstruction_3</a> can be improved along two axes: scalability and smoothness of the reconstructed surfaces.
 The scalability is hampered by the fact that the Poisson solver requires a space discretization: a Delaunay triangulation generated via Delaunay refinement, and a matrix assembly. A first direction is to reduce the complexity of the triangulation. A second direction is a hash data structure inspired by [1]. A third direction is to investigate a matrix-free approach where the implicit function is computed in closed form using a far field approximation.
 On smoothness of the output surfaces, the current issue is that the current implicit surface is piecewise linear as computed on a piecewise linear 3D function. We will investigate local smooth interpolation approaches that yield smooth surfaces at all scales. Another issue arises on surfaces with boundaries. We will devise an approach that generate smooth curves as boundaries.
 </p><p><b>Required Skills:</b> C++, geometric data structures, applied maths.
@@ -282,7 +282,7 @@ On smoothness of the output surfaces, the current issue is that the current impl
 <h3 id="p8">Improving Normal Orientation</h3>
 <p><b>Mentor(s):</b> Pierre Alliez (Inria), Gael Guennebaud (Inria) and Simon Giraudot (GeometryFactory)
 </p><p><b>Project description:</b><br />
-The current CGAL approach for normal orientation <a rel="nofollow" class="external free" href="https://doc.cgal.org/latest/Point_set_processing_3">http://doc.cgal.org/latest/Point_set_processing_3</a> proceeds by propagation along a minimum spanning tree. While this approach is satisfactory for noise-free connected point sets, it fails on disconnected point sets with high noise. The first objective is to evaluate two more recent approaches on a wide range of point sets [1,2]. The second objective is to implement the best approach as a CGAL algorithm. The third objective is to investigate the use of an existing approach [3] based on the construction of an signed implicit function from unoriented points, in order to deduce the normal orientation.
+The current CGAL approach for normal orientation <a rel="nofollow" class="external free" href="http://doc.cgal.org/latest/Point_set_processing_3">http://doc.cgal.org/latest/Point_set_processing_3</a> proceeds by propagation along a minimum spanning tree. While this approach is satisfactory for noise-free connected point sets, it fails on disconnected point sets with high noise. The first objective is to evaluate two more recent approaches on a wide range of point sets [1,2]. The second objective is to implement the best approach as a CGAL algorithm. The third objective is to investigate the use of an existing approach [3] based on the construction of an signed implicit function from unoriented points, in order to deduce the normal orientation.
 </p><p><b>Required Skills:</b> C++, geometric data structures, applied maths.
 </p><p><b>Contact:</b> pierre.alliez@inria.fr, gael.guennebaud@inria.fr and simon.giraudot@geometryfactory.com
 </p><p><b>References</b><br />
@@ -314,7 +314,7 @@ Implement the method given in the paper "HexEx: Robust Hexahedral Mesh Extractio
 </p><p><b>Project description:</b><br />
 Mesh Smoothing and Shape Smoothing (or Geometric Smoothing) are often needed to improve the quality of a surface mesh. The choice of quality criterion (angles, edge lengths, smoothness, noise,...) leads the choice of the optimizer. Many algorithms that provide solutions for geometric smoothing
 and mesh smoothing are available in the literature. The goal of this project is to implement and publish some of the State-of-the-Art algorithms in the
-<a rel="nofollow" class="external text" href="https://doc.cgal.org/latest/Polygon_mesh_processing/index.html">CGAL Polygon Mesh Processing package</a>.
+<a rel="nofollow" class="external text" href="http://doc.cgal.org/latest/Polygon_mesh_processing/index.html">CGAL Polygon Mesh Processing package</a>.
 </p>
 <ul>
 <li> Geometric Smoothing includes the <i>Mean Curvature Flow</i> [1] and its volume preserving and feature preserving variants.
@@ -342,7 +342,7 @@ and mesh smoothing are available in the literature. The goal of this project is 
 <p> PinMesh is a very fast algorithm with implementation to preprocess a
 polyhedral mesh, also known as a multi-material mesh, in order to
 perform 3D point location queries. PinMesh combines several innovative
-components to efficiently handle the largest available meshes. CGAL also have a <a href="https://doc.cgal.org/latest/Polygon_mesh_processing/classCGAL_1_1Side__of__triangle__mesh.html
+components to efficiently handle the largest available meshes. CGAL also have a <a href="http://doc.cgal.org/latest/Polygon_mesh_processing/classCGAL_1_1Side__of__triangle__mesh.html
 ">class</a> for answering such queries, but it is not optimized for large meshes. The goal of this project is to integrate the code of PinMesh into CGAL so that it can be used
 as an alternative implementation of <code>Side_of_triangle_mesh</code>.
 </p><p><b>Required Skills:</b> C++, generic programming.
@@ -356,7 +356,7 @@ as an alternative implementation of <code>Side_of_triangle_mesh</code>.
 <a href="https://github.com/Lucky1313/NearptD"><em>NearptD</em></a> is a nearest neighbor search
 software that is using a uniform grid to enable the use of the GPU for doing faster queries.
 CGAL provides a k-nearest neighbor data structure running only on the CPU. The goal of this project is
-to replace in <a href="https://doc.cgal.org/latest/Point_set_processing_3">point set processing</a> algorithm of CGAL the nearest neighbor implementation by the one of NearptD.
+to replace in <a href="http://doc.cgal.org/latest/Point_set_processing_3">point set processing</a> algorithm of CGAL the nearest neighbor implementation by the one of NearptD.
 Benchmark will them be done to see if the replacement could be useful in practice. If so, a proper integration
 should be done.
 </p>
@@ -411,19 +411,19 @@ the following information by email to <a href="mailto:gsoc-cgal@inria.fr">gsoc-c
         <div class="col-md-12">
           <div class="footer-copyright">
             <div style="float: left;">
-              <a href="https://bsky.app/profile/thecgalproject.bsky.social" aria-label="The CGAL Project on Bluesky">
+              <a href="https://bsky.app/profile/thecgalproject.bsky.social" alt="The CGAL Project on Bluesky">
                 <img src="/cgal-web/images/icons/bluesky.svg" class="center-block btn-dark-orange" alt="Bluesky" height="16"></img>
               </a>
             </div>
             <div style="float: left; width: 10px;">&nbsp;</div>
             <div style="float: left;">
-              <a href="https://twitter.com/TheCGALProject" aria-label="The CGAL Project on Twitter">
+              <a href="https://twitter.com/TheCGALProject" alt="The CGAL Project's Twitter">
                 <img src="/cgal-web/images/icons/twitter.svg" class="center-block btn-dark-orange" alt="Twitter" height="16"></img>
               </a>
             </div>
             &copy; 1995-2026 The CGAL Project. All rights reserved.
             <div style="float: right;">
-              <a href="https://cgal.geometryfactory.com/CGAL/Members/wiki/Main_Page" aria-label="Developer wiki (password protected)">
+              <a href="https://cgal.geometryfactory.com/CGAL/Members/wiki/Main_Page" alt="Password protected access to the Developer Wiki">
                 <i class="bi bi-file-lock fs-5"></i>
               </a>
             </div>

@@ -146,7 +146,7 @@
         <div class="row">
           <div class="col-md-12 home-title">
             <h1>New in CGAL: Improved Surface Mesh Clipping </h1>
-            <a style="text-align: right;" href="https://github.com/cgal/cgal" aria-label="The CGAL Project on GitHub">
+            <a style="text-align: right;" href="https://github.com/cgal/cgal" alt="The CGAL Project's github">
               <span class="btn-dark-orange github-link fs-5">CGAL/cgal <i class="bi bi-github"></i></span>
             </a>
           </div>
@@ -178,17 +178,17 @@
 <p><br /></p>
 <h3>Clipping and Splitting Meshes with Planes</h3>
 
-<p>Several releases ago, CGAL introduced the function <a href="https://doc.cgal.org/latest/PMP_Boolean_operations/group__PMP__clip__grp.html">CGAL::Polygon_mesh_processing::clip()</a>,
+<p>Several releases ago, CGAL introduced the function <a href="https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__corefinement__grp.html#ga88ea5360f9fe65458f9086b453447662">CGAL::Polygon_mesh_processing::clip()</a>,
 which enabled users to restrict the volume bounded by a triangle mesh to a halfspace defined
 by an oriented plane. Over the releases, this function has been extended to also enable clipping
 of surfaces represented by triangle meshes with boundaries, as well as self-intersecting surfaces.
-A closely related function, <a href="https://doc.cgal.org/latest/PMP_Boolean_operations/group__PMP__clip__grp.html">CGAL::Polygon_mesh_processing::split()</a>, can be used
+A closely related function, <a href="https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__corefinement__grp.html#ga0c49ffd458b13ee9489cad2321656f71">CGAL::Polygon_mesh_processing::split()</a>, can be used
 to cut and separate a surface in multiple components.
 </p>
 
 <p><br /></p>
 <div style="text-align:center;">
-  <a href="/cgal-web/images/clip_ex.png"><img alt="Four successive clips of the elephant surface by planes in arbitrary directions" src="/cgal-web/images/clip_ex.png" style="max-width:95%" /></a>
+  <a href="/cgal-web/images/clip_ex.png"><img src="/cgal-web/images/clip_ex.png" style="max-width:95%" /></a>
   <br /><small>Fig 1: Four successive clips of the <em>"elephant"</em> surface, using planes in arbitrary directions.</small>
 </div>
 
@@ -197,7 +197,7 @@ to cut and separate a surface in multiple components.
 
 <p>
 The original implementation of the two functions was a by-product of the Boolean operations
-function <a href="https://doc.cgal.org/latest/PMP_Boolean_operations/group__PMP__boolop__grp.html">CGAL::Polygon_mesh_processing::corefine_and_compute_intersection()</a>.
+function <a href="https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__corefinement__grp.html#ga3ff96d36cad8f37efcdada916c46fbbe">CGAL::Polygon_mesh_processing::corefine_and_compute_intersection()</a>.
 
 With CGAL 6.1, the functions <code>clip()</code> and <code>split()</code> have been reimplemented from scratch, without changing the API.
 The new implemention now takes advantage of the fact that the clipper is simply a plane,
@@ -267,7 +267,7 @@ Below you can see the final output of CGAL 6.1 (not trianguled) vs. that of CGAL
 
 <p><br /></p>
 <div style="text-align:center;">
-  <a href="/cgal-web/images/clip_with_edges.png"><img alt="Clipped mesh with polygonal faces in CGAL 6.1, next to the triangulated output of CGAL 6.0" src="/cgal-web/images/clip_with_edges.png" style="max-width:95%" /></a>
+  <a href="/cgal-web/images/clip_with_edges.png"><img src="/cgal-web/images/clip_with_edges.png" style="max-width:95%" /></a>
   <br /><small>Fig 2: Output of CGAL 6.1 vs output of CGAL 6.0.</small>
 </div>
 
@@ -275,14 +275,14 @@ Below you can see the final output of CGAL 6.1 (not trianguled) vs. that of CGAL
 <h3>Behind the Scenes: a New Function for Mesh Refinement</h3>
 
 <p>The new implementation uses internally a new function introduced in CGAL 6.1 to the Polygon Mesh Processing package:
-<a href="https://doc.cgal.org/latest/PMP_Boolean_operations/group__PMP__slicing__grp.html">CGAL::Polygon_mesh_processing::refine_with_plane()</a>.
+<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Polygon_mesh_processing/group__PMP__corefinement__grp.html#gacb9d68fa4dea8fd03ec53b56a16d6fc6">CGAL::Polygon_mesh_processing::refine_with_plane()</a>.
 This function inserts in an input surface mesh the intersection edges between the surface and a plane,
 and provides access to the created intersection edges.
 </p>
 
 <p><br /></p>
 <div style="text-align:center;">
-  <a href="/cgal-web/images/refine_with_planes.png"><img alt="Intersection edges, in red, of a triangle mesh with a regular grid of planes, in CGAL 6.0 and in CGAL 6.1" src="/cgal-web/images/refine_with_planes.png" style="max-width:95%" /></a>
+  <a href="/cgal-web/images/refine_with_planes.png"><img src="/cgal-web/images/refine_with_planes.png" style="max-width:95%" /></a>
   <br /><small>Fig 3: Intersection edges (in red) of a triangle mesh with planes forming a regular grid for CGAL 6.0 (left) and CGAL 6.1 (right).</small>
 </div>
 
@@ -294,7 +294,7 @@ and provides access to the created intersection edges.
 will be officially released in the upcoming version of CGAL, CGAL 6.1, scheduled for mid 2025.</p>
 
 <p><i class="bi bi-book"></i>
-<a href="https://doc.cgal.org/latest/PMP_Boolean_operations/group__PMP__clip__grp.html">Documentation of the function <em>CGAL::Polygon_mesh_processing::clip()</em></a>
+<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Polygon_mesh_processing/group__PMP__corefinement__grp.html#ga5dc9e7acf8433235adc7b91ac93a7d42">Documentation of the function <em>CGAL::Polygon_mesh_processing::clip()</em></a>
 <br />
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>
@@ -343,19 +343,19 @@ will be officially released in the upcoming version of CGAL, CGAL 6.1, scheduled
         <div class="col-md-12">
           <div class="footer-copyright">
             <div style="float: left;">
-              <a href="https://bsky.app/profile/thecgalproject.bsky.social" aria-label="The CGAL Project on Bluesky">
+              <a href="https://bsky.app/profile/thecgalproject.bsky.social" alt="The CGAL Project on Bluesky">
                 <img src="/cgal-web/images/icons/bluesky.svg" class="center-block btn-dark-orange" alt="Bluesky" height="16"></img>
               </a>
             </div>
             <div style="float: left; width: 10px;">&nbsp;</div>
             <div style="float: left;">
-              <a href="https://twitter.com/TheCGALProject" aria-label="The CGAL Project on Twitter">
+              <a href="https://twitter.com/TheCGALProject" alt="The CGAL Project's Twitter">
                 <img src="/cgal-web/images/icons/twitter.svg" class="center-block btn-dark-orange" alt="Twitter" height="16"></img>
               </a>
             </div>
             &copy; 1995-2026 The CGAL Project. All rights reserved.
             <div style="float: right;">
-              <a href="https://cgal.geometryfactory.com/CGAL/Members/wiki/Main_Page" aria-label="Developer wiki (password protected)">
+              <a href="https://cgal.geometryfactory.com/CGAL/Members/wiki/Main_Page" alt="Password protected access to the Developer Wiki">
                 <i class="bi bi-file-lock fs-5"></i>
               </a>
             </div>
