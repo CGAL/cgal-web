@@ -37,7 +37,9 @@ AddHandler type-map .var
 RedirectMatch permanent ^/index2.html /
 RedirectMatch permanent ^/history.html /partners.html
 RedirectMatch permanent ^/other_languages.html /
-RedirectMatch permanent ^/publications_frame.html /bibliography.html
+RedirectMatch permanent ^/publications_frame.html /publications/index.html
+# The generated publication pages link ../../bibliography.html as their index
+Redirect permanent /bibliography.html /publications/index.html
 RedirectMatch permanent ^/([^/]+)_frame.html /$1.html
 RedirectMatch permanent ^/upcoming http://upcoming.cgal.org
 RedirectMatch permanent ^/packages https://doc.cgal.org/latest/Manual/packages.html
