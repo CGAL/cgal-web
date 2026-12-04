@@ -15,7 +15,7 @@
           </div>
         {% else %}
           <div class="col-sm-3 vert_align_middle">
-            <img src="{{box_image}}" height="65" class="center-block" alt="Read More"></img>
+            <img src="{{box_image}}" height="65" class="center-block" alt=""></img>
           </div>
           <div class="col-sm-9">
             <h3>{{box_title}}</h3>

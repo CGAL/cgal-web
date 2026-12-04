@@ -54,7 +54,7 @@ in a multipolygon with holes, and calling it as simple as:</p>
 
 <br>
 <div style="text-align:center;">
-  <a href="{{ '/images/non_zero_departments.png'  | relative_url }}"><img src="{{ '/images/non_zero_departments.png'  | relative_url }}" style="max-width:95%"/></a>
+  <a href="{{ '/images/non_zero_departments.png'  | relative_url }}"><img alt="Multipolygon of the metropolitan French departments, repaired into two polygons with the non-zero rule" src="{{ '/images/non_zero_departments.png'  | relative_url }}" style="max-width:95%"/></a>
   <br><small>Turning the multipolygon of metropolitan french departments into two polygons using the non-zero rule</small>
 </div>
 

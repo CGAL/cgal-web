@@ -52,7 +52,7 @@ and will be officially released in the upcoming version of CGAL
 6.1.</p>
 
 <div style="text-align:center;">
-  <img src="{{ '/images/triangulation-on-hyperbolic-surface.svg'  | relative_url }}" width="50%"><br>
+  <img alt="Delaunay triangulations of genus-2 hyperbolic surfaces, lifted to the Poincaré disk" src="{{ '/images/triangulation-on-hyperbolic-surface.svg'  | relative_url }}" width="50%"><br>
   <small>Delaunay triangulations of hyperbolic surfaces
   of genus 2 lifted in the Poincaré disk.</small>
 </div>
@@ -64,7 +64,7 @@ uniformly sample a surface and thus ease the computation of distances. </p>
 
 
 <i class="bi bi-book"></i>
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Triangulation_on_hyperbolic_surface_2/index.html">Documentation of the package 2D Triangulations on Hyperbolic Surfaces</a> <br>
+<a href="https://doc.cgal.org/latest/Triangulation_on_hyperbolic_surface_2/index.html">Documentation of the package 2D Triangulations on Hyperbolic Surfaces</a> <br>
 
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>

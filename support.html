@@ -2,6 +2,7 @@
 permalink: /support.html
 layout: page
 title: Support
+seo_title: "CGAL Support: mailing list, GitHub, FAQ and commercial support"
 image: /images/social/cgal-social-card.png
 description: "Get support for CGAL: mailing lists, GitHub Discussions, the FAQ, bug reports, and feature requests."
 header: Support
@@ -12,7 +13,7 @@ group: navigation
 <div class="row">
 
 {% assign box_title = "Getting Help" %}
-{% assign box_text = "Subscribe to the user mailing list or ask on Github or Stack Overflow." %}
+{% assign box_text = "Subscribe to the user mailing list, or ask on GitHub Discussions or Stack Overflow." %}
 {% assign box_image = "images/icons/glyphicons-308-life-preserver.svg" %}
 {% assign box_link = "./mailing_list.html" %}
 {% include themes/cgal/box %}
@@ -27,8 +28,19 @@ group: navigation
 
 <div class="row">
 
+{% assign box_title = "Commercial Support" %}
+{% assign box_text = "If you use CGAL in a commercial product, or need a support contract, training, or a new feature by a deadline, GeometryFactory offers commercial licenses and services." %}
+{% assign box_image = "images/icons/glyphicons-490-handshake.svg" %}
+{% assign box_link = "https://geometryfactory.com/products/services/" %}
+{% assign box_bigger = true %}
+{% include themes/cgal/box %}
+
+</div>
+
+<div class="row">
+
 {% assign box_title = "Report Bugs" %}
-{% assign box_text = "Help us track down and fix bugs in CGAL by reporting any issue you encounter in our bugtracker." %}
+{% assign box_text = "Help us track down and fix bugs in CGAL by reporting any issue you encounter in our bug tracker." %}
 {% assign box_image = "images/icons/glyphicons-361-bug.svg" %}
 {% assign box_link = "./bug_report.html" %}
 {% include themes/cgal/box %}
@@ -47,7 +59,7 @@ group: navigation
 {% assign box_title = "Feedback" %}
 {% assign box_text = "Let us know about you! What packages of CGAL do you use? What is your application domain? Which compiler do you use? What would you like to see in CGAL in the future? ..." %}
 {% assign box_image = "images/icons/pen.svg" %}
-{% assign box_link = "https://fr.surveymonkey.com/s/L6C6SML" %}
+{% assign box_link = "mailto:info@cgal.org" %}
 {% assign box_bigger = true %}
 {% include themes/cgal/box %}
 

@@ -13,7 +13,7 @@ tags: [""]
 <a href="https://www.linkedin.com/in/cvaz2018">Christina Vaz</a>&#42;, and
 <a href="https://geometryfactory.com/who-we-are/">Andreas Fabri</a>&deg;</h3>
 <h4>&#42;<a href="https://www.csd.cs.cmu.edu/">Carnegie Mellon University</a>,
-&deg;<a href="https://www.geometryfactory.com" target="_blank">GeometryFactory</a></h4>
+&deg;<a href="https://geometryfactory.com" target="_blank">GeometryFactory</a></h4>
 
 <br>
 Measuring distances in space and over manifolds is one of the most fundamental operations
@@ -89,7 +89,7 @@ on the <a href="https://github.com/CGAL/cgal/">CGAL GitHub repository</a>,
 and will be officially released in the upcoming version of CGAL (4.14) scheduled for March 2019.</p>
 
 <i class="bi bi-book"></i>
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Heat_method_3/index.html#Chapter_HeatMethod">Documentation of the package Heat_Method_3</a> <br>
+<a href="https://doc.cgal.org/latest/Heat_method_3/index.html#Chapter_HeatMethod">Documentation of the package Heat_Method_3</a> <br>
 
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>

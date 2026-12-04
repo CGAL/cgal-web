@@ -19,7 +19,7 @@ the proxy volume provides a rapid way to test a configuration or filter results,
 with the real model only being used when required.
 Typical coarser volumes that can be used to approximate a more complex
 model are simplified meshes (for example using the package
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Surface_mesh_simplification/index.html#Chapter_Triangulated_Surface_Mesh_Simplification">Surface Mesh Simplification</a>),
+<a href="https://doc.cgal.org/latest/Surface_mesh_simplification/index.html#Chapter_Triangulated_Surface_Mesh_Simplification">Surface Mesh Simplification</a>),
 convex hulls, or simple rectangular boxes.<p>
 
 <br>
@@ -30,7 +30,7 @@ convex hulls, or simple rectangular boxes.<p>
 it is extremely simple to compute and one may build a hierarchical
 structure of successively tighter volumes to further speed up intersection and distance computations.
 One such structure is the
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/AABB_tree/index.html#Chapter_3D_Fast_Intersection_and_Distance_Computation">AABB tree</a>.
+<a href="https://doc.cgal.org/latest/AABB_tree/index.html#Chapter_3D_Fast_Intersection_and_Distance_Computation">AABB tree</a>.
 The disadvantage is also clear: the box is usually poorly fitting most models.
 A good compromise between the good approximation offered by convex hulls or simplified meshes
 and the speed offered by axis-aligned bounding boxes are <em>Optimal Bounding Boxes</em>.
@@ -51,7 +51,7 @@ but provides a tight approximation.</p>
 
 <p>In 2D, the optimal bounding rectangle of an input can be computed in linear time
 using the technique of <a href="https://en.wikipedia.org/wiki/Rotating_calipers"><em>rotating calipers</em></a>
-(see also the CGAL package <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Bounding_volumes/index.html#Chapter_Bounding_Volumes">Bounding Volumes</a>).
+(see also the CGAL package <a href="https://doc.cgal.org/latest/Bounding_volumes/index.html#Chapter_Bounding_Volumes">Bounding Volumes</a>).
 An algorithm to compute the optimal oriented bounding box in 3D was proposed
 by O’Rourke in 1985 (<a href="http://cs.smith.edu/~jorourke/Papers/MinVolBox.pdf"><em>Finding Minimal Enclosing Boxes</em></a>),
 but its cubic complexity in the number of points makes it unusable in practice.</p>
@@ -81,7 +81,7 @@ and to find not only a local minimum, but a global optimum.</p>
 
 <p>The implementation of CGAL supports point sets and meshes as input, with multiple possible output types.
 Convex hull preprocessing is used to greatly improve speed, and is performed using the package
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Convex_hull_3/index.html#Chapter_3D_Convex_Hulls">3D Convex Hull</a>.</p>
+<a href="https://doc.cgal.org/latest/Convex_hull_3/index.html#Chapter_3D_Convex_Hulls">3D Convex Hull</a>.</p>
 
 <br>
 <div style="text-align:center;">
@@ -98,7 +98,7 @@ on the <a href="https://github.com/CGAL/cgal/">CGAL GitHub repository</a>, and w
 officially released in the upcoming version of CGAL, CGAL 5.1, scheduled for July 2020.</p>
 
 <i class="bi bi-book"></i>
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Optimal_bounding_box/index.html#Chapter_Building_Optimal_Bounding_Box">Documentation of the package Optimal_bounding_box</a> <br>
+<a href="https://doc.cgal.org/latest/Optimal_bounding_box/index.html#Chapter_Building_Optimal_Bounding_Box">Documentation of the package Optimal_bounding_box</a> <br>
 
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>

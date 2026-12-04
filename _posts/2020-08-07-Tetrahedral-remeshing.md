@@ -42,7 +42,7 @@ while preserving the materials, the input geometric curve and surface features, 
 - preserve a set of facets and a set of edges from being remeshed,
 - perform smoothing on feature polylines.
 
-<p>See <a href="https://cgal.geometryfactory.com/CGAL/doc/master/Tetrahedral_remeshing/group__PkgTetrahedralRemeshingRef.html#gae4686577872290e0335439edafb27a7b">CGAL::tetrahedral_isotropic_remeshing()</a> for the complete API and list of options.
+<p>See <a href="https://doc.cgal.org/latest/Tetrahedral_remeshing/group__PkgTetrahedralRemeshingRef.html#gae4686577872290e0335439edafb27a7b">CGAL::tetrahedral_isotropic_remeshing()</a> for the complete API and list of options.
 </p>
 
 <br>
@@ -66,7 +66,7 @@ on the <a href="https://github.com/CGAL/cgal/">CGAL GitHub repository</a>, and w
 officially released in the upcoming version of CGAL, CGAL 5.1, scheduled for September 2020.</p>
 
 <i class="bi bi-book"></i>
-<a href="https://cgal.geometryfactory.com/CGAL/doc/master/Tetrahedral_remeshing/index.html">Documentation of the package Tetrahedral Remeshing</a> <br>
+<a href="https://doc.cgal.org/latest/Tetrahedral_remeshing/index.html">Documentation of the package Tetrahedral Remeshing</a> <br>
 
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>
