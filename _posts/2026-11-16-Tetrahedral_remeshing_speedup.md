@@ -58,7 +58,7 @@ grows with the size of the output mesh: 2.06× when coarsening to 1.5× the aver
 <br>
 
 <p><em>How this was measured.</em> CGAL 6.2.1 against CGAL 6.3. Release
-build (Apple clang 21, <code>-O3</code>), Apple M2, one thread. Each mesh and setting ran twice per version
+build (g++ 13.3.0, <code>-O3</code>), Intel Core Ultra 9, one thread. Each mesh and setting ran twice per version
 in before/after/after/before order, and the charts show the mean. The time covers only the call to
 <code>tetrahedral_isotropic_remeshing()</code>. Results will differ on other hardware and compilers.</p>
 
@@ -76,11 +76,12 @@ minimum dihedral angle.</p>
 <a href="https://github.com/CGAL/cgal/">CGAL GitHub repository</a>, and will be officially released in
 CGAL 6.3.</p>
 
-<p>This work was done by <a href="https://github.com/IasonManolas">Iason Manolas</a> during
+<p>The first part of this work was done by <a href="https://github.com/IasonManolas">Iason Manolas</a> during
 <a href="https://summerofcode.withgoogle.com/programs/2026/projects/LDQLCNLF">Google Summer of Code 2026</a>,
 mentored by <a href="https://geometryfactory.com/who-we-are/">Sébastien Loriot</a>,
 <a href="https://geometryfactory.com/who-we-are/">Mael Rouxel-Labbé</a> and
-<a href="https://geometryfactory.com/who-we-are/">Jane Tournois</a>.</p>
+<a href="https://geometryfactory.com/who-we-are/">Jane Tournois</a>.
+It was then continued at <a href="https://geometryfactory.com/">GeometryFactory</a>.</p>
 
 <i class="bi bi-book"></i>
 <a href="https://doc.cgal.org/6.3/Tetrahedral_remeshing/index.html">Documentation about Tetrahedral Remeshing</a>
