@@ -5,7 +5,7 @@
  <subtitle>CGAL is an open source C++ library of robust and efficient geometric algorithms: triangulations, meshing, mesh processing, Boolean operations, arrangements, and more.</subtitle>
  <link href="https://www.cgal.org/atom.xml" rel="self"/>
  <link href="https://www.cgal.org"/>
- <updated>2026-12-22T11:04:45+00:00</updated>
+ <updated>2026-12-22T15:56:13+00:00</updated>
  <id>https://www.cgal.org/</id>
  <icon>https://www.cgal.org/images/cgal_logo/g-196x196-y.png</icon>
  <author>
@@ -330,11 +330,12 @@ in before/after/after/before order, and the charts show the mean. The time cover
 
 &lt;h3&gt;Mesh quality&lt;/h3&gt;
 
-&lt;p&gt;CGAL 6.2.1 and 6.3 do not produce identical meshes, but the quality is equivalent: across the 36
-runs, the mean dihedral angle differs by at most 0.08°, and the number of output cells by less than
-0.7% in 34 runs. The two exceptions are the smallest outputs, about 3,000 cells after coarsening,
-where it differs by 2.6% and 13%. The minimum dihedral angle stays the same in most runs and moves
-by up to 2° in either direction in the others.&lt;/p&gt;
+&lt;p&gt;CGAL 6.2.1 and 6.3 do not produce identical meshes, but the results are comparable. Across the 36
+runs, the number of output cells differs by less than 0.7% in 34 runs. The two exceptions are the
+smallest outputs, about 3,000 cells after coarsening, where it differs by 2.6% and 13%.&lt;/p&gt;
+
+&lt;p&gt;In most runs, the output mesh has a narrower range of dihedral angles than the input, and a higher
+minimum dihedral angle.&lt;/p&gt;
 
 &lt;h3&gt;Status&lt;/h3&gt;
 &lt;p&gt;All these improvements are already integrated in CGAL&apos;s main branch on the
