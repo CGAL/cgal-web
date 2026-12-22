@@ -65,11 +65,12 @@ in before/after/after/before order, and the charts show the mean. The time cover
 
 <h3>Mesh quality</h3>
 
-<p>CGAL 6.2.1 and 6.3 do not produce identical meshes, but the quality is equivalent: across the 36
-runs, the mean dihedral angle differs by at most 0.08°, and the number of output cells by less than
-0.7% in 34 runs. The two exceptions are the smallest outputs, about 3,000 cells after coarsening,
-where it differs by 2.6% and 13%. The minimum dihedral angle stays the same in most runs and moves
-by up to 2° in either direction in the others.</p>
+<p>CGAL 6.2.1 and 6.3 do not produce identical meshes, but the results are comparable. Across the 36
+runs, the number of output cells differs by less than 0.7% in 34 runs. The two exceptions are the
+smallest outputs, about 3,000 cells after coarsening, where it differs by 2.6% and 13%.</p>
+
+<p>In most runs, the output mesh has a narrower range of dihedral angles than the input, and a higher
+minimum dihedral angle.</p>
 
 <h3>Status</h3>
 <p>All these improvements are already integrated in CGAL's main branch on the
