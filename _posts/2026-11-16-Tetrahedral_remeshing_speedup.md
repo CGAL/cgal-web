@@ -10,7 +10,6 @@ tags: [tetrahedral-remeshing,performance,gsoc,gsoc2026]
 <h3><a href="https://github.com/IasonManolas">Iason Manolas (GSoC 2026)</a>,
 <a href="https://geometryfactory.com/who-we-are/">Sébastien Loriot</a>,
 <a href="https://geometryfactory.com/who-we-are/">Jane Tournois</a>
-<a>
 </h3>
 <h4><a href="https://geometryfactory.com/">GeometryFactory</a></h4>
 
@@ -18,7 +17,7 @@ tags: [tetrahedral-remeshing,performance,gsoc,gsoc2026]
 <p>In the upcoming CGAL 6.3, the
 <a href="https://doc.cgal.org/6.3/Tetrahedral_remeshing/index.html">Tetrahedral Remeshing</a> package runs
 <strong>about 2.6× faster</strong> than in CGAL 6.2.1 (1.7× to 4×, depending on the mesh and settings). It
-executes <strong>58% fewer CPU instructions</strong>, and peak memory drops by about 8% on average. No change in
+executes 58% fewer CPU instructions, and peak memory drops by about 8% on average. No change in
 user code is needed: existing calls to <code>tetrahedral_isotropic_remeshing()</code> simply run faster.</p>
 
 <h3>Tetrahedral Remeshing</h3>
@@ -31,7 +30,7 @@ On meshes with millions of cells, this can take many minutes.</p>
 <h3>Benchmarks</h3>
 
 <p>We compared CGAL 6.2.1 with CGAL 6.3 on nine volume meshes generated with
-<code>make_mesh_3</code>, including models from the <a href="https://ten-thousand-models.appspot.com/">Thingi10K</a>
+<code>make_mesh_3()</code>, including models from the <a href="https://ten-thousand-models.appspot.com/">Thingi10K</a>
 dataset. Each mesh was remeshed with four combinations of target edge length, relative to the
 input's average edge length, and number of iterations. These range from coarsening to producing
 meshes of more than 15 million cells.</p>
@@ -42,7 +41,7 @@ meshes of more than 15 million cells.</p>
 </div>
 <br>
 
-<p>The remeshing time drops by <strong>2.62× on average</strong> (geometric mean over the 36 runs). The speedup
+<p>The remeshing time drops by 2.62× on average (geometric mean over the 36 runs). The speedup
 grows with the size of the output mesh: 2.06× when coarsening to 1.5× the average edge length,
 2.24× at 1×, 2.88× at 0.5×, and 3.58× when refining to 0.25×.</p>
 
