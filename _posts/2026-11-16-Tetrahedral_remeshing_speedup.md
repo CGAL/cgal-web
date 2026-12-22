@@ -1,14 +1,16 @@
 ---
 layout: post
 title: "New in CGAL 6.3: Tetrahedral Remeshing Is More Than Twice as Fast"
-description: ""
+description: "Tetrahedral Remeshing Speedup in CGAL 6.3"
 category:
-tags: [""]
+tags: [tetrahedral-remeshing,performance,gsoc,gsoc2026]
 ---
 {% include JB/setup %}
 
 <h3><a href="https://github.com/IasonManolas">Iason Manolas (GSoC 2026)</a>,
+<a href="https://geometryfactory.com/who-we-are/">Sébastien Loriot</a>,
 <a href="https://geometryfactory.com/who-we-are/">Jane Tournois</a>
+<a>
 </h3>
 <h4><a href="https://geometryfactory.com/">GeometryFactory</a></h4>
 
