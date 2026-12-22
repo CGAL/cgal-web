@@ -5,7 +5,7 @@
  <subtitle>CGAL is an open source C++ library of robust and efficient geometric algorithms: triangulations, meshing, mesh processing, Boolean operations, arrangements, and more.</subtitle>
  <link href="https://www.cgal.org/atom.xml" rel="self"/>
  <link href="https://www.cgal.org"/>
- <updated>2026-12-22T16:00:16+00:00</updated>
+ <updated>2026-12-22T16:14:31+00:00</updated>
  <id>https://www.cgal.org/</id>
  <icon>https://www.cgal.org/images/cgal_logo/g-196x196-y.png</icon>
  <author>
@@ -275,15 +275,14 @@
 &lt;h3&gt;&lt;a href=&quot;https://github.com/IasonManolas&quot;&gt;Iason Manolas (GSoC 2026)&lt;/a&gt;,
 &lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Sébastien Loriot&lt;/a&gt;,
 &lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Jane Tournois&lt;/a&gt;
-&lt;a&gt;
-&amp;lt;/h3&amp;gt;
+&lt;/h3&gt;
 &lt;h4&gt;&lt;a href=&quot;https://geometryfactory.com/&quot;&gt;GeometryFactory&lt;/a&gt;&lt;/h4&gt;
 
-&lt;br /&gt;
+&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p&gt;In the upcoming CGAL 6.3, the
 &lt;a href=&quot;https://doc.cgal.org/6.3/Tetrahedral_remeshing/index.html&quot;&gt;Tetrahedral Remeshing&lt;/a&gt; package runs
 &lt;strong&gt;about 2.6× faster&lt;/strong&gt; than in CGAL 6.2.1 (1.7× to 4×, depending on the mesh and settings). It
-executes &lt;strong&gt;58% fewer CPU instructions&lt;/strong&gt;, and peak memory drops by about 8% on average. No change in
+executes 58% fewer CPU instructions, and peak memory drops by about 8% on average. No change in
 user code is needed: existing calls to &lt;code&gt;tetrahedral_isotropic_remeshing()&lt;/code&gt; simply run faster.&lt;/p&gt;
 
 &lt;h3&gt;Tetrahedral Remeshing&lt;/h3&gt;
@@ -296,7 +295,7 @@ On meshes with millions of cells, this can take many minutes.&lt;/p&gt;
 &lt;h3&gt;Benchmarks&lt;/h3&gt;
 
 &lt;p&gt;We compared CGAL 6.2.1 with CGAL 6.3 on nine volume meshes generated with
-&lt;code&gt;make_mesh_3&lt;/code&gt;, including models from the &lt;a href=&quot;https://ten-thousand-models.appspot.com/&quot;&gt;Thingi10K&lt;/a&gt;
+&lt;code&gt;make_mesh_3()&lt;/code&gt;, including models from the &lt;a href=&quot;https://ten-thousand-models.appspot.com/&quot;&gt;Thingi10K&lt;/a&gt;
 dataset. Each mesh was remeshed with four combinations of target edge length, relative to the
 input&apos;s average edge length, and number of iterations. These range from coarsening to producing
 meshes of more than 15 million cells.&lt;/p&gt;
@@ -305,9 +304,9 @@ meshes of more than 15 million cells.&lt;/p&gt;
   &lt;a href=&quot;../../../../images/speedup_tet_remeshing_benchmark_meshes.png&quot;&gt;&lt;img src=&quot;../../../../images/speedup_tet_remeshing_benchmark_meshes.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;
   &lt;br /&gt;&lt;small&gt;The nine input meshes.&lt;/small&gt;
 &lt;/div&gt;
-&lt;br /&gt;
+&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 
-&lt;p&gt;The remeshing time drops by &lt;strong&gt;2.62× on average&lt;/strong&gt; (geometric mean over the 36 runs). The speedup
+&lt;p&gt;The remeshing time drops by 2.62× on average (geometric mean over the 36 runs). The speedup
 grows with the size of the output mesh: 2.06× when coarsening to 1.5× the average edge length,
 2.24× at 1×, 2.88× at 0.5×, and 3.58× when refining to 0.25×.&lt;/p&gt;
 
@@ -315,13 +314,13 @@ grows with the size of the output mesh: 2.06× when coarsening to 1.5× the aver
   &lt;a href=&quot;../../../../images/speedup_tet_remeshing_per_mesh.png&quot;&gt;&lt;img src=&quot;../../../../images/speedup_tet_remeshing_per_mesh.png&quot; style=&quot;max-width:95%&quot; /&gt;&lt;/a&gt;
   &lt;br /&gt;&lt;small&gt;Speedup per mesh and setting, from the smallest to the largest mesh.&lt;/small&gt;
 &lt;/div&gt;
-&lt;br /&gt;
+&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;div style=&quot;text-align:center;&quot;&gt;
   &lt;a href=&quot;../../../../images/speedup_tet_remeshing_runtime_before_after.png&quot;&gt;&lt;img src=&quot;../../../../images/speedup_tet_remeshing_runtime_before_after.png&quot; style=&quot;max-width:85%&quot; /&gt;&lt;/a&gt;
   &lt;br /&gt;&lt;small&gt;Remeshing time at 0.25× edge length and 3 iterations, the most demanding setting.
    The longest run, bunny00, goes from 21 minutes to 5 minutes.&lt;/small&gt;
 &lt;/div&gt;
-&lt;br /&gt;
+&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;em&gt;How this was measured.&lt;/em&gt; CGAL 6.2.1 against CGAL 6.3. Release
 build (Apple clang 21, &lt;code&gt;-O3&lt;/code&gt;), Apple M2, one thread. Each mesh and setting ran twice per version
@@ -348,15 +347,14 @@ mentored by &lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;S�
 &lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Mael Rouxel-Labbé&lt;/a&gt; and
 &lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Jane Tournois&lt;/a&gt;.&lt;/p&gt;
 
-&lt;i class=&quot;bi bi-book&quot;&gt;&lt;/i&gt;
+&lt;p&gt;&lt;i class=&quot;bi bi-book&quot;&gt;&lt;/i&gt;
 &lt;a href=&quot;https://doc.cgal.org/6.3/Tetrahedral_remeshing/index.html&quot;&gt;Documentation about Tetrahedral Remeshing&lt;/a&gt;
 &lt;br /&gt;
 &lt;i class=&quot;bi bi-arrow-down-circle&quot;&gt;&lt;/i&gt;
 &lt;a href=&quot;https://github.com/CGAL/cgal/&quot;&gt;CGAL GitHub repository&lt;/a&gt;
 &lt;br /&gt;
 &lt;i class=&quot;bi bi-file-earmark-text&quot;&gt;&lt;/i&gt;
-&lt;a href=&quot;https://github.com/IasonManolas/gsoc2026/blob/main/final_report.md&quot;&gt;GSoC 2026 final report&lt;/a&gt;
-&lt;/a&gt;&lt;/h3&gt;
+&lt;a href=&quot;https://github.com/IasonManolas/gsoc2026/blob/main/final_report.md&quot;&gt;GSoC 2026 final report&lt;/a&gt;&lt;/p&gt;
 </content>
  </entry>
  

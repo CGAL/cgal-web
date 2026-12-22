@@ -7,12 +7,12 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
 
     <title>New in CGAL 6.3: Tetrahedral Remeshing Is More Than Twice as Fast</title>
-    <meta name="description" content="Iason Manolas (GSoC 2026), Sébastien Loriot, Jane Tournois &amp;lt;/h3&amp;gt; GeometryFactory In the upcoming CGAL 6.3, the Tetrahedral Remeshing package runs about...">
+    <meta name="description" content="Iason Manolas (GSoC 2026), Sébastien Loriot, Jane Tournois GeometryFactory In the upcoming CGAL 6.3, the Tetrahedral Remeshing package runs about 2.6× faster...">
     <link rel="canonical" href="https://www.cgal.org/2026/11/16/Tetrahedral_remeshing_speedup/">
     <meta property="og:site_name" content="CGAL">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="New in CGAL 6.3: Tetrahedral Remeshing Is More Than Twice as Fast">
-    <meta property="og:description" content="Iason Manolas (GSoC 2026), Sébastien Loriot, Jane Tournois &amp;lt;/h3&amp;gt; GeometryFactory In the upcoming CGAL 6.3, the Tetrahedral Remeshing package runs about...">
+    <meta property="og:description" content="Iason Manolas (GSoC 2026), Sébastien Loriot, Jane Tournois GeometryFactory In the upcoming CGAL 6.3, the Tetrahedral Remeshing package runs about 2.6× faster...">
     <meta property="og:url" content="https://www.cgal.org/2026/11/16/Tetrahedral_remeshing_speedup/">
     <meta property="og:image" content="https://www.cgal.org/images/social/cgal-social-card.png">
     <meta property="og:image:alt" content="The CGAL logo">
@@ -21,7 +21,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@TheCGALProject">
     <meta name="twitter:title" content="New in CGAL 6.3: Tetrahedral Remeshing Is More Than Twice as Fast">
-    <meta name="twitter:description" content="Iason Manolas (GSoC 2026), Sébastien Loriot, Jane Tournois &amp;lt;/h3&amp;gt; GeometryFactory In the upcoming CGAL 6.3, the Tetrahedral Remeshing package runs about...">
+    <meta name="twitter:description" content="Iason Manolas (GSoC 2026), Sébastien Loriot, Jane Tournois GeometryFactory In the upcoming CGAL 6.3, the Tetrahedral Remeshing package runs about 2.6× faster...">
     <meta name="twitter:image" content="https://www.cgal.org/images/social/cgal-social-card.png">
     <meta name="twitter:image:alt" content="The CGAL logo">
     <script type="application/ld+json">
@@ -29,7 +29,7 @@
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": "New in CGAL 6.3: Tetrahedral Remeshing Is More Than Twice as Fast",
-      "description": "Iason Manolas (GSoC 2026), Sébastien Loriot, Jane Tournois &lt;/h3&gt; GeometryFactory In the upcoming CGAL 6.3, the Tetrahedral Remeshing package runs about...",
+      "description": "Iason Manolas (GSoC 2026), Sébastien Loriot, Jane Tournois GeometryFactory In the upcoming CGAL 6.3, the Tetrahedral Remeshing package runs about 2.6× faster...",
       "datePublished": "2026-11-16T00:00:00+00:00",
       "dateModified": "2026-11-16T00:00:00+00:00",
       "url": "https://www.cgal.org/2026/11/16/Tetrahedral_remeshing_speedup/",
@@ -176,15 +176,14 @@
 <h3><a href="https://github.com/IasonManolas">Iason Manolas (GSoC 2026)</a>,
 <a href="https://geometryfactory.com/who-we-are/">Sébastien Loriot</a>,
 <a href="https://geometryfactory.com/who-we-are/">Jane Tournois</a>
-<a>
-&lt;/h3&gt;
+</h3>
 <h4><a href="https://geometryfactory.com/">GeometryFactory</a></h4>
 
-<br />
+<p><br /></p>
 <p>In the upcoming CGAL 6.3, the
 <a href="https://doc.cgal.org/6.3/Tetrahedral_remeshing/index.html">Tetrahedral Remeshing</a> package runs
 <strong>about 2.6× faster</strong> than in CGAL 6.2.1 (1.7× to 4×, depending on the mesh and settings). It
-executes <strong>58% fewer CPU instructions</strong>, and peak memory drops by about 8% on average. No change in
+executes 58% fewer CPU instructions, and peak memory drops by about 8% on average. No change in
 user code is needed: existing calls to <code>tetrahedral_isotropic_remeshing()</code> simply run faster.</p>
 
 <h3>Tetrahedral Remeshing</h3>
@@ -197,7 +196,7 @@ On meshes with millions of cells, this can take many minutes.</p>
 <h3>Benchmarks</h3>
 
 <p>We compared CGAL 6.2.1 with CGAL 6.3 on nine volume meshes generated with
-<code>make_mesh_3</code>, including models from the <a href="https://ten-thousand-models.appspot.com/">Thingi10K</a>
+<code>make_mesh_3()</code>, including models from the <a href="https://ten-thousand-models.appspot.com/">Thingi10K</a>
 dataset. Each mesh was remeshed with four combinations of target edge length, relative to the
 input's average edge length, and number of iterations. These range from coarsening to producing
 meshes of more than 15 million cells.</p>
@@ -206,9 +205,9 @@ meshes of more than 15 million cells.</p>
   <a href="../../../../images/speedup_tet_remeshing_benchmark_meshes.png"><img src="../../../../images/speedup_tet_remeshing_benchmark_meshes.png" style="max-width:95%" /></a>
   <br /><small>The nine input meshes.</small>
 </div>
-<br />
+<p><br /></p>
 
-<p>The remeshing time drops by <strong>2.62× on average</strong> (geometric mean over the 36 runs). The speedup
+<p>The remeshing time drops by 2.62× on average (geometric mean over the 36 runs). The speedup
 grows with the size of the output mesh: 2.06× when coarsening to 1.5× the average edge length,
 2.24× at 1×, 2.88× at 0.5×, and 3.58× when refining to 0.25×.</p>
 
@@ -216,13 +215,13 @@ grows with the size of the output mesh: 2.06× when coarsening to 1.5× the aver
   <a href="../../../../images/speedup_tet_remeshing_per_mesh.png"><img src="../../../../images/speedup_tet_remeshing_per_mesh.png" style="max-width:95%" /></a>
   <br /><small>Speedup per mesh and setting, from the smallest to the largest mesh.</small>
 </div>
-<br />
+<p><br /></p>
 <div style="text-align:center;">
   <a href="../../../../images/speedup_tet_remeshing_runtime_before_after.png"><img src="../../../../images/speedup_tet_remeshing_runtime_before_after.png" style="max-width:85%" /></a>
   <br /><small>Remeshing time at 0.25× edge length and 3 iterations, the most demanding setting.
    The longest run, bunny00, goes from 21 minutes to 5 minutes.</small>
 </div>
-<br />
+<p><br /></p>
 
 <p><em>How this was measured.</em> CGAL 6.2.1 against CGAL 6.3. Release
 build (Apple clang 21, <code>-O3</code>), Apple M2, one thread. Each mesh and setting ran twice per version
@@ -249,15 +248,14 @@ mentored by <a href="https://geometryfactory.com/who-we-are/">Sébastien Loriot<
 <a href="https://geometryfactory.com/who-we-are/">Mael Rouxel-Labbé</a> and
 <a href="https://geometryfactory.com/who-we-are/">Jane Tournois</a>.</p>
 
-<i class="bi bi-book"></i>
+<p><i class="bi bi-book"></i>
 <a href="https://doc.cgal.org/6.3/Tetrahedral_remeshing/index.html">Documentation about Tetrahedral Remeshing</a>
 <br />
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/">CGAL GitHub repository</a>
 <br />
 <i class="bi bi-file-earmark-text"></i>
-<a href="https://github.com/IasonManolas/gsoc2026/blob/main/final_report.md">GSoC 2026 final report</a>
-</a></h3>
+<a href="https://github.com/IasonManolas/gsoc2026/blob/main/final_report.md">GSoC 2026 final report</a></p>
 
           </div>
         </div>
