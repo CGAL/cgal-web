@@ -5,8 +5,8 @@
         <description>CGAL is an open source C++ library of robust and efficient geometric algorithms: triangulations, meshing, mesh processing, Boolean operations, arrangements, and more.</description>
         <link>https://www.cgal.org/</link>
         <atom:link href="https://www.cgal.org/rss.xml" rel="self" type="application/rss+xml"/>
-        <lastBuildDate>Tue, 22 Dec 2026 16:18:04 +0000</lastBuildDate>
-        <pubDate>Tue, 22 Dec 2026 16:18:04 +0000</pubDate>
+        <lastBuildDate>Tue, 22 Dec 2026 18:38:21 +0000</lastBuildDate>
+        <pubDate>Tue, 22 Dec 2026 18:38:21 +0000</pubDate>
         <ttl>1800</ttl>
 
 
@@ -315,7 +315,7 @@ grows with the size of the output mesh: 2.06× when coarsening to 1.5× the aver
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;em&gt;How this was measured.&lt;/em&gt; CGAL 6.2.1 against CGAL 6.3. Release
-build (Apple clang 21, &lt;code&gt;-O3&lt;/code&gt;), Apple M2, one thread. Each mesh and setting ran twice per version
+build (g++ 13.3.0, &lt;code&gt;-O3&lt;/code&gt;), Intel Core Ultra 9, one thread. Each mesh and setting ran twice per version
 in before/after/after/before order, and the charts show the mean. The time covers only the call to
 &lt;code&gt;tetrahedral_isotropic_remeshing()&lt;/code&gt;. Results will differ on other hardware and compilers.&lt;/p&gt;
 
@@ -333,11 +333,12 @@ minimum dihedral angle.&lt;/p&gt;
 &lt;a href=&quot;https://github.com/CGAL/cgal/&quot;&gt;CGAL GitHub repository&lt;/a&gt;, and will be officially released in
 CGAL 6.3.&lt;/p&gt;
 
-&lt;p&gt;This work was done by &lt;a href=&quot;https://github.com/IasonManolas&quot;&gt;Iason Manolas&lt;/a&gt; during
+&lt;p&gt;The first part of this work was done by &lt;a href=&quot;https://github.com/IasonManolas&quot;&gt;Iason Manolas&lt;/a&gt; during
 &lt;a href=&quot;https://summerofcode.withgoogle.com/programs/2026/projects/LDQLCNLF&quot;&gt;Google Summer of Code 2026&lt;/a&gt;,
 mentored by &lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Sébastien Loriot&lt;/a&gt;,
 &lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Mael Rouxel-Labbé&lt;/a&gt; and
-&lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Jane Tournois&lt;/a&gt;.&lt;/p&gt;
+&lt;a href=&quot;https://geometryfactory.com/who-we-are/&quot;&gt;Jane Tournois&lt;/a&gt;.
+It was then continued at &lt;a href=&quot;https://geometryfactory.com/&quot;&gt;GeometryFactory&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;&lt;i class=&quot;bi bi-book&quot;&gt;&lt;/i&gt;
 &lt;a href=&quot;https://doc.cgal.org/6.3/Tetrahedral_remeshing/index.html&quot;&gt;Documentation about Tetrahedral Remeshing&lt;/a&gt;
