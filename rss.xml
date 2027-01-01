@@ -5,8 +5,8 @@
         <description>CGAL is an open source C++ library of robust and efficient geometric algorithms: triangulations, meshing, mesh processing, Boolean operations, arrangements, and more.</description>
         <link>https://www.cgal.org/</link>
         <atom:link href="https://www.cgal.org/rss.xml" rel="self" type="application/rss+xml"/>
-        <lastBuildDate>Fri, 01 Jan 2027 20:16:55 +0000</lastBuildDate>
-        <pubDate>Fri, 01 Jan 2027 20:16:55 +0000</pubDate>
+        <lastBuildDate>Fri, 01 Jan 2027 20:47:13 +0000</lastBuildDate>
+        <pubDate>Fri, 01 Jan 2027 20:47:13 +0000</pubDate>
         <ttl>1800</ttl>
 
 
@@ -1137,7 +1137,7 @@ for ANSI color support in terminal output.&lt;/li&gt;
   &lt;br /&gt;&lt;small&gt;A camel mesh decomposed into 4, 8 and 12 convex volumes.&lt;/small&gt;
 &lt;/div&gt;
 &lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p&gt;The upcoming CGAL release 6.2, will introduce the method &lt;a href=&quot;https://doc.cgal.org/latest/Convex_decomposition_3/index.html#title4&quot;&gt;Approximate Convex Decomposition&lt;/a&gt;. Convex decomposition of 3D objects have applications ranging from collision detection and rigid body simulation to motion planning and geometric approximation. While exact convex decomposition algorithms provide strong guarantees, they can produce a large number of components and can be NP-hard if the minimal number of components is required.&lt;/p&gt;
+&lt;p&gt;The upcoming CGAL release 6.2, will introduce the method &lt;a href=&quot;https://doc.cgal.org/latest/Convex_decomposition_3/index.html#Convex_decomposition_3ACD_Intro&quot;&gt;Approximate Convex Decomposition&lt;/a&gt;. Convex decomposition of 3D objects have applications ranging from collision detection and rigid body simulation to motion planning and geometric approximation. While exact convex decomposition algorithms provide strong guarantees, they can produce a large number of components and can be NP-hard if the minimal number of components is required.&lt;/p&gt;
 
 &lt;p&gt;The approximate convex decomposition addresses these limitations by partitioning closed triangle meshes into a set of convex components while providing direct control over the approximation quality and the number of components. Instead of enforcing exact convexity, the algorithm iteratively detects highly concave regions and introduces cuts that reduce the overall concavity of the shape. The decomposition output is represented as a collection of submeshes that can easily be reused in applications relying on Surface_mesh or Polygon Mesh Processing.&lt;/p&gt;
 
@@ -1157,7 +1157,7 @@ on the &lt;a href=&quot;https://github.com/CGAL/cgal/&quot;&gt;CGAL GitHub repos
 officially released in the upcoming version of CGAL, CGAL 6.2, scheduled for June 2026.&lt;/p&gt;
 
 &lt;p&gt;&lt;i class=&quot;bi bi-book&quot;&gt;&lt;/i&gt;
-&lt;a href=&quot;https://doc.cgal.org/latest/Convex_decomposition_3/index.html#title4&quot;&gt;Documentation of the Approximate Convex Decomposition&lt;/a&gt;
+&lt;a href=&quot;https://doc.cgal.org/latest/Convex_decomposition_3/index.html#Convex_decomposition_3ACD_Intro&quot;&gt;Documentation of the Approximate Convex Decomposition&lt;/a&gt;
 &lt;br /&gt;
 &lt;i class=&quot;bi bi-arrow-down-circle&quot;&gt;&lt;/i&gt;
 &lt;a href=&quot;https://github.com/CGAL/cgal/tree/main&quot;&gt;CGAL “main” branch on GitHub&lt;/a&gt;&lt;/p&gt;
@@ -1619,7 +1619,7 @@ the remaining ~30% are not failures, but generally projects that explored a new 
           &lt;a href=&quot;/cgal-web/2025/05/22/Surface_remeshing/&quot;&gt;Full post&lt;/a&gt;
           &lt;br /&gt;
           &lt;i class=&quot;bi bi-book&quot;&gt;&lt;/i&gt;
-          &lt;a href=&quot;https://doc.cgal.org/latest/Polygon_mesh_processing/index.html#title8&quot;&gt;Documentation&lt;/a&gt;
+          &lt;a href=&quot;https://doc.cgal.org/latest/PMP_Remeshing/index.html#acvdrem&quot;&gt;Documentation&lt;/a&gt;
         &lt;/p&gt;
     &lt;/div&gt;
   &lt;/li&gt;
@@ -1833,7 +1833,7 @@ offers the following methods to extract isosurfaces from 3D value fields:&lt;/p&
 &lt;p&gt;These contouring techniques rely on the partition of the 3D space and of the field to construct
 an approximate representation of the isosurface. The 3D value field can be described through various
 representations: an implicit function, an interpolated set of discrete sampling values, a 3D image,
-etc. (see &lt;a href=&quot;https://doc.cgal.org/latest/Isosurfacing_3/index.html#title8&quot;&gt;the examples&lt;/a&gt;
+etc. (see &lt;a href=&quot;https://doc.cgal.org/latest/Isosurfacing_3/index.html#SecIsosurfacingExamples&quot;&gt;the examples&lt;/a&gt;
 in the documentation). The isovalue is user-defined. The output is a polygon soup, made either
 of triangles or quads depending on the method, and may consist of a single connected component,
 or multiple, disjoint components. Each method offer tuning options to select specific strategies,
