@@ -42,7 +42,7 @@ while preserving the materials, the input geometric curve and surface features, 
 - preserve a set of facets and a set of edges from being remeshed,
 - perform smoothing on feature polylines.
 
-<p>See <a href="https://doc.cgal.org/latest/Tetrahedral_remeshing/group__PkgTetrahedralRemeshingRef.html#gae4686577872290e0335439edafb27a7b">CGAL::tetrahedral_isotropic_remeshing()</a> for the complete API and list of options.
+<p>See <a href="https://doc.cgal.org/latest/Tetrahedral_remeshing/group__PkgTetrahedralRemeshingRef.html#ga263775c52eeb483a86a16aeb9eb31af0">CGAL::tetrahedral_isotropic_remeshing()</a> for the complete API and list of options.
 </p>
 
 <br>

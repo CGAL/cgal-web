@@ -56,7 +56,7 @@ for a wide range of applications</b>.</p>
 <h3>First Half of the Solution: Autorefinement of Triangle Soups</h3>
 
 <p>A question often asked by users was whether CGAL's Boolean operations
-(see <a href="https://doc.cgal.org/latest/Polygon_mesh_processing/index.html#title16">Corefinement
+(see <a href="https://doc.cgal.org/latest/PMP_Boolean_operations/index.html">Corefinement
 and Boolean Operations"</a>) could be used to resolve self-intersections in triangle meshes, especially in solids.
 This led us to modify the corefinement code to create an <em>autorefinement</em> version,
 which refines triangles from the same mesh that are intersecting along segments not in the input.
@@ -145,7 +145,7 @@ function to activate a snapping strategy in order to avoid self-intersections pr
 will be officially released in the upcoming version of CGAL, CGAL 6.1, scheduled for summer 2025.</p>
 
 <i class="bi bi-book"></i>
-<a href="https://doc.cgal.org/6.1/Polygon_mesh_processing/group__PMP__corefinement__grp.html#gaec85370aa0b2acc0919e5f8406cfb74c">Documentation of the function <em>CGAL::Polygon_mesh_processing::autorefine_triangle_soup()</em></a>
+<a href="https://doc.cgal.org/6.1/Polygon_mesh_processing/group__PMP__corefinement__grp.html#gaf7747d676c459d9e5da9b13be7d12bb5">Documentation of the function <em>CGAL::Polygon_mesh_processing::autorefine_triangle_soup()</em></a>
 <br>
 <i class="bi bi-arrow-down-circle"></i>
 <a href="https://github.com/CGAL/cgal/tree/master">CGAL master branch on GitHub</a>
@@ -170,7 +170,7 @@ a Kernel providing exact constructions is mandatory.
 <p>As this genericity is not required for all applications, we decided to work on an alternative method which would be restricted to solids
 bounded by triangle meshes, and such that the output is manifold. In October 2012, we released an undocumented version of a new code
 based on corefinement of triangle meshes. With feedback from early adopters, we officially released with CGAL 4.10 in May 2017
-a rewrite of the original 3D Boolean operations through corefinement (see the manual entry <a href="https://doc.cgal.org/latest/Polygon_mesh_processing/index.html#title16">"Corefinement and Boolean Operations"</a>).
+a rewrite of the original 3D Boolean operations through corefinement (see the manual entry <a href="https://doc.cgal.org/latest/PMP_Boolean_operations/index.html">"Corefinement and Boolean Operations"</a>).
 One of the key features of this code is the ability to compute several types of Boolean operations in one run (union and intersection,
 for example), and the possibility to store the result in a new mesh or directly update one of the input meshes to avoid recopying the entire
 mesh if only a small portion is affected. When it comes to robustness, exact constructions are used under the hood to guarantee an output

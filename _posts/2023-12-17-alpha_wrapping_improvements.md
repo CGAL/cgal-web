@@ -39,7 +39,7 @@ pause & resuming functionalities, fast "LOD" wrapping, generation of volumetric 
 the feature size (<i>alpha</i>), and the isosurface of the distance field on which new vertices are created
 (offset, also named <i>delta</i>). The parameter alpha can be understood as the size of a spoon carving around the input.
 A larger alpha will thus remove small features and fill large gaps, and a small alpha will preserve those features,
-and enter the gaps and cavities (see also Section <a href="https://doc.cgal.org/latest/Alpha_wrap_3/index.html#title5">Choosing Parameters</a>
+and enter the gaps and cavities (see also Section <a href="https://doc.cgal.org/latest/Alpha_wrap_3/index.html#aw3_parameters">Choosing Parameters</a>
 of the documentation). Although the physicality can be understood, it might be that one
 is not exactly sure which value should be used; or, one might simply wish to create a wrap that is
 as detailed as possible within a fixed amount of time.</p>
