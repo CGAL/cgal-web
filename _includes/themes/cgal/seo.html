@@ -3,7 +3,7 @@
   Front matter variables used (all optional):
     title, description, seo_title, long_description, image, social_image, noindex
   Site variables used (_config.yml): production_url, title, description,
-    default_image, twitter_username
+    default_image, twitter_username, noindex
 
 {%- endcomment -%}
 {%- assign seo_url = site.production_url | default: "https://www.cgal.org" -%}
@@ -51,7 +51,7 @@
     <title>{{ seo_title | escape }}</title>
     <meta name="description" content="{{ seo_description | escape }}">
     <link rel="canonical" href="{{ seo_canonical }}">
-{%- if page.noindex %}
+{%- if page.noindex or site.noindex %}
     <meta name="robots" content="noindex">
 {%- endif %}
     <meta property="og:site_name" content="CGAL">
