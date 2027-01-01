@@ -80,6 +80,7 @@
     <meta name="twitter:image:alt" content="The CGAL logo">
 {%- endif %}
 {%- if is_home %}
+{%- assign cgal_version = site.tags["latest-release"] | map: "description" | first | remove: "CGAL " %}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -109,6 +110,8 @@
           "programmingLanguage": "C++",
           "applicationCategory": "DeveloperApplication",
           "operatingSystem": "Linux, macOS, Windows",
+          "softwareVersion": "{{ cgal_version }}",
+          "downloadUrl": "https://github.com/CGAL/cgal/releases/tag/v{{ cgal_version }}",
           "license": "{{ seo_url }}/license.html",
           "isAccessibleForFree": true,
           "softwareHelp": { "@type": "CreativeWork", "url": "https://doc.cgal.org/latest/Manual/" },
