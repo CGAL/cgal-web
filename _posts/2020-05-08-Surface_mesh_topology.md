@@ -29,13 +29,13 @@ if two given curves on a combinatorial surface can be continuously deformed one 
 <p>Four algorithms are implemented in the first version of this package:
 <ul>
 <li>computing a shortest non-contractible cycle going through a vertex
-(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a10cf61303431fd08fd6b79fb37d2756e">this function</a>),</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a415f2d76b13fdb39d4e3f10c611ad412">this function</a>),</li>
 <li>computing a shortest non-contractible cycle through every vertex and returns the shortest cycle among them, possibly with weights associated with edges
-(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#ab4a3ec02fe8bcfad6bb45a2b11046e95">this function</a>),</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a8292fce8d2ea8e2f9657196626e6af82">this function</a>),</li>
 <li>computing the edge width of the mesh, i.e. a shortest non-contractible cycle with unit weights
-(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#ab3f9842e89ec2fa60efa90586ba8f75a">this function</a>),</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#a38561507c54e7a0c70b7d8cd00cd9713">this function</a>),</li>
 <li>computing a shortest non-contractible topological curve described as a circular sequence of traversed faces alternating with the vertices it passes through
-(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#afc5fc6cdd80c7fb053cb959e9c534cc1">this function</a>).</li>
+(see <a href="https://doc.cgal.org/latest/Surface_mesh_topology/classCGAL_1_1Surface__mesh__topology_1_1Curves__on__surface__topology.html#ab1e89845805ea2bfbdbeb6344aed8643">this function</a>).</li>
 </ul>
 </p>
 

@@ -26,6 +26,7 @@ jobs:
         run: |
           yq -i '.JB.BASE_PATH = "https://cgal.github.io/cgal-web"' _config.yml
           yq -i '.baseurl = "/cgal-web"' _config.yml
+          yq -i '.noindex = true' _config.yml
       - name: Remove demo/ (temporarily)
         run: rm -rf demo/
       - name: setup nodejs
