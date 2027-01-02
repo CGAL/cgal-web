@@ -231,6 +231,7 @@ evaluating CGAL. If your question is not answered here, have a look at the
       <li><a href="#release_mode">My program is very slow. Why?</a></li>
       <li><a href="#inexact_NT">I am using <code>double</code> (or <code>float</code>) and get assertion failures or incorrect output. Is this a bug in CGAL?</a></li>
       <li><a href="#uncertain_exception">My debugger reports a <code>CGAL::Uncertain_conversion_exception</code>. Why?</a></li>
+      <li><a href="#valgrind">My program crashes or reports a wrong rounding when I run it with Valgrind. Why?</a></li>
       <li><a href="#compilation_speed">My programs take a long time to compile. What can I do?</a></li>
       <li><a href="#feature_request">I need a feature that CGAL does not offer. What can I do?</a></li>
     </ul>
@@ -892,6 +893,31 @@ further computations, use <code>CGAL::Exact_predicates_exact_constructions_kerne
 This is an internal exception that is thrown and caught by CGAL as part of its arithmetic
 filtering mechanism. It is correct behavior and you can safely ignore it. Some debuggers report it
 as a "first-chance exception"; you can configure your debugger to ignore this exception type.
+</p>
+
+<h3 id="valgrind">My program crashes or reports a wrong rounding when I run it with Valgrind. Why?</h3>
+<p>
+CGAL's filtered kernels, such as <code>CGAL::Exact_predicates_inexact_constructions_kernel</code>,
+change the rounding mode of the processor to guarantee correct decisions. Valgrind ignores rounding
+modes, which breaks this guarantee. If assertions are enabled, CGAL detects the problem and reports
+"Wrong rounding". If they are disabled (<code>NDEBUG</code>), the program might instead return wrong
+results or crash, for example with a division by zero, even though it runs correctly without Valgrind.
+</p>
+<p>
+To use Valgrind, define the macro <code>CGAL_ALWAYS_ROUND_TO_NEAREST</code> for the whole program,
+for example with CMake:
+</p>
+<pre>
+target_compile_definitions(my_program PRIVATE CGAL_ALWAYS_ROUND_TO_NEAREST)
+</pre>
+<p>
+CGAL then no longer relies on rounding modes: decisions are still correct, but the program is slower.
+Do not define <code>CGAL_DISABLE_ROUNDING_MATH_CHECK</code> instead: it only hides the problem.
+</p>
+<p>
+If you get the "Wrong rounding" message without Valgrind, a compiler option is probably missing:
+<code>-frounding-math</code> with GCC. It is set automatically when you
+<a href="#how_to_compile">link with the CMake target <code>CGAL::CGAL</code></a>.
 </p>
 
 <h3 id="compilation_speed">My programs take a long time to compile. What can I do?</h3>
